@@ -1,0 +1,126 @@
+# autor: A08 - secretaria de coordenacao de curso (menciona alunos, prazos, coordenacao)
+acesso | Bom dia, a senha do e-mail da coordenação expirou e precisamos responder os alunos hoje.
+acesso | O novo coordenador ainda não tem o perfil de coordenação no sistema. Poderiam liberar?
+acesso | Minha conta foi bloqueada depois que tentei entrar no computador do coordenador.
+acesso | Solicito acesso à pasta compartilhada da coordenação para a nova bolsista administrativa.
+acesso | Não chega o código de segurança para entrar no e-mail da coordenação, ele vai para o celular do antigo coordenador.
+acesso | Precisamos retirar o acesso da ex-secretária ao e-mail do curso.
+acesso | Esqueci a senha da minha conta institucional e estamos no período de matrículas.
+acesso | A senha nova não é aceita no computador da secretaria do curso.
+acesso | Um aluno informou que recebeu e-mail da coordenação pedindo senha. Nossa conta pode ter sido invadida.
+acesso | Ao entrar no e-mail da coordenação aparece "conta bloqueada por segurança".
+acesso | Preciso de permissão para editar a planilha de horários no drive da coordenação.
+acesso | O usuário da bolsista ainda não foi criado e ela começou ontem.
+acesso | O link de redefinição de senha do e-mail do curso não abre.
+acesso | Não consigo logar no computador da coordenação, diz que o perfil não pode ser carregado.
+acesso | Solicito troca de senha do e-mail compartilhado da coordenação, que foi passada para muitas pessoas.
+acesso | A verificação em duas etapas do e-mail do curso está configurada num número que não existe mais.
+acesso | Fui removida do grupo que acessa os documentos do colegiado.
+acesso | Meu login funciona no e-mail mas não no computador da secretaria.
+acesso | O vice-coordenador precisa de acesso temporário ao perfil de coordenação durante as férias do titular.
+acesso | A senha de rede expira bem no período de matrícula. Dá para prorrogar?
+acesso | O e-mail da coordenação foi desativado sem aviso.
+acesso | Aparece "usuário ou senha incorretos" para o e-mail do curso, mas ninguém trocou a senha.
+acesso | Preciso recuperar o acesso à conta do curso que estava em nome de uma servidora aposentada.
+acesso | A professora visitante precisa de login para usar o computador da sala de reuniões.
+acesso | Não temos mais acesso ao formulário de inscrições criado com a conta antiga da coordenação.
+rede | A internet da secretaria da coordenação caiu no meio do atendimento aos alunos.
+rede | O Wi-Fi da sala de reuniões do colegiado não funciona.
+rede | A internet está muito lenta e não conseguimos enviar os documentos dos formandos.
+rede | O ponto de rede do balcão de atendimento está sem conexão.
+rede | A impressora da coordenação aparece como offline na rede para todos os computadores.
+rede | Não conseguimos fazer a reunião online do colegiado, a conexão cai.
+rede | O notebook da coordenação não encontra a rede sem fio.
+rede | A rede da sala da secretaria está com quedas desde a reforma.
+rede | Nenhum site abre nos computadores da coordenação, acho que é a rede do prédio.
+rede | Precisamos de internet no auditório para a aula inaugural de amanhã.
+rede | O roteador da coordenação está com uma luz vermelha.
+rede | O computador do coordenador não pega internet, mas o da secretaria sim.
+rede | Não conseguimos acessar o site da agência de fomento pela rede da universidade.
+rede | A rede sem fio do corredor da coordenação está muito fraca.
+rede | A conexão fica "sem internet" mesmo conectada ao Wi-Fi.
+rede | A VPN que usamos no trabalho remoto não está conectando.
+rede | A rede caiu em todo o bloco da coordenação.
+rede | O envio de e-mails com anexos fica parado por causa da internet lenta.
+rede | O telefone pela internet da coordenação está mudo e sem rede.
+rede | Os alunos não conseguem usar o Wi-Fi na sala de estudos ao lado da coordenação.
+rede | A internet funciona só de manhã; à tarde fica impossível.
+rede | Precisamos de um ponto de rede na sala onde será a nova secretaria.
+rede | O computador da coordenação aparece com "acesso limitado" à rede.
+rede | A transmissão da colação de grau travou por falta de internet.
+rede | O drive compartilhado não sincroniza; a internet parece instável.
+hardware | A impressora da coordenação está atolando papel e temos muitos documentos para imprimir.
+hardware | O monitor do computador da secretaria está piscando.
+hardware | O computador do balcão de atendimento não liga.
+hardware | O scanner da coordenação não digitaliza, faz barulho e para.
+hardware | O projetor da sala do colegiado está sem imagem.
+hardware | O teclado da secretaria está com a tecla Enter quebrada.
+hardware | O computador desliga sozinho durante o atendimento.
+hardware | A impressora está imprimindo com falhas e listras.
+hardware | O mouse da coordenação parou de funcionar.
+hardware | O nobreak da secretaria está apitando sem parar.
+hardware | O notebook da coordenação não liga mais.
+hardware | A caixa de som da sala de reuniões está com chiado.
+hardware | A tela do computador do coordenador está com manchas.
+hardware | A webcam da sala de reuniões está quebrada.
+hardware | A impressora de crachás não puxa os cartões.
+hardware | O computador está fazendo um barulho alto de ventilador.
+hardware | O carregador do notebook da coordenação parou de funcionar.
+hardware | As portas USB do computador da secretaria não reconhecem nada.
+hardware | O computador de atendimento está muito quente e travando.
+hardware | A impressora não liga depois da queda de energia.
+hardware | O fone com microfone usado para atendimento remoto quebrou.
+hardware | O monitor do balcão caiu e a tela rachou.
+hardware | Precisamos de um segundo monitor para a secretaria.
+hardware | O controle do projetor da sala de reuniões está quebrado.
+hardware | O computador apita ao ligar e não mostra nada na tela.
+software | Precisamos instalar o programa de assinatura digital no computador da coordenação.
+software | O Word da secretaria está pedindo ativação.
+software | O Excel trava ao abrir a planilha de horários.
+software | O computador da coordenação está com vírus, os arquivos estão sumindo.
+software | O leitor de PDF não permite preencher os formulários dos alunos.
+software | Solicito instalação do programa de videoconferência no computador da sala de reuniões.
+software | O Windows está atualizando e não deixa usar o computador.
+software | O navegador da secretaria abre propagandas sozinho.
+software | O Outlook da coordenação não recebe e-mails novos.
+software | O antivírus está bloqueando os anexos enviados pelos alunos.
+software | O programa de digitalização não abre depois da atualização.
+software | O PowerPoint da sala de reuniões não abre os arquivos do colegiado.
+software | Precisamos de um programa para juntar os PDFs dos processos dos alunos.
+software | O computador está lento por causa de programas que abrem sozinhos.
+software | O LibreOffice deixou os documentos desformatados.
+software | A extensão do navegador para assinatura não funciona mais.
+software | O Teams da coordenação não compartilha a tela.
+software | Solicito instalação do pacote Office no notebook novo.
+software | O programa de compactação não abre os arquivos enviados pelos alunos.
+software | O driver da impressora sumiu depois da atualização do computador.
+software | O programa de e-mail mostra erro ao enviar mensagens com anexo grande.
+software | O computador mostra aviso de que a licença do Windows vai expirar.
+software | O Word fecha sem salvar quando abrimos as atas.
+software | Precisamos de um programa de OCR para os documentos digitalizados.
+software | O navegador não abre os arquivos baixados.
+sistemas | O SIGAA não está mostrando os pedidos de matrícula dos alunos para a coordenação analisar.
+sistemas | Não conseguimos gerar o relatório de integralização curricular dos formandos.
+sistemas | O sistema não permite cadastrar as turmas do próximo semestre.
+sistemas | O processo de colação de grau não aparece no SEI.
+sistemas | O sistema não está calculando a carga horária de atividades complementares.
+sistemas | As solicitações de trancamento não aparecem para a coordenação.
+sistemas | O relatório de alunos ativos do curso vem com dados de outro curso.
+sistemas | Não conseguimos registrar o aproveitamento de disciplinas no sistema.
+sistemas | O SIGAA está fora do ar no período de ajuste de matrícula.
+sistemas | O sistema não emite o histórico dos formandos.
+sistemas | Os alunos reclamam que o sistema não mostra o resultado da matrícula.
+sistemas | Não conseguimos alterar o horário de uma turma no sistema.
+sistemas | O sistema duplicou as vagas de uma disciplina.
+sistemas | A orientação acadêmica não aparece no perfil dos professores.
+sistemas | O relatório de evasão do curso apresenta erro ao gerar.
+sistemas | O SEI não envia o processo para a pró-reitoria.
+sistemas | A lista de espera da disciplina sumiu do sistema.
+sistemas | O sistema não permite lançar a nota do TCC.
+sistemas | As declarações geradas pelo sistema estão sem o carimbo digital.
+sistemas | O cadastro de estágio dos alunos não salva no sistema.
+sistemas | O sistema de agendamento de defesas de TCC não abre.
+sistemas | O Moodle não está mostrando as disciplinas do curso para os alunos.
+sistemas | O sistema mostra alunos já formados como ativos.
+sistemas | A matriz curricular nova não aparece no sistema.
+sistemas | O SIGAA está muito lento e não conseguimos atender os alunos.

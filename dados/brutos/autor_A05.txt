@@ -1,0 +1,126 @@
+# autor: A05 - aluno de pos-graduacao (educado, contexto de pesquisa)
+acesso | Olá, minha conta institucional expirou ao terminar a graduação, mas agora sou aluno de mestrado. Poderiam reativar?
+acesso | Não consigo acessar o portal de periódicos com meu login, aparece que não tenho vínculo ativo.
+acesso | Gostaria de solicitar uma conta de acesso ao cluster de computação do programa de pós.
+acesso | Meu acesso SSH ao servidor do grupo de pesquisa foi negado após a troca de senha.
+acesso | Esqueci a senha do e-mail institucional e não tenho mais acesso ao e-mail de recuperação.
+acesso | Meu login ainda aparece como aluno de graduação e não consigo acessar as funções de pós.
+acesso | Fui bloqueado no sistema de autenticação depois de tentar logar no notebook novo.
+acesso | Preciso de permissão na pasta compartilhada do laboratório para depositar os dados do experimento.
+acesso | O código de autenticação em dois fatores não chega no aplicativo.
+acesso | Olá, meu login não funciona na biblioteca digital fora do campus, diz senha incorreta.
+acesso | Minha senha expirou e o sistema não aceita a nova porque ela já foi usada anteriormente.
+acesso | Recebi um e-mail de phishing e cliquei no link. Gostaria de trocar a senha por segurança.
+acesso | Como egresso, ainda posso manter meu e-mail institucional? Ele foi desativado.
+acesso | Meu orientador pediu que eu tivesse permissão de edição no drive do projeto, mas aparece sem permissão.
+acesso | Conta bloqueada após muitas tentativas no notebook do laboratório que tinha minha senha antiga salva.
+acesso | Solicito chave de acesso ao repositório Git institucional para o projeto de mestrado.
+acesso | Não sei qual senha usar para logar na VPN; a senha do e-mail é recusada.
+acesso | Gostaria de alterar meu nome de usuário, que está abreviado de forma errada.
+acesso | Ao logar no webmail aparece "conta não encontrada" desde a mudança de nível.
+acesso | Preciso de credencial para usar o servidor de GPUs do departamento.
+acesso | Minha chave SSH foi removida do servidor do grupo e não consigo mais entrar.
+acesso | O link para ativar a conta institucional chegou expirado.
+acesso | Não consigo entrar no software de verificação de plágio institucional, aparece "usuário sem permissão".
+acesso | Gostaria de remover o acesso de um colega que saiu do grupo de pesquisa.
+acesso | Meu login no computador do laboratório de pós não é reconhecido.
+rede | A rede do laboratório de pós está lenta demais para transferir os dados do sequenciador.
+rede | Não consigo alcançar o servidor do grupo pela VPN quando estou em casa.
+rede | O Wi-Fi da sala de estudos da pós cai constantemente à tarde.
+rede | A conexão com o cluster fica caindo durante a execução dos experimentos.
+rede | O download dos datasets do experimento é interrompido no meio, a rede está instável.
+rede | O acesso a um repositório de dados internacional está bloqueado na rede da universidade.
+rede | Meu notebook não pega o eduroam na sala do grupo de pesquisa.
+rede | A conexão SSH ao servidor do laboratório trava a cada poucos minutos.
+rede | O ponto de rede da minha mesa no laboratório está sem conexão.
+rede | A rede da universidade bloqueia torrent mesmo para baixar distribuições Linux.
+rede | O upload dos dados para a nuvem do projeto está extremamente lento.
+rede | A videochamada com o coorientador no exterior trava muito na rede do campus.
+rede | O Wi-Fi da biblioteca central conecta mas não carrega páginas.
+rede | Seria possível liberar a porta do Jupyter no firewall para o servidor do grupo?
+rede | O proxy da universidade para acessar periódicos fora do campus não carrega.
+rede | A rede da residência de pós-graduandos está sem internet.
+rede | Durante a defesa remota, a conexão caiu duas vezes. Gostaria de verificar a estabilidade da sala.
+rede | O servidor de dados do grupo não responde a ping.
+rede | A VPN conecta, mas a velocidade é muito baixa.
+rede | O laboratório de pós não tem cobertura Wi-Fi em metade da sala.
+rede | Não consigo clonar repositórios do GitHub pela rede do campus, a conexão expira.
+rede | O notebook conecta no cabo mas não recebe endereço IP.
+rede | A rede cai sempre que muitos alunos estão conectados na sala de seminários.
+rede | Gostaria de solicitar um IP público para o servidor de demonstração do projeto.
+rede | A conexão com o servidor de licenças do software de simulação está falhando, parece problema de rede.
+hardware | O computador da minha bancada no laboratório de pós não liga mais.
+hardware | A placa de vídeo da estação de treinamento está com temperatura acima de 90 graus.
+hardware | O monitor emprestado pelo programa está com a tela trincada.
+hardware | O HD externo do grupo com dados do experimento parou de girar.
+hardware | O notebook do projeto não carrega com o carregador original.
+hardware | A impressora da sala da pós está imprimindo borrado.
+hardware | O teclado do computador do laboratório está com várias teclas falhando.
+hardware | O computador reinicia sozinho quando roda simulações pesadas, acho que é a fonte.
+hardware | O scanner de documentos da secretaria da pós não puxa as folhas.
+hardware | A estação de trabalho faz bipes ao ligar e não dá vídeo.
+hardware | O projetor da sala de defesas está com a imagem desfocada e o ajuste não funciona.
+hardware | A memória RAM do computador do laboratório parece estar com defeito, ele trava com tela azul de memória.
+hardware | O mouse da estação de trabalho está com o sensor falhando.
+hardware | O microfone da sala de videoconferência da pós não funciona.
+hardware | O SSD do meu computador do laboratório parece ter falhado, não aparece na BIOS.
+hardware | Um dos discos do servidor do grupo está com o LED âmbar aceso.
+hardware | A webcam usada nas bancas remotas está com o cabo partido.
+hardware | O computador do laboratório está superaquecendo e desligando.
+hardware | A tela do notebook do projeto fica preta, mas funciona em monitor externo.
+hardware | Precisamos trocar a bateria do nobreak que alimenta o servidor do grupo.
+hardware | A impressora da pós não liga após a queda de energia.
+hardware | A porta de rede do computador está quebrada fisicamente, o conector não trava.
+hardware | O cooler da GPU está fazendo um barulho muito alto.
+hardware | O notebook do programa caiu e a dobradiça quebrou.
+hardware | O pen drive com a dissertação não é reconhecido em nenhum computador.
+software | Preciso que instalem o CUDA e o PyTorch na estação de treinamento do laboratório.
+software | O Mendeley parou de sincronizar com a biblioteca do grupo.
+software | A licença do Origin para análise de dados expirou.
+software | O R não instala pacotes no computador do laboratório por falta de permissão de escrita.
+software | Gostaria de saber se a universidade tem licença do NVivo para análise qualitativa.
+software | O LaTeX do laboratório não compila o template da dissertação, falta um pacote.
+software | O antivírus apaga os executáveis gerados pelo meu código em C++.
+software | O Jupyter Notebook não abre no computador do laboratório após a atualização do Python.
+software | Gostaria de instalar o QGIS no computador da sala da pós.
+software | O Word trava ao abrir a dissertação com muitas figuras.
+software | O software de simulação molecular apresenta erro de biblioteca ausente.
+software | A atualização do Windows reiniciou o computador no meio do experimento; é possível adiar as atualizações?
+software | O Zotero não conecta com o Word para inserir citações.
+software | A instalação do toolbox de aprendizado de máquina do MATLAB falhou.
+software | O Docker não inicia no computador do laboratório.
+software | O SPSS abre mas fecha ao carregar o banco de dados.
+software | Preciso do Stata instalado para a análise econométrica.
+software | O Python do computador tem conflito de versões entre os pacotes.
+software | O programa de transcrição de entrevistas não reconhece o arquivo de áudio.
+software | O Excel não carrega o suplemento de análise de dados.
+software | Meu computador está com malware, aparecem janelas pedindo pagamento.
+software | Solicito atualização do sistema operacional do computador do laboratório, que ainda é Windows 10.
+software | O Git Bash não abre no computador do laboratório.
+software | O ImageJ trava ao processar imagens grandes de microscopia.
+software | O leitor de PDF não exibe as fórmulas dos artigos corretamente.
+sistemas | Não consigo me matricular em disciplinas da pós pelo SIGAA, aparece erro de vínculo.
+sistemas | A proficiência em inglês aprovada não aparece no meu histórico da pós.
+sistemas | O sistema não permite submeter o pedido de qualificação.
+sistemas | Meu orientador não aparece vinculado ao meu cadastro no sistema da pós.
+sistemas | A bolsa não aparece no meu extrato do sistema acadêmico.
+sistemas | Não consigo emitir a declaração de aluno regular de mestrado.
+sistemas | O sistema de agendamento de defesa está fora do ar.
+sistemas | As horas de estágio docência não foram registradas no sistema.
+sistemas | O histórico da pós mostra uma disciplina como reprovada, mas fui aprovado.
+sistemas | O relatório anual de bolsista não pode ser enviado pelo sistema, o botão está desativado.
+sistemas | O sistema de submissão da dissertação ao repositório retorna erro no upload do PDF.
+sistemas | Solicitei aproveitamento de créditos e o pedido sumiu do sistema.
+sistemas | O SIGAA mostra meu prazo de conclusão errado.
+sistemas | Não aparece a opção de solicitar prorrogação de prazo no sistema da pós.
+sistemas | O cadastro do projeto de pesquisa no SIGAA não salva os membros.
+sistemas | A turma de seminários da pós não aparece no Moodle.
+sistemas | As notas das disciplinas cursadas no semestre passado não foram consolidadas.
+sistemas | A ficha de avaliação da banca não pode ser preenchida no sistema.
+sistemas | O sistema não reconhece minha matrícula em disciplina isolada.
+sistemas | O atestado de defesa gerado pelo sistema tem a data errada.
+sistemas | Não consigo atualizar o link do Lattes no meu perfil do sistema.
+sistemas | O pedido de auxílio financeiro para congresso trava na etapa de anexos.
+sistemas | O SIGAA não mostra o resultado da seleção de bolsas.
+sistemas | A data de qualificação registrada no sistema está diferente da ata.
+sistemas | O sistema de pós-graduação está muito lento hoje, as páginas não carregam.

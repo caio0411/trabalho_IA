@@ -1,0 +1,126 @@
+# autor: A09 - bolsista/estagiario (informal, com erros de digitacao)
+acesso | oi, minha senha do sigaa nao ta funcinando desde onte, ja tentei recuperar e nao chega o email
+acesso | to sem acesso ao email institucinal, diz que a conta foi bloqueda
+acesso | comecei a bolsa agora e ainda nao tenho login pra usar o computador do setor
+acesso | a senha que me passaram pro computador do laboratorio nao funciona
+acesso | esqueci minha senha e o email de recuperação é um que eu nao uso mais
+acesso | o codigo de duas etapas nao ta chegando no meu cel
+acesso | minha conta foi desativada quando acabou a bolsa antiga, mas eu renovei
+acesso | nao consigo abrir a pasta do projeto no servidor, da acesso negado
+acesso | troquei a senha e agora nao entra nem com a nova nem com a antiga
+acesso | recebi um email estranho pedindo minha senha e acho que respondi, e agora??
+acesso | preciso de permissao de edição na planilha do setor mas so consigo ver
+acesso | o login do sistema de bolsas diz que meu usuario nao existe
+acesso | minha conta tá bloqueada por excesso de tentativas
+acesso | o link pra trocar senha diz invalido
+acesso | nao lembro meu usuario, é a matricula ou o cpf?
+acesso | perdi meu celular com o autenticador, como faço pra entrar?
+acesso | a senha expirou e quando vou trocar da erro
+acesso | o supervisor pediu pra eu ter acesso ao email do setor, como solicita?
+acesso | cada vez q entro no email ele pede a senha de novo
+acesso | nao consigo logar no pc do setor, aparece perfil temporario
+acesso | pediram pra eu criar senha forte mas o sistema nao aceita nenhuma
+acesso | meu acesso ao drive do projeto sumiu do nada
+acesso | minha conta de estagiario venceu antes do fim do contrato
+acesso | o sistema diz q minhas credenciais sao invalidas mas tão certas
+acesso | ainda nao recebi o email de ativação da conta institucional
+rede | a internet do setor ta caindo toda hora, nao consigo terminar o relatorio
+rede | o wi-fi nao conecta no meu notebook, so no celular
+rede | o pc do laboratorio ta sem internet, aparece um x no icone
+rede | a net ta muito lenta, nem o email carrega direito
+rede | o cabo de rede da minha mesa parece nao funcionar
+rede | nao consigo conectar na vpn de casa pra trabalhar remoto
+rede | o eduroam conecta mas fica sem internet
+rede | o site que uso pro projeto nao abre na rede da universidade
+rede | no predio novo nao tem sinal de wifi
+rede | a reunião online travou tudo por causa da internet
+rede | o roteador do laboratorio ta desligando sozinho
+rede | nao consigo baixar os arquivos do projeto, a conexão cai
+rede | o computador nao pega ip quando conecto o cabo
+rede | wifi da sala dos bolsistas ta pessimo
+rede | o upload pro drive fica parado em 0%
+rede | a internet sumiu no bloco inteiro
+rede | nao consigo entrar no servidor do lab por ssh, dá timeout
+rede | meu notebook nao enxerga nenhuma rede wifi aqui
+rede | a rede cai sempre no horario de almoço quando todo mundo usa
+rede | o ping pro servidor ta muito alto
+rede | o firewall ta bloqueando o site da biblioteca virtual
+rede | conexão lenta demais pra fazer videochamada com o orientador
+rede | a internet do lab funciona so em alguns pcs
+rede | o wifi pede pra logar numa pagina q nao abre
+rede | a rede do setor ficou fora o dia todo
+hardware | o computador do setor nao liga de jeito nenhum
+hardware | a impressora ta atolando o papel toda vez
+hardware | o monitor fica com a tela piscando
+hardware | o teclado ta com umas teclas que nao funcionam
+hardware | o mouse ta com o scroll quebrado
+hardware | o pc desliga do nada depois de um tempo
+hardware | a impressora ta saindo com borrão
+hardware | o projetor da sala do projeto nao liga
+hardware | o pc ta fazendo um barulho estranho dentro
+hardware | a tela do notebook do projeto quebrou
+hardware | o computador apita quando liga e nao abre nada
+hardware | a webcam do pc nao funciona, ta com a lente rachada
+hardware | o carregador do notebook ta esquentando demais
+hardware | as entradas usb nao funcionam
+hardware | o nobreak ta apitando direto
+hardware | a fonte do pc parece q queimou, cheiro de queimado
+hardware | o fone do setor so funciona de um lado
+hardware | o scanner nao ta puxando as folhas
+hardware | a impressora nao liga mais
+hardware | o monitor tem uma listra no meio
+hardware | o pc ta superaquecendo
+hardware | o hd externo do projeto caiu e nao liga mais
+hardware | o botão de ligar do pc ta afundado
+hardware | o microfone do pc nao capta nada, parece quebrado
+hardware | o cabo hdmi ta com mau contato
+software | preciso instalar o python e o vscode no pc do setor mas pede senha de admin
+software | o excel trava quando abro a planilha do projeto
+software | o word ta dizendo q nao ta ativado
+software | o antivirus apagou meu programa
+software | o pc ta com virus, abre um monte de janela sozinha
+software | o r nao instala os pacotes
+software | o windows ta atualizando faz horas
+software | o leitor de pdf nao abre os arquivos
+software | preciso do programa de edição de video pro projeto de extenção
+software | o teams nao entra na reuniao
+software | o navegador ta cheio de anuncio
+software | o matlab da erro de licença
+software | o java ta desatualizado e o programa nao roda
+software | o power bi nao abre no computador do setor
+software | o git nao funciona no terminal
+software | o programa de desenho trava quando salvo
+software | o zoom fecha sozinho
+software | o libreoffice nao abre o arquivo do excel
+software | o computador ta muito lento por causa de programas no inicio
+software | preciso instalar o docker pro projeto
+software | a impressora sumiu da lista pra imprimir dps que atualizaram o windows
+software | o office pede pra logar e nao ativa
+software | o programa de estatistica fecha sozinho
+software | o chrome nao abre mais
+software | o pacote do python da erro de versao
+sistemas | o relatorio da bolsa nao envia pelo sistema, da erro
+sistemas | o sigaa nao mostra minha bolsa no meu perfil
+sistemas | nao consigo emitir a declaração de bolsista
+sistemas | minha frequencia de bolsista nao foi registrada no sistema
+sistemas | o sistema de projetos nao deixa eu cadastrar o plano de trabalho
+sistemas | o sigaa ta fora do ar
+sistemas | o moodle nao mostra a disciplina que eu sou monitor
+sistemas | a nota que eu lancei como monitor sumiu
+sistemas | o sistema de estagio nao aceita o termo de compromisso
+sistemas | o sigaa nao carrega o historico
+sistemas | o certificado de participação no evento nao gera no sistema
+sistemas | o sistema diz que minha bolsa foi cancelada mas nao foi
+sistemas | o moodle nao deixa eu corrigir as atividades
+sistemas | o sei nao mostra o processo da minha bolsa
+sistemas | a matricula na disciplina nao aparece no sigaa
+sistemas | o sistema de extensão nao salva o relatorio final
+sistemas | o atestado de matricula sai com erro
+sistemas | o resultado da seleção de bolsas nao aparece no sistema
+sistemas | o sistema de frequencia dos bolsistas fica carregando
+sistemas | o pagamento da bolsa nao aparece no sistema
+sistemas | o sigaa ta muito lento hj
+sistemas | o moodle nao abre o questionario
+sistemas | o sistema nao deixa anexar o relatorio em pdf
+sistemas | a carga horaria do estagio ta errada no sistema
+sistemas | o cadastro no programa de monitoria nao finaliza

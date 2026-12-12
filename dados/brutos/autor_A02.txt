@@ -1,0 +1,126 @@
+# autor: A02 - professora formal (cordial, frases completas, textos mais longos)
+acesso | Prezados, não estou conseguindo acessar o SIGAA com minha senha habitual. O sistema informa "usuário ou senha inválidos". Poderiam verificar, por gentileza?
+acesso | Boa tarde. Minha conta de e-mail institucional foi bloqueada após diversas tentativas de login. Solicito o desbloqueio.
+acesso | Prezada equipe, gostaria de redefinir minha senha de rede, pois a atual expirou durante minhas férias.
+acesso | Solicito a criação de conta de acesso para um professor visitante que iniciará atividades no departamento na próxima semana.
+acesso | Ao tentar entrar no e-mail institucional, recebo a mensagem de que minha conta está desativada. Sou docente efetiva do departamento.
+acesso | Bom dia. A autenticação em duas etapas foi ativada na minha conta, porém não recebo o código por SMS.
+acesso | Prezados, troquei de aparelho celular e perdi o aplicativo autenticador. Como posso recuperar o acesso à minha conta?
+acesso | Solicito permissão de acesso à pasta compartilhada da coordenação do programa de pós-graduação.
+acesso | Recebi uma mensagem suspeita solicitando a confirmação da minha senha e, infelizmente, informei os dados. Peço o bloqueio e a troca imediata da senha.
+acesso | Não consigo entrar no computador do gabinete; a senha de rede não é mais aceita desde a última atualização.
+acesso | Gostaria de saber o procedimento para alterar o e-mail de recuperação vinculado à minha conta institucional.
+acesso | A página de redefinição de senha informa que meu CPF não está cadastrado, embora eu utilize os sistemas há anos.
+acesso | Prezados, minha monitora precisa de acesso de leitura à pasta da disciplina no servidor de arquivos. Como devo solicitar?
+acesso | O link de redefinição de senha enviado ao meu e-mail pessoal aparece como expirado no momento em que clico.
+acesso | Desde ontem, ao acessar o webmail, sou redirecionada repetidamente para a tela de login sem conseguir entrar.
+acesso | Solicito a reativação temporária da conta de e-mail de uma ex-orientanda, necessária para recuperação de dados de pesquisa.
+acesso | Minha senha foi alterada sem que eu solicitasse. Temo que a conta tenha sido invadida.
+acesso | Bom dia, ao tentar criar nova senha, o sistema recusa todas as combinações, sem indicar quais requisitos não foram atendidos.
+acesso | Gostaria de cancelar o acesso de um ex-bolsista à pasta compartilhada do laboratório.
+acesso | Prezados, o usuário cadastrado em meu nome contém um erro de grafia, o que impede meu login no sistema de autenticação.
+acesso | Não consigo acessar a conta institucional pelo aplicativo de e-mail do celular, apenas pelo navegador.
+acesso | Recebo o aviso "conta temporariamente bloqueada por motivos de segurança". Peço orientação.
+acesso | Solicito permissão de administrador no computador do laboratório de pesquisa para gerenciar os usuários dos alunos.
+acesso | Fui nomeada coordenadora e preciso do perfil de acesso correspondente. Atualmente só tenho perfil docente.
+acesso | Prezados, minha senha expira com muita frequência. É possível ajustar essa política para minha conta?
+rede | Prezados, a rede sem fio no bloco de professores está instável desde segunda-feira, com quedas frequentes.
+rede | O ponto de rede do meu gabinete parou de funcionar. O computador indica cabo de rede desconectado.
+rede | Boa tarde. Durante as aulas, a conexão no auditório é insuficiente para exibir vídeos online.
+rede | Não consigo me conectar à VPN institucional para acessar os periódicos de casa.
+rede | A rede eduroam conecta, porém nenhuma página carrega. Poderiam verificar?
+rede | Solicito a instalação de um ponto de rede adicional no laboratório de pesquisa, que recebeu novos equipamentos.
+rede | A velocidade da internet na sala de reuniões está muito abaixo do normal, inviabilizando videoconferências.
+rede | O site de uma revista científica está inacessível a partir da rede da universidade, mas funciona em outras redes.
+rede | Bom dia, a rede Wi-Fi não aparece no meu notebook na sala 108, embora apareça em salas vizinhas.
+rede | As videochamadas com colaboradores externos caem constantemente quando estou na rede cabeada do departamento.
+rede | Prezados, o acesso ao portal de periódicos fora do campus por meio do proxy deixou de funcionar.
+rede | A conexão de internet do laboratório está intermitente desde a queda de energia de ontem.
+rede | Ao conectar o notebook pelo cabo na sala de aula, não obtenho endereço IP.
+rede | Solicito liberação no firewall para um serviço de compartilhamento de dados utilizado em projeto internacional.
+rede | A sala 210 não possui sinal de Wi-Fi suficiente para os alunos realizarem atividades em sala.
+rede | Prezados, o envio de arquivos grandes para o repositório externo falha sistematicamente na rede institucional.
+rede | A rede de visitantes não está disponível para os participantes do seminário que organizarei amanhã. Seria possível habilitá-la?
+rede | Boa tarde, o roteador da sala de estudos dos pós-graduandos aparenta estar desligado.
+rede | Estou sem acesso à internet no gabinete; o ícone indica "acesso limitado".
+rede | A conexão com o servidor de arquivos do departamento está extremamente lenta.
+rede | Gostaria de saber se é possível ampliar a cobertura da rede sem fio para a área externa do prédio, onde ocorrem atividades de campo.
+rede | A VPN conecta, mas não consigo alcançar os servidores internos através dela.
+rede | Prezados, o ponto de acesso do corredor do segundo andar emite luz vermelha e a rede está indisponível.
+rede | A rede cabeada do laboratório de ensino caiu durante a aula prática, prejudicando a atividade.
+rede | Há bloqueio de plataformas de videoconferência na rede administrativa? Não consigo iniciar chamadas.
+hardware | Prezados, o projetor da sala 105 não está ligando. A lâmpada parece queimada.
+hardware | O computador do meu gabinete não inicializa; ouço apenas bipes contínuos.
+hardware | A impressora do departamento apresenta atolamento de papel recorrente.
+hardware | Solicito a substituição do monitor do gabinete, que apresenta linhas verticais na tela.
+hardware | Bom dia. O teclado do computador da sala de aula está com várias teclas sem funcionar.
+hardware | O cabo HDMI disponível no auditório está danificado e não transmite imagem.
+hardware | O notebook institucional sob minha responsabilidade não carrega mais a bateria.
+hardware | A impressora multifuncional não está digitalizando documentos; o scanner faz ruído e para.
+hardware | Prezados, a mesa de som do auditório apresenta chiado intenso nos microfones.
+hardware | O computador desliga sem aviso durante o uso, geralmente após alguns minutos.
+hardware | Solicito verificação do nobreak do laboratório, que está emitindo alarme sonoro.
+hardware | A tela do computador da sala de reuniões permanece preta, embora o equipamento ligue.
+hardware | O mouse sem fio da sala de aula não responde, mesmo após a troca das pilhas.
+hardware | Bom dia, a câmera de videoconferência da sala de reuniões caiu e está com o suporte quebrado.
+hardware | O ventilador do computador do gabinete está fazendo um ruído alto e constante.
+hardware | A impressora imprime as páginas com manchas de toner.
+hardware | O disco rígido do meu computador apresenta ruídos estranhos e temo perder dados.
+hardware | Solicito o conserto da lousa digital da sala 302, que não responde ao toque.
+hardware | O projetor da sala 110 exibe imagem com cores distorcidas.
+hardware | O computador do laboratório de microscopia apresenta superaquecimento.
+hardware | As portas USB do meu computador deixaram de funcionar.
+hardware | Prezados, o microfone de lapela do auditório não está captando áudio.
+hardware | Solicito a instalação de um segundo monitor no meu gabinete.
+hardware | A fonte do computador da secretaria queimou após a oscilação de energia.
+hardware | O leitor de cartões do computador não reconhece nenhum cartão de memória.
+software | Prezados, solicito a instalação do software SPSS no computador do meu gabinete.
+software | O Microsoft Word exibe mensagem de produto não licenciado.
+software | Gostaria de instalar o LaTeX e um editor nos computadores do laboratório de ensino.
+software | O antivírus identificou uma ameaça em meu computador e não consegue removê-la.
+software | Após a atualização do Windows, o programa de gerenciamento de referências deixou de funcionar.
+software | Solicito a instalação do R e do RStudio no laboratório para a disciplina de bioestatística.
+software | O Excel trava ao abrir planilhas com macros.
+software | O navegador abre páginas de propaganda automaticamente; suspeito de software malicioso.
+software | Bom dia, o leitor de PDF não permite assinar documentos digitalmente.
+software | O PowerPoint fecha inesperadamente ao apresentar slides com vídeos.
+software | Preciso atualizar o MATLAB para a versão mais recente, exigida por um pacote de pesquisa.
+software | O programa de videoconferência não reconhece o áudio do computador após a atualização.
+software | Solicito a instalação do Zotero no computador do gabinete.
+software | O Outlook não sincroniza o calendário desde ontem.
+software | Prezados, o sistema operacional do computador do laboratório está desatualizado e não suporta o software da disciplina.
+software | O programa de análise estatística apresenta erro de licença ao iniciar.
+software | Gostaria de saber se a universidade dispõe de licença do ArcGIS para uso em sala de aula.
+software | O computador ficou extremamente lento após a instalação de uma atualização.
+software | Solicito a desinstalação de programas desnecessários no computador da sala de aula.
+software | O Teams não permite compartilhar a tela durante as aulas.
+software | Ao abrir arquivos do Word recebidos por e-mail, o programa informa que o arquivo está corrompido.
+software | Solicito a instalação dos drivers atualizados da impressora em meu computador.
+software | O Python instalado no laboratório não possui as bibliotecas necessárias para a aula prática.
+software | O software de projeção da lousa digital precisa ser reinstalado.
+software | A planilha compartilhada do OneDrive não sincroniza as alterações.
+sistemas | Prezados, não consigo lançar as notas da turma no SIGAA; o botão de salvar não responde.
+sistemas | O diário de classe da disciplina não aparece em minha lista de turmas.
+sistemas | Ao consolidar as notas da turma, o sistema exibe mensagem de erro inesperado.
+sistemas | O SIGAA não permite registrar as frequências das aulas anteriores a esta semana.
+sistemas | Solicito a correção da carga horária da disciplina exibida no sistema acadêmico.
+sistemas | O processo que abri no SEI não aparece na unidade de destino.
+sistemas | A turma da disciplina optativa não foi criada no sistema, embora aprovada pelo colegiado.
+sistemas | Bom dia, o Moodle não está sincronizando a lista de alunos matriculados na turma.
+sistemas | O sistema não permite que eu cadastre o plano de curso da disciplina.
+sistemas | Ao tentar assinar um despacho no SEI, o documento permanece com status pendente.
+sistemas | O relatório de alunos matriculados gerado pelo SIGAA está incompleto.
+sistemas | As notas lançadas na semana passada desapareceram do sistema.
+sistemas | Prezados, o sistema de submissão de projetos de extensão está fora do ar.
+sistemas | A avaliação institucional dos docentes não carrega na página do SIGAA.
+sistemas | O sistema não permite a reabertura do diário para correção de nota.
+sistemas | Solicito verificação: a orientação de um aluno de mestrado não consta no meu perfil no sistema de pós-graduação.
+sistemas | O calendário de bancas no sistema de pós-graduação está exibindo datas incorretas.
+sistemas | O Moodle não exibe as notas das atividades para os alunos.
+sistemas | A emissão de declaração de docência no sistema gera um documento em branco.
+sistemas | O módulo de pesquisa do SIGAA não permite cadastrar novos projetos.
+sistemas | Bom dia, a matrícula de um aluno especial não foi registrada no sistema, embora aprovada.
+sistemas | A solicitação de diárias no SIPAC está travada na etapa de autorização.
+sistemas | O sistema exibe minha turma com horário diferente do aprovado pelo departamento.
+sistemas | Não consigo anexar o plano de ensino no SIGAA; ocorre erro no upload.
+sistemas | O Moodle apresenta lentidão extrema durante a aplicação de provas online.

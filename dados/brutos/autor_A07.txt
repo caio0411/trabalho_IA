@@ -1,0 +1,126 @@
+# autor: A07 - professor pouco familiarizado com tecnologia (descreve sintomas de forma vaga, sem termos tecnicos)
+acesso | Bom dia, meu filho trocou a senha do meu e-mail da universidade e agora eu não lembro qual é. Preciso entrar hoje.
+acesso | Fui entrar naquele sistema das notas e ele não me deixa passar da primeira tela, diz que a senha não confere.
+acesso | Apareceu um aviso dizendo que minha senha venceu. Como se faz para fazer outra?
+acesso | Não consigo mais abrir minhas mensagens da universidade, pede uma senha que eu nunca coloquei.
+acesso | O computador da minha sala pede um código que chega no celular, mas eu não sei onde aparece no celular.
+acesso | Tentei várias vezes entrar e agora diz que estou bloqueado. Não fiz nada de errado.
+acesso | Uma moça da secretaria disse que eu preciso de uma conta nova para usar o computador da sala. Como peço?
+acesso | Recebi uma mensagem bonita com o símbolo da universidade pedindo minha senha e eu respondi. Fiz mal?
+acesso | Troquei de celular e aquele aplicativo dos números que mudam sumiu. Agora não entro em nada.
+acesso | O e-mail diz que meu usuário não existe. Trabalho aqui há 30 anos.
+acesso | Quando ponho a senha, a tela pisca e volta para o mesmo lugar, pedindo a senha de novo.
+acesso | Gostaria que alguém me ajudasse a criar uma senha nova, pois o sistema recusa todas que eu invento.
+acesso | Minha secretária precisa entrar na minha pasta de documentos no computador, mas aparece que ela não tem permissão.
+acesso | Esqueci a palavra-chave do correio eletrônico institucional.
+acesso | Clico em "esqueci minha senha" e pede um e-mail de recuperação que eu não sei qual é.
+acesso | O sistema diz que minha conta está desativada por falta de uso. Estava de licença.
+acesso | Não sei mais qual é meu nome de usuário para entrar no computador.
+acesso | Alguém mudou minha senha, pois a que eu sempre usei não funciona mais e eu não mudei.
+acesso | O link que vocês mandaram para trocar a senha diz que não é mais válido.
+acesso | Preciso que meu orientando consiga entrar na pasta do projeto que fica no computador da universidade.
+acesso | Desde que voltei de férias não consigo entrar em nada com meu login.
+acesso | O telefone celular não recebe a mensagem com o número para entrar no e-mail.
+acesso | Diz "credenciais inválidas", o que significa isso? Digitei tudo certinho.
+acesso | Não consigo entrar no e-mail pelo tablet, só pelo computador da sala.
+acesso | A tela de entrada aparece em inglês e pede um tal de "token". Não sei o que é.
+rede | A internet do meu gabinete parou. O computador mostra um globinho com um símbolo de proibido.
+rede | O sem fio não funciona na sala onde dou aula, os alunos reclamam.
+rede | As páginas da internet demoram muito para abrir hoje, nunca vi tão devagar.
+rede | Meu notebook não encontra a rede da universidade, só aparece a da lanchonete.
+rede | O fio azul que liga o computador na parede parece estar solto e a internet não funciona.
+rede | Não consigo ler as revistas científicas de casa, aquele programa de conexão com a universidade não liga.
+rede | Na videochamada com a banca, a imagem congela e a voz picota.
+rede | A internet some e volta sozinha várias vezes por dia.
+rede | Coloco o computador na tomada de rede da sala nova e nada de internet.
+rede | O sinal do wi-fi no meu gabinete é muito fraco, só pega perto da porta.
+rede | Um site do governo que eu uso para pareceres não abre aqui na universidade, só em casa.
+rede | O celular mostra o nome da rede da universidade, mas quando conecto diz "sem internet".
+rede | A internet do prédio todo parece ter caído, ninguém consegue nada.
+rede | Os vídeos que passo na aula ficam carregando e não andam.
+rede | Quero mandar um arquivo grande para um colega e a internet não deixa, fica parado.
+rede | A caixinha com luzes que fica no corredor está apagada e não temos internet.
+rede | Fui conectar no sem fio da biblioteca e pede um cadastro numa página que não abre.
+rede | O computador diz "rede não identificada".
+rede | A internet está funcionando no computador da secretaria, mas não no meu.
+rede | Tentei usar a internet no auditório para a palestra e não havia sinal nenhum.
+rede | Minhas chamadas de vídeo caem sempre no meio.
+rede | Não consigo receber os arquivos da nuvem, a internet fica rodando.
+rede | Disseram que a rede do campus estava em manutenção; continua sem funcionar na minha sala.
+rede | A internet do laboratório onde dou aula está muito lenta para os alunos.
+rede | Para ligar de casa aos computadores da universidade, aquele programa que vocês instalaram não conecta mais.
+hardware | A máquina da minha sala não acende mais, aperto o botão e fica tudo escuro.
+hardware | O aparelho que projeta na parede está com a imagem toda verde.
+hardware | A impressora mastigou o papel e agora não imprime nada.
+hardware | A tela do computador fica preta de vez em quando, mas o computador continua ligado.
+hardware | O teclado está com algumas letras que não saem, principalmente o A.
+hardware | O ratinho do computador não mexe a setinha na tela.
+hardware | O computador faz um barulho de motor alto e cheira a queimado.
+hardware | A televisão da sala de aula não mostra o que está no computador, acho que é o fio.
+hardware | O computador desliga sozinho no meio da aula.
+hardware | O microfone do auditório não pega minha voz.
+hardware | A impressora está soltando as folhas manchadas de preto.
+hardware | Derramei café no teclado e agora ele escreve sozinho.
+hardware | A caixinha de energia que fica embaixo da mesa apita sem parar.
+hardware | O computador demora muito para ligar e faz uns apitos.
+hardware | A tela tem uma linha colorida que atravessa de cima a baixo.
+hardware | O carregador do meu notebook esquenta muito e não carrega.
+hardware | O aparelho de projetar não liga, só pisca uma luzinha vermelha.
+hardware | Coloquei o pen drive e o computador não faz nada, nem acende a luz dele.
+hardware | A câmera do computador da sala de reuniões não mostra imagem, só uma tela preta.
+hardware | O som do computador da sala de aula não sai nas caixinhas.
+hardware | O computador está muito quente por trás.
+hardware | A impressora diz que está sem tinta, mas trocaram ontem.
+hardware | O controle do projetor não funciona.
+hardware | A tela do notebook está quebrada num cantinho e a mancha está se espalhando.
+hardware | Os botões da impressora não respondem.
+software | Preciso de alguém para colocar no meu computador aquele programa de fazer gráficos estatísticos que os alunos usam.
+software | O programa de escrever textos diz que precisa ser ativado e não me deixa salvar.
+software | Apareceu uma janela dizendo que o computador está com vírus e pedindo para ligar para um número.
+software | O programa de apresentações fecha sozinho quando coloco um vídeo.
+software | Não consigo abrir os arquivos que terminam com PDF.
+software | O computador começou a atualizar e está assim há horas, com uma bolinha girando.
+software | O programa das planilhas abre tudo com letras estranhas.
+software | Preciso daquele programa de videoconferência que a universidade usa, não está no meu computador.
+software | Meu navegador mudou sozinho de página inicial e aparece propaganda em tudo.
+software | O programa de e-mail do computador não mostra mais as mensagens novas.
+software | Gostaria de instalar o programa para ler os documentos com assinatura digital.
+software | O antivírus fica pedindo para renovar e não sei se devo pagar.
+software | Depois da atualização, o computador ficou com os ícones todos diferentes e não acho meus programas.
+software | O programa de imagens do microscópio não abre mais.
+software | Ao tentar instalar um programa, pede uma senha de administrador que não tenho.
+software | O computador está muito lento, acho que tem muita coisa instalada.
+software | Os documentos antigos não abrem no programa de texto novo.
+software | O programa de referências bibliográficas sumiu do meu computador.
+software | A tela do programa de aula aparece em inglês, gostaria em português.
+software | A calculadora científica que eu usava no computador desapareceu.
+software | O programa da videoconferência não usa o microfone, mesmo ele funcionando no gravador.
+software | Quando imprimo do programa de texto sai tudo desconfigurado; de outros programas sai normal.
+software | Preciso atualizar o programa que lê os arquivos do projeto, ele diz que é antigo.
+software | O computador avisa que o Windows não é original.
+software | O programa de estatística que eu usava não abre depois que trocaram o computador.
+sistemas | Não estou encontrando onde colocar as notas dos alunos naquele sistema da universidade.
+sistemas | O sistema diz que minha turma não tem alunos, mas tenho 40 em sala.
+sistemas | As faltas que coloquei ontem no sistema não estão mais lá.
+sistemas | Não consigo fechar o semestre no sistema, aparece uma mensagem em vermelho.
+sistemas | O sistema de processos eletrônicos não mostra o processo que me mandaram.
+sistemas | Fui imprimir a lista de presença no sistema e sai em branco.
+sistemas | Aquela plataforma das aulas virtuais não mostra os trabalhos que os alunos mandaram.
+sistemas | O sistema da universidade está fora do ar? Não abre de jeito nenhum.
+sistemas | A disciplina que eu leciono aparece com o nome de outro professor no sistema.
+sistemas | Quero mudar a data de uma prova no sistema e não encontro a opção.
+sistemas | Os alunos dizem que não veem as notas que eu já coloquei.
+sistemas | O sistema não deixa eu assinar o documento do processo.
+sistemas | Lancei a nota errada de um aluno e o sistema não deixa corrigir.
+sistemas | Quero emitir um documento dizendo que sou professor da universidade, mas o sistema dá erro.
+sistemas | O sistema mostra minha disciplina num horário que não é o meu.
+sistemas | A plataforma das aulas online não aceita o arquivo da prova que eu quero colocar.
+sistemas | Os orientandos não aparecem no meu cadastro do sistema.
+sistemas | O sistema pede para preencher um formulário de avaliação que não carrega.
+sistemas | Não consigo cadastrar o projeto de extensão no sistema.
+sistemas | Os alunos dizem que não conseguem se matricular na minha disciplina.
+sistemas | A lista de alunos no sistema está com nomes repetidos.
+sistemas | O sistema perdeu o plano de aula que eu tinha cadastrado.
+sistemas | O relatório de frequência do sistema mostra todos os alunos reprovados por falta.
+sistemas | A página das notas fica rodando e nunca abre.
+sistemas | O processo que mandei pelo sistema voltou sem explicação.

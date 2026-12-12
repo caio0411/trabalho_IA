@@ -1,0 +1,126 @@
+# autor: A06 - aluna veterana apressada (telegrafico, muito curto, urgencia)
+acesso | URGENTE senha do sigaa bloqueada, tenho prova hj
+acesso | nao consigo logar. senha errada. preciso agora
+acesso | conta bloqueada!! resetar por favor
+acesso | email institucional nao abre, senha invalida
+acesso | codigo de verificacao nao chega
+acesso | esqueci senha. ajuda
+acesso | resetem minha senha pfv urgente
+acesso | usuario nao existe?? como assim
+acesso | link de recuperar senha expirado
+acesso | perdi o celular do autenticador
+acesso | sem acesso a conta desde ontem
+acesso | bloquearam minha conta por suspeita, fui eu
+acesso | senha nova nao aceita
+acesso | acesso negado na pasta do grupo
+acesso | conta desativada mas to matriculada
+acesso | trocaram minha senha?? nao fui eu
+acesso | login do pc do lab nao vai
+acesso | preciso de permissao no drive da disciplina urgente
+acesso | cliquei em link estranho, troquem minha senha
+acesso | sessao expira toda hora no login
+acesso | nao recebi email de ativacao da conta
+acesso | 2fa travado, socorro
+acesso | erro credenciais invalidas sempre
+acesso | senha expirou e nao deixa trocar
+acesso | quero tirar o 2 fatores do celular antigo
+rede | wifi caiu no bloco 3
+rede | sem internet no lab AGORA
+rede | eduroam nao conecta
+rede | net lentissima na biblioteca
+rede | cabo da bancada sem rede
+rede | wifi conecta sem internet
+rede | vpn nao conecta
+rede | sala 20 sem sinal de wifi
+rede | URGENTE internet caiu na apresentacao
+rede | rede cai toda hora
+rede | site bloqueado na rede da ufc
+rede | nao acha a rede wifi
+rede | ip nao configura
+rede | ping altissimo no lab
+rede | wifi do ru caiu
+rede | sem net na residencia
+rede | download para no meio
+rede | rede do lab 2 morta
+rede | internet so no 4g, wifi nao vai
+rede | roteador piscando vermelho
+rede | conexao instavel demais
+rede | github nao abre aqui na rede
+rede | chamada do teams cai pela rede
+rede | sem rede no auditorio, evento agora
+rede | wifi lento de novo
+hardware | pc 8 nao liga
+hardware | projetor da sala 3 queimou
+hardware | impressora atolada
+hardware | monitor apagando
+hardware | teclado quebrado no lab
+hardware | mouse nao funciona
+hardware | pc desligando sozinho
+hardware | tela listrada
+hardware | impressora nao puxa papel
+hardware | URGENTE projetor sem imagem, aula agora
+hardware | usb nao funciona
+hardware | pc apitando
+hardware | som da sala chiando
+hardware | hdmi com mau contato
+hardware | pc fervendo
+hardware | nobreak apitando
+hardware | fone so um lado
+hardware | impressora borrando tudo
+hardware | pc nao da video
+hardware | botao do pc travado
+hardware | carregador do notebook queimou
+hardware | ventoinha barulhenta
+hardware | webcam quebrada
+hardware | monitor com risco
+hardware | teclado com teclas soltas
+software | instalar python no lab urgente
+software | word sem licenca
+software | vscode travando
+software | antivirus bloqueando programa
+software | excel fechando
+software | virus no pc do lab
+software | matlab erro de licenca
+software | falta o rstudio no lab
+software | windows atualizando eternamente
+software | pdf nao abre
+software | java versao errada
+software | teams nao abre
+software | instalar git pfv
+software | navegador cheio de propaganda
+software | zoom nao instala
+software | powerpoint travando
+software | docker nao roda
+software | compilador c nao funciona
+software | eclipse sem jdk
+software | falta pacote no python do lab
+software | programa pede admin pra instalar
+software | office desativado
+software | chrome nao abre
+software | libreoffice bugado
+software | pc lento por programa no inicio
+sistemas | sigaa fora do ar
+sistemas | nota nao aparece no sigaa
+sistemas | URGENTE matricula nao foi
+sistemas | atestado de matricula da erro
+sistemas | turma sumiu do sigaa
+sistemas | moodle nao envia trabalho
+sistemas | frequencia zerada no sistema
+sistemas | historico errado
+sistemas | trancamento nao funciona
+sistemas | declaracao sai em branco
+sistemas | ira errado
+sistemas | moodle sem a atividade
+sistemas | sigaa tela branca
+sistemas | botao de matricula sumiu
+sistemas | resultado da matricula nao saiu
+sistemas | sistema do ru sem creditos
+sistemas | comprovante com curso errado
+sistemas | monitoria nao inscreve
+sistemas | relatorio de bolsa nao envia
+sistemas | plano de estudos nao gera
+sistemas | disciplina indeferida sem motivo
+sistemas | calendario do sigaa errado
+sistemas | forum do moodle sumiu
+sistemas | nota da prova final nao lancada no sistema
+sistemas | sigaa lento demais

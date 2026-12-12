@@ -1,0 +1,1248 @@
+id,texto,categoria,autor,conjunto
+CH0001,"nao consigo entrar no sigaa de jeito nenhum, diz q a senha ta errada mas eu tenho ctz q ta certa",acesso,A01,treino
+CH0002,esqueci minha senha do email institucional e o link de recuperar manda pro proprio email institucional kkk como faz,acesso,A01,treino
+CH0003,"minha conta ta bloqueada dps q eu errei a senha umas 5 vezes, me ajuda pfv",acesso,A01,treino
+CH0004,"sou calouro e ainda nao recebi login nenhum, como eu crio minha conta?",acesso,A01,treino
+CH0005,o sistema pede pra trocar a senha toda hora e agora nao aceita nenhuma senha nova,acesso,A01,treino
+CH0006,gente meu usuario sumiu?? tento logar e fala q usuario nao existe,acesso,A01,treino
+CH0007,nao chega o codigo de verificacao no meu celular pra entrar na conta,acesso,A01,treino
+CH0008,"troquei de celular e perdi o autenticador, agora nao consigo logar em nada",acesso,A01,treino
+CH0009,tentei redefinir a senha mas o link que chegou ja tava expirado,acesso,A01,treino
+CH0010,alguem pode resetar minha senha? to sem acesso a nada desde ontem,acesso,A01,treino
+CH0011,"meu email da universidade nao abre, fala q a conta foi desativada mas eu to matriculado",acesso,A01,treino
+CH0012,criei a senha nova e ele diz que nao atende os requisitos mas nao fala quais sao,acesso,A01,treino
+CH0013,preciso usar o computador do lab mas meu login nao funciona nas maquinas de la,acesso,A01,treino
+CH0014,digitei meu cpf no esqueci a senha e diz que nao tem cadastro,acesso,A01,treino
+CH0015,to tentando entrar no email pelo celular e fica pedindo senha infinitamente,acesso,A01,treino
+CH0016,"pq minha senha expira todo mes mds, expirou de novo e nao consigo trocar",acesso,A01,treino
+CH0017,"meu nome de usuario ta com erro de digitacao, da pra corrigir? nao consigo logar com o certo",acesso,A01,treino
+CH0018,"recebi um email falando q minha conta ia ser suspensa se eu nao clicasse no link, cliquei e agora a senha nao funciona",acesso,A01,treino
+CH0019,nao lembro qual email eu coloquei como recuperacao e preciso recuperar a conta,acesso,A01,treino
+CH0020,a verificacao em duas etapas ta pedindo um codigo q nunca chega,acesso,A01,treino
+CH0021,"consigo entrar no pc mas nao no email, sao senhas diferentes? to confuso",acesso,A01,treino
+CH0022,minha conta foi bloqueada por atividade suspeita mas fui eu mesmo q loguei de casa,acesso,A01,treino
+CH0023,preciso de acesso a pasta compartilhada do grupo de estudo mas aparece acesso negado,acesso,A01,treino
+CH0024,"aparece sua sessao expirou toda vez q tento logar, ja limpei tudo",acesso,A01,treino
+CH0025,fiz o cadastro e ate agora nao recebi o email de ativacao da conta,acesso,A01,treino
+CH0026,"o wifi do bloco ta caindo toda hora, nao consigo nem baixar um pdf",rede,A01,treino
+CH0027,conecto no eduroam e fica conectado sem internet,rede,A01,treino
+CH0028,"a internet da biblioteca ta mt lenta hj, tipo carregando video em 144p",rede,A01,treino
+CH0029,"meu notebook nao acha a rede wifi da universidade, so a dos outros predios",rede,A01,treino
+CH0030,"o cabo de rede da bancada 3 do lab nao funciona, o pc fica sem internet",rede,A01,treino
+CH0031,"a pagina de login do wifi nao abre, fica so carregando",rede,A01,treino
+CH0032,"nao consigo acessar o site do github pela rede da faculdade, ta bloqueado?",rede,A01,treino
+CH0033,"a net cai toda vez q chove kkk serio, no bloco 2",rede,A01,treino
+CH0034,"internet do ru ta pessima, nao da nem pra mandar mensagem",rede,A01,treino
+CH0035,"meu celular conecta no wifi mas o notebook nao, ja reiniciei",rede,A01,treino
+CH0036,"o ping ta altissimo na rede do lab, as aulas online travam tudo",rede,A01,treino
+CH0037,"a vpn da universidade nao conecta de casa, fica tentando e da timeout",rede,A01,treino
+CH0038,"o sinal do wifi na sala 15 eh quase zero, so pega no corredor",rede,A01,treino
+CH0039,o roteador do centro academico ta piscando laranja e ninguem tem internet,rede,A01,treino
+CH0040,"nao consigo baixar nada pesado, parece q tem limite de velocidade",rede,A01,treino
+CH0041,wifi da residencia universitaria caiu desde ontem a noite,rede,A01,treino
+CH0042,o site do professor nao abre na rede da ufc mas abre no 4g,rede,A01,treino
+CH0043,fica dando falha ao obter endereco ip quando conecto no wifi,rede,A01,treino
+CH0044,"a rede eduroam sumiu da lista de redes, so aparece a de visitante",rede,A01,treino
+CH0045,no auditorio nao tem wifi nenhum e a gente precisa pra apresentacao,rede,A01,treino
+CH0046,"o discord nao conecta na rede da faculdade, sera q bloquearam",rede,A01,treino
+CH0047,"o pc do lab ta com aquele globo com x embaixo, sem rede",rede,A01,treino
+CH0048,a conexao fica caindo e voltando de 5 em 5 minutos,rede,A01,treino
+CH0049,alguem desligou o switch do lab? nenhum pc tem internet,rede,A01,treino
+CH0050,"download do vscode parando no meio, a rede ta instavel demais",rede,A01,treino
+CH0051,"o pc da bancada 7 nao liga, aperto o botao e nada acontece",hardware,A01,treino
+CH0052,a impressora da coordenacao ta atolando papel toda hora,hardware,A01,treino
+CH0053,o projetor da sala 12 ta com a imagem toda amarelada,hardware,A01,treino
+CH0054,o mouse do lab 2 ta com o clique quebrado,hardware,A01,treino
+CH0055,o teclado do pc 14 ta faltando a tecla espaco kkk,hardware,A01,treino
+CH0056,o monitor fica piscando e dps apaga sozinho,hardware,A01,treino
+CH0057,"o pc do lab faz um barulho tipo ventoinha raspando, assustador",hardware,A01,treino
+CH0058,o computador desliga sozinho dps de uns 10 min ligado,hardware,A01,treino
+CH0059,o cabo de forca da bancada ta solto e o pc fica desligando,hardware,A01,treino
+CH0060,"o projetor nao liga, a luz fica piscando vermelha",hardware,A01,treino
+CH0061,o fone do lab de idiomas so sai som de um lado,hardware,A01,treino
+CH0062,a impressora ta imprimindo tudo com uma faixa preta no meio,hardware,A01,treino
+CH0063,o monitor ta com uma mancha roxa no canto,hardware,A01,treino
+CH0064,"o cabo hdmi da sala ta com mau contato, a imagem some",hardware,A01,treino
+CH0065,a camera do pc da sala de estudos ta com a lente rachada,hardware,A01,treino
+CH0066,"o pc ta esquentando mt e travando, o gabinete ta pelando",hardware,A01,treino
+CH0067,caiu agua no teclado do pc 5 e agora umas teclas nao funcionam,hardware,A01,treino
+CH0068,a impressora 3d do lab ta com o bico entupido,hardware,A01,treino
+CH0069,o nobreak do lab ta apitando sem parar,hardware,A01,treino
+CH0070,a tela do pc ficou toda listrada de repente,hardware,A01,treino
+CH0071,a porta usb da frente do pc nao reconhece pendrive nenhum,hardware,A01,treino
+CH0072,o controle do projetor sumiu e sem ele nao liga,hardware,A01,treino
+CH0073,o pc demora tipo 10 min pra ligar e faz bipes estranhos,hardware,A01,treino
+CH0074,a caixa de som da sala ta chiando mt alto,hardware,A01,treino
+CH0075,o carregador do notebook do emprestimo da biblioteca nao funciona,hardware,A01,treino
+CH0076,preciso instalar o python no pc do lab mas pede senha de administrador,software,A01,treino
+CH0077,"o word ta pedindo ativacao, diz que a licenca expirou",software,A01,treino
+CH0078,o vscode do lab ta travando toda vez q abro um projeto,software,A01,treino
+CH0079,da pra instalar o android studio nas maquinas do lab 3?,software,A01,treino
+CH0080,o antivirus ta bloqueando o programa da aula de redes,software,A01,treino
+CH0081,o excel fecha sozinho quando abro planilha grande,software,A01,treino
+CH0082,"o chrome do pc ta cheio de propaganda e abrindo site estranho, acho q tem virus",software,A01,treino
+CH0083,"o matlab nao abre, da erro de licenca",software,A01,treino
+CH0084,preciso do r e rstudio instalados pra aula de estatistica,software,A01,treino
+CH0085,o windows ta atualizando ha 2 horas e nao termina,software,A01,treino
+CH0086,o leitor de pdf nao abre os arquivos do professor,software,A01,treino
+CH0087,o java ta na versao errada e o projeto nao compila,software,A01,treino
+CH0088,o teams fica dando erro e nao entra na reuniao,software,A01,treino
+CH0089,o eclipse do lab nao acha o jdk,software,A01,treino
+CH0090,o pc pede pra atualizar o windows e trava em 30%,software,A01,treino
+CH0091,o photoshop do lab de design ta pedindo licenca de novo,software,A01,treino
+CH0092,instalei uma extensao e agora o navegador nao abre,software,A01,treino
+CH0093,"o docker nao roda nos pcs do lab, precisa habilitar alguma coisa",software,A01,treino
+CH0094,o libreoffice ta desconfigurando meus slides,software,A01,treino
+CH0095,"o zoom nao instala, da erro no meio da instalacao",software,A01,treino
+CH0096,"o git nao ta instalado no lab, tem como colocar?",software,A01,treino
+CH0097,o pc ta lento demais por causa de um programa q abre sozinho no inicio,software,A01,treino
+CH0098,o compilador de c nao funciona no terminal do lab,software,A01,treino
+CH0099,o powerpoint trava ao inserir video,software,A01,treino
+CH0100,"o autocad do lab ta em ingles, da pra mudar pra portugues?",software,A01,treino
+CH0101,"o sigaa nao mostra minha turma de calculo, mas eu me matriculei",sistemas,A01,treino
+CH0102,minha nota da ap1 nao apareceu no sigaa ainda e o prof diz q lancou,sistemas,A01,treino
+CH0103,o periodo de matricula abriu mas o botao de matricular nao aparece pra mim,sistemas,A01,treino
+CH0104,"nao consigo emitir o atestado de matricula, da erro na hora de gerar o pdf",sistemas,A01,treino
+CH0105,o historico ta mostrando uma disciplina q eu nunca fiz,sistemas,A01,treino
+CH0106,"o sigaa ta fora do ar desde de manha, alguem sabe algo",sistemas,A01,treino
+CH0107,tentei trancar uma disciplina e o sistema diz q o prazo acabou mas ainda ta no prazo,sistemas,A01,treino
+CH0108,o moodle nao mostra a atividade q o professor postou,sistemas,A01,treino
+CH0109,minha frequencia ta zerada no sistema mas eu fui em todas as aulas,sistemas,A01,treino
+CH0110,o ira ta calculado errado no meu historico,sistemas,A01,treino
+CH0111,nao aparece a opcao de solicitar aproveitamento de disciplina,sistemas,A01,treino
+CH0112,o comprovante de matricula sai com meu curso errado,sistemas,A01,treino
+CH0113,"o sistema da bolsa nao deixa eu enviar o relatorio, da erro 500",sistemas,A01,treino
+CH0114,no sigaa minha turma aparece como aguardando processamento faz uma semana,sistemas,A01,treino
+CH0115,"o moodle nao deixa enviar o trabalho, diz q o arquivo eh grande demais",sistemas,A01,treino
+CH0116,o resultado da matricula nao saiu ainda e as aulas ja comecaram,sistemas,A01,treino
+CH0117,"meu nome social nao aparece no sistema academico, so o nome antigo",sistemas,A01,treino
+CH0118,o calendario no sigaa ta com as datas do semestre passado,sistemas,A01,treino
+CH0119,"nao consigo me inscrever na monitoria pelo sistema, o botao nao faz nada",sistemas,A01,treino
+CH0120,a declaracao de vinculo sai em branco,sistemas,A01,treino
+CH0121,o sistema do ru nao mostra meus creditos de refeicao,sistemas,A01,treino
+CH0122,o forum da turma no moodle sumiu,sistemas,A01,treino
+CH0123,minha matricula em optativa foi indeferida sem motivo no sistema,sistemas,A01,treino
+CH0124,"o sigaa nao carrega a pagina de notas, fica tela branca",sistemas,A01,treino
+CH0125,preciso imprimir o plano de estudos mas o relatorio nao gera,sistemas,A01,treino
+CH0126,"Prezados, não estou conseguindo acessar o SIGAA com minha senha habitual. O sistema informa ""usuário ou senha inválidos"". Poderiam verificar, por gentileza?",acesso,A02,treino
+CH0127,Boa tarde. Minha conta de e-mail institucional foi bloqueada após diversas tentativas de login. Solicito o desbloqueio.,acesso,A02,treino
+CH0128,"Prezada equipe, gostaria de redefinir minha senha de rede, pois a atual expirou durante minhas férias.",acesso,A02,treino
+CH0129,Solicito a criação de conta de acesso para um professor visitante que iniciará atividades no departamento na próxima semana.,acesso,A02,treino
+CH0130,"Ao tentar entrar no e-mail institucional, recebo a mensagem de que minha conta está desativada. Sou docente efetiva do departamento.",acesso,A02,treino
+CH0131,"Bom dia. A autenticação em duas etapas foi ativada na minha conta, porém não recebo o código por SMS.",acesso,A02,treino
+CH0132,"Prezados, troquei de aparelho celular e perdi o aplicativo autenticador. Como posso recuperar o acesso à minha conta?",acesso,A02,treino
+CH0133,Solicito permissão de acesso à pasta compartilhada da coordenação do programa de pós-graduação.,acesso,A02,treino
+CH0134,"Recebi uma mensagem suspeita solicitando a confirmação da minha senha e, infelizmente, informei os dados. Peço o bloqueio e a troca imediata da senha.",acesso,A02,treino
+CH0135,Não consigo entrar no computador do gabinete; a senha de rede não é mais aceita desde a última atualização.,acesso,A02,treino
+CH0136,Gostaria de saber o procedimento para alterar o e-mail de recuperação vinculado à minha conta institucional.,acesso,A02,treino
+CH0137,"A página de redefinição de senha informa que meu CPF não está cadastrado, embora eu utilize os sistemas há anos.",acesso,A02,treino
+CH0138,"Prezados, minha monitora precisa de acesso de leitura à pasta da disciplina no servidor de arquivos. Como devo solicitar?",acesso,A02,treino
+CH0139,O link de redefinição de senha enviado ao meu e-mail pessoal aparece como expirado no momento em que clico.,acesso,A02,treino
+CH0140,"Desde ontem, ao acessar o webmail, sou redirecionada repetidamente para a tela de login sem conseguir entrar.",acesso,A02,treino
+CH0141,"Solicito a reativação temporária da conta de e-mail de uma ex-orientanda, necessária para recuperação de dados de pesquisa.",acesso,A02,treino
+CH0142,Minha senha foi alterada sem que eu solicitasse. Temo que a conta tenha sido invadida.,acesso,A02,treino
+CH0143,"Bom dia, ao tentar criar nova senha, o sistema recusa todas as combinações, sem indicar quais requisitos não foram atendidos.",acesso,A02,treino
+CH0144,Gostaria de cancelar o acesso de um ex-bolsista à pasta compartilhada do laboratório.,acesso,A02,treino
+CH0145,"Prezados, o usuário cadastrado em meu nome contém um erro de grafia, o que impede meu login no sistema de autenticação.",acesso,A02,treino
+CH0146,"Não consigo acessar a conta institucional pelo aplicativo de e-mail do celular, apenas pelo navegador.",acesso,A02,treino
+CH0147,"Recebo o aviso ""conta temporariamente bloqueada por motivos de segurança"". Peço orientação.",acesso,A02,treino
+CH0148,Solicito permissão de administrador no computador do laboratório de pesquisa para gerenciar os usuários dos alunos.,acesso,A02,treino
+CH0149,Fui nomeada coordenadora e preciso do perfil de acesso correspondente. Atualmente só tenho perfil docente.,acesso,A02,treino
+CH0150,"Prezados, minha senha expira com muita frequência. É possível ajustar essa política para minha conta?",acesso,A02,treino
+CH0151,"Prezados, a rede sem fio no bloco de professores está instável desde segunda-feira, com quedas frequentes.",rede,A02,treino
+CH0152,O ponto de rede do meu gabinete parou de funcionar. O computador indica cabo de rede desconectado.,rede,A02,treino
+CH0153,"Boa tarde. Durante as aulas, a conexão no auditório é insuficiente para exibir vídeos online.",rede,A02,treino
+CH0154,Não consigo me conectar à VPN institucional para acessar os periódicos de casa.,rede,A02,treino
+CH0155,"A rede eduroam conecta, porém nenhuma página carrega. Poderiam verificar?",rede,A02,treino
+CH0156,"Solicito a instalação de um ponto de rede adicional no laboratório de pesquisa, que recebeu novos equipamentos.",rede,A02,treino
+CH0157,"A velocidade da internet na sala de reuniões está muito abaixo do normal, inviabilizando videoconferências.",rede,A02,treino
+CH0158,"O site de uma revista científica está inacessível a partir da rede da universidade, mas funciona em outras redes.",rede,A02,treino
+CH0159,"Bom dia, a rede Wi-Fi não aparece no meu notebook na sala 108, embora apareça em salas vizinhas.",rede,A02,treino
+CH0160,As videochamadas com colaboradores externos caem constantemente quando estou na rede cabeada do departamento.,rede,A02,treino
+CH0161,"Prezados, o acesso ao portal de periódicos fora do campus por meio do proxy deixou de funcionar.",rede,A02,treino
+CH0162,A conexão de internet do laboratório está intermitente desde a queda de energia de ontem.,rede,A02,treino
+CH0163,"Ao conectar o notebook pelo cabo na sala de aula, não obtenho endereço IP.",rede,A02,treino
+CH0164,Solicito liberação no firewall para um serviço de compartilhamento de dados utilizado em projeto internacional.,rede,A02,treino
+CH0165,A sala 210 não possui sinal de Wi-Fi suficiente para os alunos realizarem atividades em sala.,rede,A02,treino
+CH0166,"Prezados, o envio de arquivos grandes para o repositório externo falha sistematicamente na rede institucional.",rede,A02,treino
+CH0167,A rede de visitantes não está disponível para os participantes do seminário que organizarei amanhã. Seria possível habilitá-la?,rede,A02,treino
+CH0168,"Boa tarde, o roteador da sala de estudos dos pós-graduandos aparenta estar desligado.",rede,A02,treino
+CH0169,"Estou sem acesso à internet no gabinete; o ícone indica ""acesso limitado"".",rede,A02,treino
+CH0170,A conexão com o servidor de arquivos do departamento está extremamente lenta.,rede,A02,treino
+CH0171,"Gostaria de saber se é possível ampliar a cobertura da rede sem fio para a área externa do prédio, onde ocorrem atividades de campo.",rede,A02,treino
+CH0172,"A VPN conecta, mas não consigo alcançar os servidores internos através dela.",rede,A02,treino
+CH0173,"Prezados, o ponto de acesso do corredor do segundo andar emite luz vermelha e a rede está indisponível.",rede,A02,treino
+CH0174,"A rede cabeada do laboratório de ensino caiu durante a aula prática, prejudicando a atividade.",rede,A02,treino
+CH0175,Há bloqueio de plataformas de videoconferência na rede administrativa? Não consigo iniciar chamadas.,rede,A02,treino
+CH0176,"Prezados, o projetor da sala 105 não está ligando. A lâmpada parece queimada.",hardware,A02,treino
+CH0177,O computador do meu gabinete não inicializa; ouço apenas bipes contínuos.,hardware,A02,treino
+CH0178,A impressora do departamento apresenta atolamento de papel recorrente.,hardware,A02,treino
+CH0179,"Solicito a substituição do monitor do gabinete, que apresenta linhas verticais na tela.",hardware,A02,treino
+CH0180,Bom dia. O teclado do computador da sala de aula está com várias teclas sem funcionar.,hardware,A02,treino
+CH0181,O cabo HDMI disponível no auditório está danificado e não transmite imagem.,hardware,A02,treino
+CH0182,O notebook institucional sob minha responsabilidade não carrega mais a bateria.,hardware,A02,treino
+CH0183,A impressora multifuncional não está digitalizando documentos; o scanner faz ruído e para.,hardware,A02,treino
+CH0184,"Prezados, a mesa de som do auditório apresenta chiado intenso nos microfones.",hardware,A02,treino
+CH0185,"O computador desliga sem aviso durante o uso, geralmente após alguns minutos.",hardware,A02,treino
+CH0186,"Solicito verificação do nobreak do laboratório, que está emitindo alarme sonoro.",hardware,A02,treino
+CH0187,"A tela do computador da sala de reuniões permanece preta, embora o equipamento ligue.",hardware,A02,treino
+CH0188,"O mouse sem fio da sala de aula não responde, mesmo após a troca das pilhas.",hardware,A02,treino
+CH0189,"Bom dia, a câmera de videoconferência da sala de reuniões caiu e está com o suporte quebrado.",hardware,A02,treino
+CH0190,O ventilador do computador do gabinete está fazendo um ruído alto e constante.,hardware,A02,treino
+CH0191,A impressora imprime as páginas com manchas de toner.,hardware,A02,treino
+CH0192,O disco rígido do meu computador apresenta ruídos estranhos e temo perder dados.,hardware,A02,treino
+CH0193,"Solicito o conserto da lousa digital da sala 302, que não responde ao toque.",hardware,A02,treino
+CH0194,O projetor da sala 110 exibe imagem com cores distorcidas.,hardware,A02,treino
+CH0195,O computador do laboratório de microscopia apresenta superaquecimento.,hardware,A02,treino
+CH0196,As portas USB do meu computador deixaram de funcionar.,hardware,A02,treino
+CH0197,"Prezados, o microfone de lapela do auditório não está captando áudio.",hardware,A02,treino
+CH0198,Solicito a instalação de um segundo monitor no meu gabinete.,hardware,A02,treino
+CH0199,A fonte do computador da secretaria queimou após a oscilação de energia.,hardware,A02,treino
+CH0200,O leitor de cartões do computador não reconhece nenhum cartão de memória.,hardware,A02,treino
+CH0201,"Prezados, solicito a instalação do software SPSS no computador do meu gabinete.",software,A02,treino
+CH0202,O Microsoft Word exibe mensagem de produto não licenciado.,software,A02,treino
+CH0203,Gostaria de instalar o LaTeX e um editor nos computadores do laboratório de ensino.,software,A02,treino
+CH0204,O antivírus identificou uma ameaça em meu computador e não consegue removê-la.,software,A02,treino
+CH0205,"Após a atualização do Windows, o programa de gerenciamento de referências deixou de funcionar.",software,A02,treino
+CH0206,Solicito a instalação do R e do RStudio no laboratório para a disciplina de bioestatística.,software,A02,treino
+CH0207,O Excel trava ao abrir planilhas com macros.,software,A02,treino
+CH0208,O navegador abre páginas de propaganda automaticamente; suspeito de software malicioso.,software,A02,treino
+CH0209,"Bom dia, o leitor de PDF não permite assinar documentos digitalmente.",software,A02,treino
+CH0210,O PowerPoint fecha inesperadamente ao apresentar slides com vídeos.,software,A02,treino
+CH0211,"Preciso atualizar o MATLAB para a versão mais recente, exigida por um pacote de pesquisa.",software,A02,treino
+CH0212,O programa de videoconferência não reconhece o áudio do computador após a atualização.,software,A02,treino
+CH0213,Solicito a instalação do Zotero no computador do gabinete.,software,A02,treino
+CH0214,O Outlook não sincroniza o calendário desde ontem.,software,A02,treino
+CH0215,"Prezados, o sistema operacional do computador do laboratório está desatualizado e não suporta o software da disciplina.",software,A02,treino
+CH0216,O programa de análise estatística apresenta erro de licença ao iniciar.,software,A02,treino
+CH0217,Gostaria de saber se a universidade dispõe de licença do ArcGIS para uso em sala de aula.,software,A02,treino
+CH0218,O computador ficou extremamente lento após a instalação de uma atualização.,software,A02,treino
+CH0219,Solicito a desinstalação de programas desnecessários no computador da sala de aula.,software,A02,treino
+CH0220,O Teams não permite compartilhar a tela durante as aulas.,software,A02,treino
+CH0221,"Ao abrir arquivos do Word recebidos por e-mail, o programa informa que o arquivo está corrompido.",software,A02,treino
+CH0222,Solicito a instalação dos drivers atualizados da impressora em meu computador.,software,A02,treino
+CH0223,O Python instalado no laboratório não possui as bibliotecas necessárias para a aula prática.,software,A02,treino
+CH0224,O software de projeção da lousa digital precisa ser reinstalado.,software,A02,treino
+CH0225,A planilha compartilhada do OneDrive não sincroniza as alterações.,software,A02,treino
+CH0226,"Prezados, não consigo lançar as notas da turma no SIGAA; o botão de salvar não responde.",sistemas,A02,treino
+CH0227,O diário de classe da disciplina não aparece em minha lista de turmas.,sistemas,A02,treino
+CH0228,"Ao consolidar as notas da turma, o sistema exibe mensagem de erro inesperado.",sistemas,A02,treino
+CH0229,O SIGAA não permite registrar as frequências das aulas anteriores a esta semana.,sistemas,A02,treino
+CH0230,Solicito a correção da carga horária da disciplina exibida no sistema acadêmico.,sistemas,A02,treino
+CH0231,O processo que abri no SEI não aparece na unidade de destino.,sistemas,A02,treino
+CH0232,"A turma da disciplina optativa não foi criada no sistema, embora aprovada pelo colegiado.",sistemas,A02,treino
+CH0233,"Bom dia, o Moodle não está sincronizando a lista de alunos matriculados na turma.",sistemas,A02,treino
+CH0234,O sistema não permite que eu cadastre o plano de curso da disciplina.,sistemas,A02,treino
+CH0235,"Ao tentar assinar um despacho no SEI, o documento permanece com status pendente.",sistemas,A02,treino
+CH0236,O relatório de alunos matriculados gerado pelo SIGAA está incompleto.,sistemas,A02,treino
+CH0237,As notas lançadas na semana passada desapareceram do sistema.,sistemas,A02,treino
+CH0238,"Prezados, o sistema de submissão de projetos de extensão está fora do ar.",sistemas,A02,treino
+CH0239,A avaliação institucional dos docentes não carrega na página do SIGAA.,sistemas,A02,treino
+CH0240,O sistema não permite a reabertura do diário para correção de nota.,sistemas,A02,treino
+CH0241,Solicito verificação: a orientação de um aluno de mestrado não consta no meu perfil no sistema de pós-graduação.,sistemas,A02,treino
+CH0242,O calendário de bancas no sistema de pós-graduação está exibindo datas incorretas.,sistemas,A02,treino
+CH0243,O Moodle não exibe as notas das atividades para os alunos.,sistemas,A02,treino
+CH0244,A emissão de declaração de docência no sistema gera um documento em branco.,sistemas,A02,treino
+CH0245,O módulo de pesquisa do SIGAA não permite cadastrar novos projetos.,sistemas,A02,treino
+CH0246,"Bom dia, a matrícula de um aluno especial não foi registrada no sistema, embora aprovada.",sistemas,A02,treino
+CH0247,A solicitação de diárias no SIPAC está travada na etapa de autorização.,sistemas,A02,treino
+CH0248,O sistema exibe minha turma com horário diferente do aprovado pelo departamento.,sistemas,A02,treino
+CH0249,Não consigo anexar o plano de ensino no SIGAA; ocorre erro no upload.,sistemas,A02,treino
+CH0250,O Moodle apresenta lentidão extrema durante a aplicação de provas online.,sistemas,A02,treino
+CH0251,Senha do SIPAC expirou. Solicito redefinição. Setor de compras.,acesso,A03,treino
+CH0252,Usuário bloqueado no computador da secretaria após tentativas erradas de senha.,acesso,A03,treino
+CH0253,Servidor novo lotado na divisão de pessoal precisa de conta de rede e e-mail.,acesso,A03,treino
+CH0254,Solicito permissão no módulo de patrimônio para o servidor recém-chegado ao setor.,acesso,A03,treino
+CH0255,Não recebo o código de verificação para entrar no e-mail institucional.,acesso,A03,treino
+CH0256,Esqueci a senha da conta institucional. O link de recuperação não chega.,acesso,A03,treino
+CH0257,Favor remover o acesso do servidor aposentado às pastas da divisão.,acesso,A03,treino
+CH0258,A conta de e-mail do setor de protocolo está bloqueada.,acesso,A03,treino
+CH0259,Preciso da senha do e-mail compartilhado do setor; o antigo responsável saiu e não repassou.,acesso,A03,treino
+CH0260,Login no computador da recepção não aceita a senha nova.,acesso,A03,treino
+CH0261,Solicito permissão de escrita na pasta Contratos 2026 do servidor de arquivos.,acesso,A03,treino
+CH0262,Conta de estagiário expirou. Solicito prorrogação do acesso até o fim do contrato.,acesso,A03,treino
+CH0263,"Ao entrar no SEI aparece ""usuário sem permissão"" para minha unidade.",acesso,A03,treino
+CH0264,Recebi e-mail pedindo para validar a senha e cliquei sem querer. O que faço?,acesso,A03,treino
+CH0265,Conta suspensa após viagem; aparentemente o login do exterior foi bloqueado.,acesso,A03,treino
+CH0266,"Não consigo trocar a senha, o sistema diz que a senha atual está incorreta.",acesso,A03,treino
+CH0267,Solicito criação de usuário genérico para o balcão de atendimento.,acesso,A03,treino
+CH0268,Perdi o celular com o autenticador. Necessário reset do segundo fator.,acesso,A03,treino
+CH0269,"Acesso negado ao abrir a pasta da folha de pagamento, antes eu conseguia.",acesso,A03,treino
+CH0270,Nome de usuário duplicado; o sistema me loga na conta de outro servidor com mesmo nome.,acesso,A03,treino
+CH0271,Preciso cadastrar e-mail alternativo para recuperação de senha.,acesso,A03,treino
+CH0272,Perfil de acesso não foi atualizado após mudança de lotação. Favor ajustar.,acesso,A03,treino
+CH0273,"Sistema pede para alterar a senha no primeiro acesso, mas dá erro ao salvar.",acesso,A03,treino
+CH0274,Solicito desativação da conta de ex-terceirizado do setor.,acesso,A03,treino
+CH0275,"Webmail informa ""credenciais inválidas"" mesmo com a senha correta.",acesso,A03,treino
+CH0276,Sem internet na sala 12 do bloco administrativo desde as 8h.,rede,A03,treino
+CH0277,Ponto de rede da mesa 4 da divisão de compras sem sinal.,rede,A03,treino
+CH0278,Wi-Fi do setor de protocolo muito lento no período da tarde.,rede,A03,treino
+CH0279,Impressora de rede não é encontrada pelos computadores do setor. Ela está ligada e com papel.,rede,A03,treino
+CH0280,Solicito novo ponto de rede para a mesa que foi remanejada.,rede,A03,treino
+CH0281,Pasta de rede do setor inacessível; o servidor de arquivos não responde.,rede,A03,treino
+CH0282,Conexão sem fio cai sempre que o micro-ondas da copa é ligado.,rede,A03,treino
+CH0283,"Switch do almoxarifado com luzes apagadas, setor todo sem rede.",rede,A03,treino
+CH0284,Internet funcionando só em alguns computadores do setor.,rede,A03,treino
+CH0285,VPN não conecta no notebook para teletrabalho.,rede,A03,treino
+CH0286,"Site do banco bloqueado na rede administrativa, necessário para pagamentos.",rede,A03,treino
+CH0287,"Cabo de rede da recepção rompido pela cadeira, computador sem conexão.",rede,A03,treino
+CH0288,Rede sem fio não alcança a sala de arquivo no subsolo.,rede,A03,treino
+CH0289,Videoconferência com a reitoria travando por falta de banda.,rede,A03,treino
+CH0290,Computador recebe IP errado e não navega.,rede,A03,treino
+CH0291,"Após mudança de sala, o computador não conecta à rede.",rede,A03,treino
+CH0292,Rede lenta para enviar arquivos ao servidor de backup.,rede,A03,treino
+CH0293,"Solicito liberação de acesso ao portal de compras governamentais, bloqueado pelo firewall.",rede,A03,treino
+CH0294,Ponto de acesso Wi-Fi do hall caiu.,rede,A03,treino
+CH0295,Telefone IP sem linha e computador sem internet ao mesmo tempo.,rede,A03,treino
+CH0296,Rede instável desde a manutenção elétrica do prédio.,rede,A03,treino
+CH0297,Teletrabalho: VPN conecta mas cai a cada 10 minutos.,rede,A03,treino
+CH0298,Ping alto para o servidor do sistema de folha.,rede,A03,treino
+CH0299,Notebook não identifica nenhuma rede sem fio no prédio anexo.,rede,A03,treino
+CH0300,Necessário cabo de rede maior para a mesa nova do setor.,rede,A03,treino
+CH0301,Impressora do setor com mensagem de toner vazio mesmo com cartucho novo.,hardware,A03,treino
+CH0302,Monitor da mesa 2 não liga.,hardware,A03,treino
+CH0303,Computador do protocolo reiniciando sozinho.,hardware,A03,treino
+CH0304,Scanner da divisão de pessoal travando o papel.,hardware,A03,treino
+CH0305,"Teclado com teclas grudando, solicito troca.",hardware,A03,treino
+CH0306,Solicito mouse novo para a recepção.,hardware,A03,treino
+CH0307,Nobreak do setor não segura o computador quando falta energia.,hardware,A03,treino
+CH0308,Gabinete fazendo barulho alto.,hardware,A03,treino
+CH0309,Impressora imprimindo folhas em branco.,hardware,A03,treino
+CH0310,Leitor de código de barras do almoxarifado não funciona.,hardware,A03,treino
+CH0311,Computador não liga após queda de energia.,hardware,A03,treino
+CH0312,Tela do notebook do setor quebrada.,hardware,A03,treino
+CH0313,Relógio de ponto com display apagado.,hardware,A03,treino
+CH0314,Impressora de etiquetas parou de puxar o papel.,hardware,A03,treino
+CH0315,"Webcam do computador da chefia sem imagem, lente aparentemente danificada.",hardware,A03,treino
+CH0316,Fonte do computador com cheiro de queimado.,hardware,A03,treino
+CH0317,Solicito troca do monitor por um maior para trabalho com planilhas.,hardware,A03,treino
+CH0318,Multifuncional da secretaria com display piscando e sem imprimir.,hardware,A03,treino
+CH0319,Estabilizador apitando.,hardware,A03,treino
+CH0320,Fone com microfone do atendimento quebrado.,hardware,A03,treino
+CH0321,Computador muito antigo. Solicito substituição do equipamento.,hardware,A03,treino
+CH0322,Impressora fazendo barulho de engrenagem.,hardware,A03,treino
+CH0323,HD externo de backup do setor caiu no chão e não liga mais.,hardware,A03,treino
+CH0324,Pendrive preso na porta USB do computador da recepção.,hardware,A03,treino
+CH0325,Projetor da sala de reuniões da administração com imagem fraca.,hardware,A03,treino
+CH0326,Solicito instalação do leitor de PDF no computador novo.,software,A03,treino
+CH0327,Excel apresenta erro ao abrir planilhas de orçamento.,software,A03,treino
+CH0328,Pacote Office não ativado no computador do setor.,software,A03,treino
+CH0329,"Antivírus desatualizado, exibindo alerta.",software,A03,treino
+CH0330,Necessário instalar o programa do token de assinatura digital.,software,A03,treino
+CH0331,Word fecha ao imprimir.,software,A03,treino
+CH0332,Windows solicitando atualização que não conclui.,software,A03,treino
+CH0333,Instalar navegador Firefox no computador da recepção.,software,A03,treino
+CH0334,Programa de compactação de arquivos não abre os anexos .rar.,software,A03,treino
+CH0335,"Outlook não envia e-mails, ficam presos na caixa de saída.",software,A03,treino
+CH0336,Solicito instalação do software de gestão de almoxarifado.,software,A03,treino
+CH0337,Planilhas abrem somente como leitura no Excel.,software,A03,treino
+CH0338,"Computador com vírus, arquivos com extensão estranha.",software,A03,treino
+CH0339,Leitor de PDF não imprime documentos grandes.,software,A03,treino
+CH0340,Programa do relógio de ponto precisa ser reinstalado.,software,A03,treino
+CH0341,Atualização do Java necessária para o módulo do banco.,software,A03,treino
+CH0342,Programa de videoconferência não instala por falta de permissão.,software,A03,treino
+CH0343,LibreOffice não abre arquivos do Excel corretamente.,software,A03,treino
+CH0344,Navegador com página inicial alterada sozinha.,software,A03,treino
+CH0345,Solicito instalação do driver do scanner.,software,A03,treino
+CH0346,Teams não abre após atualização.,software,A03,treino
+CH0347,Computador lento devido a muitos programas iniciando com o sistema.,software,A03,treino
+CH0348,Precisamos do software de OCR para digitalização de processos.,software,A03,treino
+CH0349,"Fonte tipográfica institucional não instalada, documentos ficam desconfigurados.",software,A03,treino
+CH0350,Calculadora do Windows sumiu do computador.,software,A03,treino
+CH0351,SIPAC não gera o relatório de patrimônio do setor.,sistemas,A03,treino
+CH0352,SEI não permite incluir documento externo no processo.,sistemas,A03,treino
+CH0353,Erro ao tramitar processo no SEI para a reitoria.,sistemas,A03,treino
+CH0354,"Requisição de material no SIPAC travada em ""aguardando autorização"" há dias.",sistemas,A03,treino
+CH0355,Sistema de folha exibindo valores divergentes no relatório mensal.,sistemas,A03,treino
+CH0356,Não aparece a opção de cadastrar empenho no SIPAC.,sistemas,A03,treino
+CH0357,SIGRH não mostra as férias do servidor já aprovadas.,sistemas,A03,treino
+CH0358,Relatório do SEI gerado sem os dados de março.,sistemas,A03,treino
+CH0359,Sistema de patrimônio com bem tombado em setor errado.,sistemas,A03,treino
+CH0360,Processo sumiu da caixa da unidade no SEI.,sistemas,A03,treino
+CH0361,SIPAC fora do ar.,sistemas,A03,treino
+CH0362,Erro ao gerar certidão no sistema de recursos humanos.,sistemas,A03,treino
+CH0363,Ponto eletrônico não registrou as entradas desta semana no sistema.,sistemas,A03,treino
+CH0364,Assinatura em bloco no SEI não é concluída.,sistemas,A03,treino
+CH0365,Sistema de diárias não calcula o valor da viagem.,sistemas,A03,treino
+CH0366,Sistema de protocolo duplicou o número do processo.,sistemas,A03,treino
+CH0367,SIGRH com lotação desatualizada do servidor.,sistemas,A03,treino
+CH0368,"Não consigo anexar nota fiscal no SIPAC, erro no envio.",sistemas,A03,treino
+CH0369,Relatório de frequência do sistema sai em branco.,sistemas,A03,treino
+CH0370,Atualização cadastral no SIGRH não salva.,sistemas,A03,treino
+CH0371,Pedido de compra no sistema exibindo valor zerado.,sistemas,A03,treino
+CH0372,SEI lento para abrir documentos.,sistemas,A03,treino
+CH0373,Sistema de contratos não lista os contratos vigentes.,sistemas,A03,treino
+CH0374,Módulo de almoxarifado do SIPAC não baixa o estoque após a saída.,sistemas,A03,treino
+CH0375,Solicitação de afastamento no sistema não chega à chefia.,sistemas,A03,treino
+CH0376,"Usuário aluno01 do laboratório bloqueado no AD após falhas de autenticação, favor desbloquear.",acesso,A04,treino
+CH0377,Preciso de credencial com privilégio de admin local nas máquinas do LAB-3 para instalar pacotes.,acesso,A04,treino
+CH0378,Senha da conta de serviço do laboratório expirou e os scripts de backup pararam de autenticar.,acesso,A04,treino
+CH0379,Solicito criação de 40 contas temporárias para a turma do curso de verão.,acesso,A04,treino
+CH0380,MFA da minha conta foi resetado pelo sistema e não consigo reconfigurar o TOTP.,acesso,A04,treino
+CH0381,"Alunos não conseguem logar nas estações do LAB-2, erro de relação de confiança com o domínio.",acesso,A04,treino
+CH0382,Revogar o acesso SSH do ex-bolsista ao servidor do laboratório.,acesso,A04,treino
+CH0383,"Conta de e-mail do laboratório bloqueada por envio massivo, provavelmente comprometida.",acesso,A04,treino
+CH0384,Solicito inclusão do meu usuário no grupo que administra as impressoras do centro.,acesso,A04,treino
+CH0385,"Perdi a senha de administrador da máquina de aquisição de dados, preciso de reset.",acesso,A04,treino
+CH0386,"Usuários do LAB-1 entram com perfil temporário, os perfis móveis não carregam.",acesso,A04,treino
+CH0387,Preciso de permissão de leitura no compartilhamento lab-dados para o professor visitante.,acesso,A04,treino
+CH0388,Login via LDAP falhando no servidor Linux do laboratório.,acesso,A04,treino
+CH0389,A senha de administrador das máquinas novas não foi informada pela equipe de implantação.,acesso,A04,treino
+CH0390,"Token de acesso ao repositório Git institucional expirou, solicito renovação.",acesso,A04,treino
+CH0391,Conta do monitor da disciplina não tem permissão para logar nas estações do laboratório.,acesso,A04,treino
+CH0392,Credenciais da conta de serviço da impressora 3D foram alteradas sem aviso.,acesso,A04,treino
+CH0393,"Aluno com conta duplicada no AD, uma delas está bloqueada.",acesso,A04,treino
+CH0394,Bloquear a conta de usuário que está compartilhando a senha com terceiros.,acesso,A04,treino
+CH0395,A política de senha exige troca a cada 30 dias para as contas do laboratório; é possível ajustar?,acesso,A04,treino
+CH0396,Solicito acesso ao painel de gerenciamento dos switches do prédio.,acesso,A04,treino
+CH0397,"Usuário não consegue autenticar no Wi-Fi corporativo com 802.1X, mensagem de credencial inválida.",acesso,A04,treino
+CH0398,Remover permissões de administrador de alunos que ganharam acesso indevidamente.,acesso,A04,treino
+CH0399,Login no webmail retorna erro de SSO após o redirecionamento.,acesso,A04,treino
+CH0400,Preciso redefinir a senha de um professor que está viajando e não consegue receber o código.,acesso,A04,treino
+CH0401,"LAB-3 sem conectividade, switch do rack aparentemente travado. Já fiz power cycle sem sucesso.",rede,A04,treino
+CH0402,"Máquinas do LAB-1 recebendo IP 169.254.x.x, o DHCP não responde.",rede,A04,treino
+CH0403,Perda de pacotes de cerca de 20% no link do bloco de engenharia.,rede,A04,treino
+CH0404,AP do segundo andar reiniciando a cada poucos minutos.,rede,A04,treino
+CH0405,Solicito liberação da porta 22 no firewall para acesso remoto ao servidor do laboratório.,rede,A04,treino
+CH0406,"Latência alta até o servidor de licenças, aplicações demorando a abrir.",rede,A04,treino
+CH0407,"Cabo de uplink do switch do LAB-2 danificado, precisa de substituição.",rede,A04,treino
+CH0408,Solicito VLAN separada para os equipamentos de IoT do projeto.,rede,A04,treino
+CH0409,DNS interno não resolve o nome do servidor de arquivos.,rede,A04,treino
+CH0410,Ponto de rede 2B-14 sem link.,rede,A04,treino
+CH0411,Throughput da rede cabeada limitado a 10 Mbps nas estações novas.,rede,A04,treino
+CH0412,"Interferência no Wi-Fi do laboratório de eletrônica, canal saturado.",rede,A04,treino
+CH0413,Solicito IP fixo para o servidor de aquisição de dados.,rede,A04,treino
+CH0414,"Proxy bloqueando o repositório do PyPI, alunos não conseguem baixar pacotes.",rede,A04,treino
+CH0415,"Loop de rede detectado no LAB-4, broadcast derrubando o segmento.",rede,A04,treino
+CH0416,VPN site-to-site com o campus do interior caiu.,rede,A04,treino
+CH0417,Eduroam sem cobertura no laboratório do subsolo.,rede,A04,treino
+CH0418,Necessário patch cord adicional no rack do LAB-3.,rede,A04,treino
+CH0419,"Navegação lenta, suspeito de saturação do link principal.",rede,A04,treino
+CH0420,Porta do switch negociando em half-duplex e gerando erros na estação do professor.,rede,A04,treino
+CH0421,"Certificado do portal cativo expirado, dispositivos não conectam na rede de visitantes.",rede,A04,treino
+CH0422,Servidor do laboratório inacessível de fora do campus mesmo com regra de NAT.,rede,A04,treino
+CH0423,Equipamentos de rede do prédio sem energia após a queda de luz.,rede,A04,treino
+CH0424,Wake-on-LAN não funciona nas máquinas do laboratório.,rede,A04,treino
+CH0425,Solicito aumento de banda para a sala de videoconferência.,rede,A04,treino
+CH0426,"Estação 12 do LAB-2 com memória RAM defeituosa, o teste de memória acusa erros.",hardware,A04,treino
+CH0427,"Fonte da estação 07 queimada, solicito substituição.",hardware,A04,treino
+CH0428,"HD da máquina do professor com setores defeituosos, SMART em alerta.",hardware,A04,treino
+CH0429,Monitor do LAB-1 com pixels mortos e backlight falhando.,hardware,A04,treino
+CH0430,Impressora laser do laboratório com fusor danificado.,hardware,A04,treino
+CH0431,"Cooler do processador da estação 3 travado, máquina superaquecendo.",hardware,A04,treino
+CH0432,Placa de vídeo da estação de renderização apresentando artefatos na imagem.,hardware,A04,treino
+CH0433,Bateria do nobreak do rack do laboratório no fim da vida útil.,hardware,A04,treino
+CH0434,Projetor do LAB-4 com lâmpada no limite de horas.,hardware,A04,treino
+CH0435,Teclado e mouse de 5 estações do LAB-3 com defeito.,hardware,A04,treino
+CH0436,Placa-mãe da estação 15 não passa do POST.,hardware,A04,treino
+CH0437,Osciloscópio USB não liga quando conectado.,hardware,A04,treino
+CH0438,Leitor biométrico da porta do laboratório inoperante.,hardware,A04,treino
+CH0439,"SSD da máquina de aquisição falhou, o sistema não inicializa.",hardware,A04,treino
+CH0440,Estabilizador da bancada 2 queimado.,hardware,A04,treino
+CH0441,Solicito upgrade de memória para as máquinas de simulação.,hardware,A04,treino
+CH0442,Monitor touch da bancada didática sem resposta ao toque.,hardware,A04,treino
+CH0443,Cabo de alimentação do servidor com mau contato.,hardware,A04,treino
+CH0444,Impressora 3D com mesa aquecida que não aquece.,hardware,A04,treino
+CH0445,Porta HDMI do notebook do laboratório quebrada.,hardware,A04,treino
+CH0446,Webcam do LAB-1 com conector USB danificado.,hardware,A04,treino
+CH0447,Estação 9 emitindo 3 bipes longos ao ligar.,hardware,A04,treino
+CH0448,Gabinete com ventoinha frontal solta e vibrando.,hardware,A04,treino
+CH0449,Disco do RAID do servidor de arquivos marcado como degradado.,hardware,A04,treino
+CH0450,Kit de microcontroladores com placas danificadas após curto-circuito.,hardware,A04,treino
+CH0451,Instalar Anaconda nas 30 estações do LAB-3 antes do início do semestre.,software,A04,treino
+CH0452,Licença do SolidWorks expirada no servidor de licenças.,software,A04,treino
+CH0453,"Imagem padrão do laboratório desatualizada, precisa incluir o Node.js.",software,A04,treino
+CH0454,Atualização do driver da placa de vídeo quebrou o CUDA na estação de deep learning.,software,A04,treino
+CH0455,Antivírus colocando o compilador MinGW em quarentena.,software,A04,treino
+CH0456,Deploy do Ubuntu 24.04 em dual boot nas máquinas do LAB-2.,software,A04,treino
+CH0457,"VirtualBox não inicia VMs, virtualização bloqueada por política de segurança do sistema.",software,A04,treino
+CH0458,Pacote do LaTeX faltando na imagem do laboratório.,software,A04,treino
+CH0459,Atualizar o Wireshark para a versão mais recente para a disciplina de redes.,software,A04,treino
+CH0460,Software de controle da impressora 3D trava ao fatiar modelos grandes.,software,A04,treino
+CH0461,Instalar o Packet Tracer nas estações do LAB-4.,software,A04,treino
+CH0462,O MATLAB não encontra o toolbox de processamento de sinais.,software,A04,treino
+CH0463,Windows Update falhando com erro 0x80070005 nas estações.,software,A04,treino
+CH0464,Software de congelamento do laboratório está apagando as configurações dos alunos.,software,A04,treino
+CH0465,Docker Desktop precisa do WSL2 habilitado nas máquinas.,software,A04,treino
+CH0466,LabVIEW não reconhece a placa de aquisição após atualização.,software,A04,treino
+CH0467,Atualizar o Eclipse e o JDK para a versão 21.,software,A04,treino
+CH0468,"Máquina infectada com ransomware, arquivos criptografados.",software,A04,treino
+CH0469,Solicito instalação do Arduino IDE no LAB-1.,software,A04,treino
+CH0470,GIMP e Inkscape faltando na imagem do laboratório de design.,software,A04,treino
+CH0471,Simulador de circuitos apresentando erro de biblioteca ausente.,software,A04,treino
+CH0472,Visual Studio corrompido após atualização parcial.,software,A04,treino
+CH0473,Agente de inventário consumindo 100% da CPU nas estações.,software,A04,treino
+CH0474,Licença por volume do Office não ativa nas máquinas recém-formatadas.,software,A04,treino
+CH0475,Driver da impressora do laboratório incompatível com o Windows 11.,software,A04,treino
+CH0476,Sistema de reserva de laboratórios não mostra as reservas da semana.,sistemas,A04,treino
+CH0477,SIGAA não lista o laboratório como espaço disponível para alocação de turmas.,sistemas,A04,treino
+CH0478,Sistema de chamados interno do centro não envia notificações.,sistemas,A04,treino
+CH0479,Módulo de patrimônio do SIPAC não registra a transferência dos equipamentos do laboratório.,sistemas,A04,treino
+CH0480,Erro ao lançar requisição de material de laboratório no SIPAC.,sistemas,A04,treino
+CH0481,Sistema de controle de acesso ao laboratório perdeu os horários cadastrados.,sistemas,A04,treino
+CH0482,Moodle não importa o arquivo de notas em CSV.,sistemas,A04,treino
+CH0483,Relatório de uso dos laboratórios no sistema retorna erro 500.,sistemas,A04,treino
+CH0484,Cadastro de bolsista no sistema de projetos não salva.,sistemas,A04,treino
+CH0485,Sistema de agendamento de equipamentos multiusuário fora do ar.,sistemas,A04,treino
+CH0486,SIGAA exibe horário de aula sobreposto para o mesmo laboratório.,sistemas,A04,treino
+CH0487,Integração do Moodle com o SIGAA não está criando as turmas automaticamente.,sistemas,A04,treino
+CH0488,SEI não gera o termo de responsabilidade dos equipamentos.,sistemas,A04,treino
+CH0489,Sistema de inventário mostra equipamentos baixados como ativos.,sistemas,A04,treino
+CH0490,Plataforma de projetos não permite anexar relatório técnico.,sistemas,A04,treino
+CH0491,Sistema de reservas duplicando agendamentos.,sistemas,A04,treino
+CH0492,Relatório de frequência do laboratório não exporta para PDF.,sistemas,A04,treino
+CH0493,Moodle com tempo de resposta acima de 30 s na página de questionários.,sistemas,A04,treino
+CH0494,Sistema de empréstimo de equipamentos não registra devoluções.,sistemas,A04,treino
+CH0495,Erro de banco de dados ao abrir a ficha do equipamento no SIPAC.,sistemas,A04,treino
+CH0496,SIGAA não carrega a lista de alunos da turma prática.,sistemas,A04,treino
+CH0497,Sistema de ocorrências do laboratório perdeu os registros do mês.,sistemas,A04,treino
+CH0498,Requisição de manutenção no SIPAC não chega à divisão de manutenção.,sistemas,A04,treino
+CH0499,Moodle com plugin de laboratório virtual quebrado após atualização da plataforma.,sistemas,A04,treino
+CH0500,Sistema de agendamento não envia e-mail de confirmação.,sistemas,A04,treino
+CH0501,"Olá, minha conta institucional expirou ao terminar a graduação, mas agora sou aluno de mestrado. Poderiam reativar?",acesso,A05,treino
+CH0502,"Não consigo acessar o portal de periódicos com meu login, aparece que não tenho vínculo ativo.",acesso,A05,treino
+CH0503,Gostaria de solicitar uma conta de acesso ao cluster de computação do programa de pós.,acesso,A05,treino
+CH0504,Meu acesso SSH ao servidor do grupo de pesquisa foi negado após a troca de senha.,acesso,A05,treino
+CH0505,Esqueci a senha do e-mail institucional e não tenho mais acesso ao e-mail de recuperação.,acesso,A05,treino
+CH0506,Meu login ainda aparece como aluno de graduação e não consigo acessar as funções de pós.,acesso,A05,treino
+CH0507,Fui bloqueado no sistema de autenticação depois de tentar logar no notebook novo.,acesso,A05,treino
+CH0508,Preciso de permissão na pasta compartilhada do laboratório para depositar os dados do experimento.,acesso,A05,treino
+CH0509,O código de autenticação em dois fatores não chega no aplicativo.,acesso,A05,treino
+CH0510,"Olá, meu login não funciona na biblioteca digital fora do campus, diz senha incorreta.",acesso,A05,treino
+CH0511,Minha senha expirou e o sistema não aceita a nova porque ela já foi usada anteriormente.,acesso,A05,treino
+CH0512,Recebi um e-mail de phishing e cliquei no link. Gostaria de trocar a senha por segurança.,acesso,A05,treino
+CH0513,"Como egresso, ainda posso manter meu e-mail institucional? Ele foi desativado.",acesso,A05,treino
+CH0514,"Meu orientador pediu que eu tivesse permissão de edição no drive do projeto, mas aparece sem permissão.",acesso,A05,treino
+CH0515,Conta bloqueada após muitas tentativas no notebook do laboratório que tinha minha senha antiga salva.,acesso,A05,treino
+CH0516,Solicito chave de acesso ao repositório Git institucional para o projeto de mestrado.,acesso,A05,treino
+CH0517,Não sei qual senha usar para logar na VPN; a senha do e-mail é recusada.,acesso,A05,treino
+CH0518,"Gostaria de alterar meu nome de usuário, que está abreviado de forma errada.",acesso,A05,treino
+CH0519,"Ao logar no webmail aparece ""conta não encontrada"" desde a mudança de nível.",acesso,A05,treino
+CH0520,Preciso de credencial para usar o servidor de GPUs do departamento.,acesso,A05,treino
+CH0521,Minha chave SSH foi removida do servidor do grupo e não consigo mais entrar.,acesso,A05,treino
+CH0522,O link para ativar a conta institucional chegou expirado.,acesso,A05,treino
+CH0523,"Não consigo entrar no software de verificação de plágio institucional, aparece ""usuário sem permissão"".",acesso,A05,treino
+CH0524,Gostaria de remover o acesso de um colega que saiu do grupo de pesquisa.,acesso,A05,treino
+CH0525,Meu login no computador do laboratório de pós não é reconhecido.,acesso,A05,treino
+CH0526,A rede do laboratório de pós está lenta demais para transferir os dados do sequenciador.,rede,A05,treino
+CH0527,Não consigo alcançar o servidor do grupo pela VPN quando estou em casa.,rede,A05,treino
+CH0528,O Wi-Fi da sala de estudos da pós cai constantemente à tarde.,rede,A05,treino
+CH0529,A conexão com o cluster fica caindo durante a execução dos experimentos.,rede,A05,treino
+CH0530,"O download dos datasets do experimento é interrompido no meio, a rede está instável.",rede,A05,treino
+CH0531,O acesso a um repositório de dados internacional está bloqueado na rede da universidade.,rede,A05,treino
+CH0532,Meu notebook não pega o eduroam na sala do grupo de pesquisa.,rede,A05,treino
+CH0533,A conexão SSH ao servidor do laboratório trava a cada poucos minutos.,rede,A05,treino
+CH0534,O ponto de rede da minha mesa no laboratório está sem conexão.,rede,A05,treino
+CH0535,A rede da universidade bloqueia torrent mesmo para baixar distribuições Linux.,rede,A05,treino
+CH0536,O upload dos dados para a nuvem do projeto está extremamente lento.,rede,A05,treino
+CH0537,A videochamada com o coorientador no exterior trava muito na rede do campus.,rede,A05,treino
+CH0538,O Wi-Fi da biblioteca central conecta mas não carrega páginas.,rede,A05,treino
+CH0539,Seria possível liberar a porta do Jupyter no firewall para o servidor do grupo?,rede,A05,treino
+CH0540,O proxy da universidade para acessar periódicos fora do campus não carrega.,rede,A05,treino
+CH0541,A rede da residência de pós-graduandos está sem internet.,rede,A05,treino
+CH0542,"Durante a defesa remota, a conexão caiu duas vezes. Gostaria de verificar a estabilidade da sala.",rede,A05,treino
+CH0543,O servidor de dados do grupo não responde a ping.,rede,A05,treino
+CH0544,"A VPN conecta, mas a velocidade é muito baixa.",rede,A05,treino
+CH0545,O laboratório de pós não tem cobertura Wi-Fi em metade da sala.,rede,A05,treino
+CH0546,"Não consigo clonar repositórios do GitHub pela rede do campus, a conexão expira.",rede,A05,treino
+CH0547,O notebook conecta no cabo mas não recebe endereço IP.,rede,A05,treino
+CH0548,A rede cai sempre que muitos alunos estão conectados na sala de seminários.,rede,A05,treino
+CH0549,Gostaria de solicitar um IP público para o servidor de demonstração do projeto.,rede,A05,treino
+CH0550,"A conexão com o servidor de licenças do software de simulação está falhando, parece problema de rede.",rede,A05,treino
+CH0551,O computador da minha bancada no laboratório de pós não liga mais.,hardware,A05,treino
+CH0552,A placa de vídeo da estação de treinamento está com temperatura acima de 90 graus.,hardware,A05,treino
+CH0553,O monitor emprestado pelo programa está com a tela trincada.,hardware,A05,treino
+CH0554,O HD externo do grupo com dados do experimento parou de girar.,hardware,A05,treino
+CH0555,O notebook do projeto não carrega com o carregador original.,hardware,A05,treino
+CH0556,A impressora da sala da pós está imprimindo borrado.,hardware,A05,treino
+CH0557,O teclado do computador do laboratório está com várias teclas falhando.,hardware,A05,treino
+CH0558,"O computador reinicia sozinho quando roda simulações pesadas, acho que é a fonte.",hardware,A05,treino
+CH0559,O scanner de documentos da secretaria da pós não puxa as folhas.,hardware,A05,treino
+CH0560,A estação de trabalho faz bipes ao ligar e não dá vídeo.,hardware,A05,treino
+CH0561,O projetor da sala de defesas está com a imagem desfocada e o ajuste não funciona.,hardware,A05,treino
+CH0562,"A memória RAM do computador do laboratório parece estar com defeito, ele trava com tela azul de memória.",hardware,A05,treino
+CH0563,O mouse da estação de trabalho está com o sensor falhando.,hardware,A05,treino
+CH0564,O microfone da sala de videoconferência da pós não funciona.,hardware,A05,treino
+CH0565,"O SSD do meu computador do laboratório parece ter falhado, não aparece na BIOS.",hardware,A05,treino
+CH0566,Um dos discos do servidor do grupo está com o LED âmbar aceso.,hardware,A05,treino
+CH0567,A webcam usada nas bancas remotas está com o cabo partido.,hardware,A05,treino
+CH0568,O computador do laboratório está superaquecendo e desligando.,hardware,A05,treino
+CH0569,"A tela do notebook do projeto fica preta, mas funciona em monitor externo.",hardware,A05,treino
+CH0570,Precisamos trocar a bateria do nobreak que alimenta o servidor do grupo.,hardware,A05,treino
+CH0571,A impressora da pós não liga após a queda de energia.,hardware,A05,treino
+CH0572,"A porta de rede do computador está quebrada fisicamente, o conector não trava.",hardware,A05,treino
+CH0573,O cooler da GPU está fazendo um barulho muito alto.,hardware,A05,treino
+CH0574,O notebook do programa caiu e a dobradiça quebrou.,hardware,A05,treino
+CH0575,O pen drive com a dissertação não é reconhecido em nenhum computador.,hardware,A05,treino
+CH0576,Preciso que instalem o CUDA e o PyTorch na estação de treinamento do laboratório.,software,A05,treino
+CH0577,O Mendeley parou de sincronizar com a biblioteca do grupo.,software,A05,treino
+CH0578,A licença do Origin para análise de dados expirou.,software,A05,treino
+CH0579,O R não instala pacotes no computador do laboratório por falta de permissão de escrita.,software,A05,treino
+CH0580,Gostaria de saber se a universidade tem licença do NVivo para análise qualitativa.,software,A05,treino
+CH0581,"O LaTeX do laboratório não compila o template da dissertação, falta um pacote.",software,A05,treino
+CH0582,O antivírus apaga os executáveis gerados pelo meu código em C++.,software,A05,treino
+CH0583,O Jupyter Notebook não abre no computador do laboratório após a atualização do Python.,software,A05,treino
+CH0584,Gostaria de instalar o QGIS no computador da sala da pós.,software,A05,treino
+CH0585,O Word trava ao abrir a dissertação com muitas figuras.,software,A05,treino
+CH0586,O software de simulação molecular apresenta erro de biblioteca ausente.,software,A05,treino
+CH0587,A atualização do Windows reiniciou o computador no meio do experimento; é possível adiar as atualizações?,software,A05,treino
+CH0588,O Zotero não conecta com o Word para inserir citações.,software,A05,treino
+CH0589,A instalação do toolbox de aprendizado de máquina do MATLAB falhou.,software,A05,treino
+CH0590,O Docker não inicia no computador do laboratório.,software,A05,treino
+CH0591,O SPSS abre mas fecha ao carregar o banco de dados.,software,A05,treino
+CH0592,Preciso do Stata instalado para a análise econométrica.,software,A05,treino
+CH0593,O Python do computador tem conflito de versões entre os pacotes.,software,A05,treino
+CH0594,O programa de transcrição de entrevistas não reconhece o arquivo de áudio.,software,A05,treino
+CH0595,O Excel não carrega o suplemento de análise de dados.,software,A05,treino
+CH0596,"Meu computador está com malware, aparecem janelas pedindo pagamento.",software,A05,treino
+CH0597,"Solicito atualização do sistema operacional do computador do laboratório, que ainda é Windows 10.",software,A05,treino
+CH0598,O Git Bash não abre no computador do laboratório.,software,A05,treino
+CH0599,O ImageJ trava ao processar imagens grandes de microscopia.,software,A05,treino
+CH0600,O leitor de PDF não exibe as fórmulas dos artigos corretamente.,software,A05,treino
+CH0601,"Não consigo me matricular em disciplinas da pós pelo SIGAA, aparece erro de vínculo.",sistemas,A05,treino
+CH0602,A proficiência em inglês aprovada não aparece no meu histórico da pós.,sistemas,A05,treino
+CH0603,O sistema não permite submeter o pedido de qualificação.,sistemas,A05,treino
+CH0604,Meu orientador não aparece vinculado ao meu cadastro no sistema da pós.,sistemas,A05,treino
+CH0605,A bolsa não aparece no meu extrato do sistema acadêmico.,sistemas,A05,treino
+CH0606,Não consigo emitir a declaração de aluno regular de mestrado.,sistemas,A05,treino
+CH0607,O sistema de agendamento de defesa está fora do ar.,sistemas,A05,treino
+CH0608,As horas de estágio docência não foram registradas no sistema.,sistemas,A05,treino
+CH0609,"O histórico da pós mostra uma disciplina como reprovada, mas fui aprovado.",sistemas,A05,treino
+CH0610,"O relatório anual de bolsista não pode ser enviado pelo sistema, o botão está desativado.",sistemas,A05,treino
+CH0611,O sistema de submissão da dissertação ao repositório retorna erro no upload do PDF.,sistemas,A05,treino
+CH0612,Solicitei aproveitamento de créditos e o pedido sumiu do sistema.,sistemas,A05,treino
+CH0613,O SIGAA mostra meu prazo de conclusão errado.,sistemas,A05,treino
+CH0614,Não aparece a opção de solicitar prorrogação de prazo no sistema da pós.,sistemas,A05,treino
+CH0615,O cadastro do projeto de pesquisa no SIGAA não salva os membros.,sistemas,A05,treino
+CH0616,A turma de seminários da pós não aparece no Moodle.,sistemas,A05,treino
+CH0617,As notas das disciplinas cursadas no semestre passado não foram consolidadas.,sistemas,A05,treino
+CH0618,A ficha de avaliação da banca não pode ser preenchida no sistema.,sistemas,A05,treino
+CH0619,O sistema não reconhece minha matrícula em disciplina isolada.,sistemas,A05,treino
+CH0620,O atestado de defesa gerado pelo sistema tem a data errada.,sistemas,A05,treino
+CH0621,Não consigo atualizar o link do Lattes no meu perfil do sistema.,sistemas,A05,treino
+CH0622,O pedido de auxílio financeiro para congresso trava na etapa de anexos.,sistemas,A05,treino
+CH0623,O SIGAA não mostra o resultado da seleção de bolsas.,sistemas,A05,treino
+CH0624,A data de qualificação registrada no sistema está diferente da ata.,sistemas,A05,treino
+CH0625,"O sistema de pós-graduação está muito lento hoje, as páginas não carregam.",sistemas,A05,treino
+CH0626,"URGENTE senha do sigaa bloqueada, tenho prova hj",acesso,A06,treino
+CH0627,nao consigo logar. senha errada. preciso agora,acesso,A06,treino
+CH0628,conta bloqueada!! resetar por favor,acesso,A06,treino
+CH0629,"email institucional nao abre, senha invalida",acesso,A06,treino
+CH0630,codigo de verificacao nao chega,acesso,A06,treino
+CH0631,esqueci senha. ajuda,acesso,A06,treino
+CH0632,resetem minha senha pfv urgente,acesso,A06,treino
+CH0633,usuario nao existe?? como assim,acesso,A06,treino
+CH0634,link de recuperar senha expirado,acesso,A06,treino
+CH0635,perdi o celular do autenticador,acesso,A06,treino
+CH0636,sem acesso a conta desde ontem,acesso,A06,treino
+CH0637,"bloquearam minha conta por suspeita, fui eu",acesso,A06,treino
+CH0638,senha nova nao aceita,acesso,A06,treino
+CH0639,acesso negado na pasta do grupo,acesso,A06,treino
+CH0640,conta desativada mas to matriculada,acesso,A06,treino
+CH0641,trocaram minha senha?? nao fui eu,acesso,A06,treino
+CH0642,login do pc do lab nao vai,acesso,A06,treino
+CH0643,preciso de permissao no drive da disciplina urgente,acesso,A06,treino
+CH0644,"cliquei em link estranho, troquem minha senha",acesso,A06,treino
+CH0645,sessao expira toda hora no login,acesso,A06,treino
+CH0646,nao recebi email de ativacao da conta,acesso,A06,treino
+CH0647,"2fa travado, socorro",acesso,A06,treino
+CH0648,erro credenciais invalidas sempre,acesso,A06,treino
+CH0649,senha expirou e nao deixa trocar,acesso,A06,treino
+CH0650,quero tirar o 2 fatores do celular antigo,acesso,A06,treino
+CH0651,wifi caiu no bloco 3,rede,A06,treino
+CH0652,sem internet no lab AGORA,rede,A06,treino
+CH0653,eduroam nao conecta,rede,A06,treino
+CH0654,net lentissima na biblioteca,rede,A06,treino
+CH0655,cabo da bancada sem rede,rede,A06,treino
+CH0656,wifi conecta sem internet,rede,A06,treino
+CH0657,vpn nao conecta,rede,A06,treino
+CH0658,sala 20 sem sinal de wifi,rede,A06,treino
+CH0659,URGENTE internet caiu na apresentacao,rede,A06,treino
+CH0660,rede cai toda hora,rede,A06,treino
+CH0661,site bloqueado na rede da ufc,rede,A06,treino
+CH0662,nao acha a rede wifi,rede,A06,treino
+CH0663,ip nao configura,rede,A06,treino
+CH0664,ping altissimo no lab,rede,A06,treino
+CH0665,wifi do ru caiu,rede,A06,treino
+CH0666,sem net na residencia,rede,A06,treino
+CH0667,download para no meio,rede,A06,treino
+CH0668,rede do lab 2 morta,rede,A06,treino
+CH0669,"internet so no 4g, wifi nao vai",rede,A06,treino
+CH0670,roteador piscando vermelho,rede,A06,treino
+CH0671,conexao instavel demais,rede,A06,treino
+CH0672,github nao abre aqui na rede,rede,A06,treino
+CH0673,chamada do teams cai pela rede,rede,A06,treino
+CH0674,"sem rede no auditorio, evento agora",rede,A06,treino
+CH0675,wifi lento de novo,rede,A06,treino
+CH0676,pc 8 nao liga,hardware,A06,treino
+CH0677,projetor da sala 3 queimou,hardware,A06,treino
+CH0678,impressora atolada,hardware,A06,treino
+CH0679,monitor apagando,hardware,A06,treino
+CH0680,teclado quebrado no lab,hardware,A06,treino
+CH0681,mouse nao funciona,hardware,A06,treino
+CH0682,pc desligando sozinho,hardware,A06,treino
+CH0683,tela listrada,hardware,A06,treino
+CH0684,impressora nao puxa papel,hardware,A06,treino
+CH0685,"URGENTE projetor sem imagem, aula agora",hardware,A06,treino
+CH0686,usb nao funciona,hardware,A06,treino
+CH0687,pc apitando,hardware,A06,treino
+CH0688,som da sala chiando,hardware,A06,treino
+CH0689,hdmi com mau contato,hardware,A06,treino
+CH0690,pc fervendo,hardware,A06,treino
+CH0691,nobreak apitando,hardware,A06,treino
+CH0692,fone so um lado,hardware,A06,treino
+CH0693,impressora borrando tudo,hardware,A06,treino
+CH0694,pc nao da video,hardware,A06,treino
+CH0695,botao do pc travado,hardware,A06,treino
+CH0696,carregador do notebook queimou,hardware,A06,treino
+CH0697,ventoinha barulhenta,hardware,A06,treino
+CH0698,webcam quebrada,hardware,A06,treino
+CH0699,monitor com risco,hardware,A06,treino
+CH0700,teclado com teclas soltas,hardware,A06,treino
+CH0701,instalar python no lab urgente,software,A06,treino
+CH0702,word sem licenca,software,A06,treino
+CH0703,vscode travando,software,A06,treino
+CH0704,antivirus bloqueando programa,software,A06,treino
+CH0705,excel fechando,software,A06,treino
+CH0706,virus no pc do lab,software,A06,treino
+CH0707,matlab erro de licenca,software,A06,treino
+CH0708,falta o rstudio no lab,software,A06,treino
+CH0709,windows atualizando eternamente,software,A06,treino
+CH0710,pdf nao abre,software,A06,treino
+CH0711,java versao errada,software,A06,treino
+CH0712,teams nao abre,software,A06,treino
+CH0713,instalar git pfv,software,A06,treino
+CH0714,navegador cheio de propaganda,software,A06,treino
+CH0715,zoom nao instala,software,A06,treino
+CH0716,powerpoint travando,software,A06,treino
+CH0717,docker nao roda,software,A06,treino
+CH0718,compilador c nao funciona,software,A06,treino
+CH0719,eclipse sem jdk,software,A06,treino
+CH0720,falta pacote no python do lab,software,A06,treino
+CH0721,programa pede admin pra instalar,software,A06,treino
+CH0722,office desativado,software,A06,treino
+CH0723,chrome nao abre,software,A06,treino
+CH0724,libreoffice bugado,software,A06,treino
+CH0725,pc lento por programa no inicio,software,A06,treino
+CH0726,sigaa fora do ar,sistemas,A06,treino
+CH0727,nota nao aparece no sigaa,sistemas,A06,treino
+CH0728,URGENTE matricula nao foi,sistemas,A06,treino
+CH0729,atestado de matricula da erro,sistemas,A06,treino
+CH0730,turma sumiu do sigaa,sistemas,A06,treino
+CH0731,moodle nao envia trabalho,sistemas,A06,treino
+CH0732,frequencia zerada no sistema,sistemas,A06,treino
+CH0733,historico errado,sistemas,A06,treino
+CH0734,trancamento nao funciona,sistemas,A06,treino
+CH0735,declaracao sai em branco,sistemas,A06,treino
+CH0736,ira errado,sistemas,A06,treino
+CH0737,moodle sem a atividade,sistemas,A06,treino
+CH0738,sigaa tela branca,sistemas,A06,treino
+CH0739,botao de matricula sumiu,sistemas,A06,treino
+CH0740,resultado da matricula nao saiu,sistemas,A06,treino
+CH0741,sistema do ru sem creditos,sistemas,A06,treino
+CH0742,comprovante com curso errado,sistemas,A06,treino
+CH0743,monitoria nao inscreve,sistemas,A06,treino
+CH0744,relatorio de bolsa nao envia,sistemas,A06,treino
+CH0745,plano de estudos nao gera,sistemas,A06,treino
+CH0746,disciplina indeferida sem motivo,sistemas,A06,treino
+CH0747,calendario do sigaa errado,sistemas,A06,treino
+CH0748,forum do moodle sumiu,sistemas,A06,treino
+CH0749,nota da prova final nao lancada no sistema,sistemas,A06,treino
+CH0750,sigaa lento demais,sistemas,A06,treino
+CH0751,"Bom dia, meu filho trocou a senha do meu e-mail da universidade e agora eu não lembro qual é. Preciso entrar hoje.",acesso,A07,teste
+CH0752,"Fui entrar naquele sistema das notas e ele não me deixa passar da primeira tela, diz que a senha não confere.",acesso,A07,teste
+CH0753,Apareceu um aviso dizendo que minha senha venceu. Como se faz para fazer outra?,acesso,A07,teste
+CH0754,"Não consigo mais abrir minhas mensagens da universidade, pede uma senha que eu nunca coloquei.",acesso,A07,teste
+CH0755,"O computador da minha sala pede um código que chega no celular, mas eu não sei onde aparece no celular.",acesso,A07,teste
+CH0756,Tentei várias vezes entrar e agora diz que estou bloqueado. Não fiz nada de errado.,acesso,A07,teste
+CH0757,Uma moça da secretaria disse que eu preciso de uma conta nova para usar o computador da sala. Como peço?,acesso,A07,teste
+CH0758,Recebi uma mensagem bonita com o símbolo da universidade pedindo minha senha e eu respondi. Fiz mal?,acesso,A07,teste
+CH0759,Troquei de celular e aquele aplicativo dos números que mudam sumiu. Agora não entro em nada.,acesso,A07,teste
+CH0760,O e-mail diz que meu usuário não existe. Trabalho aqui há 30 anos.,acesso,A07,teste
+CH0761,"Quando ponho a senha, a tela pisca e volta para o mesmo lugar, pedindo a senha de novo.",acesso,A07,teste
+CH0762,"Gostaria que alguém me ajudasse a criar uma senha nova, pois o sistema recusa todas que eu invento.",acesso,A07,teste
+CH0763,"Minha secretária precisa entrar na minha pasta de documentos no computador, mas aparece que ela não tem permissão.",acesso,A07,teste
+CH0764,Esqueci a palavra-chave do correio eletrônico institucional.,acesso,A07,teste
+CH0765,"Clico em ""esqueci minha senha"" e pede um e-mail de recuperação que eu não sei qual é.",acesso,A07,teste
+CH0766,O sistema diz que minha conta está desativada por falta de uso. Estava de licença.,acesso,A07,teste
+CH0767,Não sei mais qual é meu nome de usuário para entrar no computador.,acesso,A07,teste
+CH0768,"Alguém mudou minha senha, pois a que eu sempre usei não funciona mais e eu não mudei.",acesso,A07,teste
+CH0769,O link que vocês mandaram para trocar a senha diz que não é mais válido.,acesso,A07,teste
+CH0770,Preciso que meu orientando consiga entrar na pasta do projeto que fica no computador da universidade.,acesso,A07,teste
+CH0771,Desde que voltei de férias não consigo entrar em nada com meu login.,acesso,A07,teste
+CH0772,O telefone celular não recebe a mensagem com o número para entrar no e-mail.,acesso,A07,teste
+CH0773,"Diz ""credenciais inválidas"", o que significa isso? Digitei tudo certinho.",acesso,A07,teste
+CH0774,"Não consigo entrar no e-mail pelo tablet, só pelo computador da sala.",acesso,A07,teste
+CH0775,"A tela de entrada aparece em inglês e pede um tal de ""token"". Não sei o que é.",acesso,A07,teste
+CH0776,A internet do meu gabinete parou. O computador mostra um globinho com um símbolo de proibido.,rede,A07,teste
+CH0777,"O sem fio não funciona na sala onde dou aula, os alunos reclamam.",rede,A07,teste
+CH0778,"As páginas da internet demoram muito para abrir hoje, nunca vi tão devagar.",rede,A07,teste
+CH0779,"Meu notebook não encontra a rede da universidade, só aparece a da lanchonete.",rede,A07,teste
+CH0780,O fio azul que liga o computador na parede parece estar solto e a internet não funciona.,rede,A07,teste
+CH0781,"Não consigo ler as revistas científicas de casa, aquele programa de conexão com a universidade não liga.",rede,A07,teste
+CH0782,"Na videochamada com a banca, a imagem congela e a voz picota.",rede,A07,teste
+CH0783,A internet some e volta sozinha várias vezes por dia.,rede,A07,teste
+CH0784,Coloco o computador na tomada de rede da sala nova e nada de internet.,rede,A07,teste
+CH0785,"O sinal do wi-fi no meu gabinete é muito fraco, só pega perto da porta.",rede,A07,teste
+CH0786,"Um site do governo que eu uso para pareceres não abre aqui na universidade, só em casa.",rede,A07,teste
+CH0787,"O celular mostra o nome da rede da universidade, mas quando conecto diz ""sem internet"".",rede,A07,teste
+CH0788,"A internet do prédio todo parece ter caído, ninguém consegue nada.",rede,A07,teste
+CH0789,Os vídeos que passo na aula ficam carregando e não andam.,rede,A07,teste
+CH0790,"Quero mandar um arquivo grande para um colega e a internet não deixa, fica parado.",rede,A07,teste
+CH0791,A caixinha com luzes que fica no corredor está apagada e não temos internet.,rede,A07,teste
+CH0792,Fui conectar no sem fio da biblioteca e pede um cadastro numa página que não abre.,rede,A07,teste
+CH0793,"O computador diz ""rede não identificada"".",rede,A07,teste
+CH0794,"A internet está funcionando no computador da secretaria, mas não no meu.",rede,A07,teste
+CH0795,Tentei usar a internet no auditório para a palestra e não havia sinal nenhum.,rede,A07,teste
+CH0796,Minhas chamadas de vídeo caem sempre no meio.,rede,A07,teste
+CH0797,"Não consigo receber os arquivos da nuvem, a internet fica rodando.",rede,A07,teste
+CH0798,Disseram que a rede do campus estava em manutenção; continua sem funcionar na minha sala.,rede,A07,teste
+CH0799,A internet do laboratório onde dou aula está muito lenta para os alunos.,rede,A07,teste
+CH0800,"Para ligar de casa aos computadores da universidade, aquele programa que vocês instalaram não conecta mais.",rede,A07,teste
+CH0801,"A máquina da minha sala não acende mais, aperto o botão e fica tudo escuro.",hardware,A07,teste
+CH0802,O aparelho que projeta na parede está com a imagem toda verde.,hardware,A07,teste
+CH0803,A impressora mastigou o papel e agora não imprime nada.,hardware,A07,teste
+CH0804,"A tela do computador fica preta de vez em quando, mas o computador continua ligado.",hardware,A07,teste
+CH0805,"O teclado está com algumas letras que não saem, principalmente o A.",hardware,A07,teste
+CH0806,O ratinho do computador não mexe a setinha na tela.,hardware,A07,teste
+CH0807,O computador faz um barulho de motor alto e cheira a queimado.,hardware,A07,teste
+CH0808,"A televisão da sala de aula não mostra o que está no computador, acho que é o fio.",hardware,A07,teste
+CH0809,O computador desliga sozinho no meio da aula.,hardware,A07,teste
+CH0810,O microfone do auditório não pega minha voz.,hardware,A07,teste
+CH0811,A impressora está soltando as folhas manchadas de preto.,hardware,A07,teste
+CH0812,Derramei café no teclado e agora ele escreve sozinho.,hardware,A07,teste
+CH0813,A caixinha de energia que fica embaixo da mesa apita sem parar.,hardware,A07,teste
+CH0814,O computador demora muito para ligar e faz uns apitos.,hardware,A07,teste
+CH0815,A tela tem uma linha colorida que atravessa de cima a baixo.,hardware,A07,teste
+CH0816,O carregador do meu notebook esquenta muito e não carrega.,hardware,A07,teste
+CH0817,"O aparelho de projetar não liga, só pisca uma luzinha vermelha.",hardware,A07,teste
+CH0818,"Coloquei o pen drive e o computador não faz nada, nem acende a luz dele.",hardware,A07,teste
+CH0819,"A câmera do computador da sala de reuniões não mostra imagem, só uma tela preta.",hardware,A07,teste
+CH0820,O som do computador da sala de aula não sai nas caixinhas.,hardware,A07,teste
+CH0821,O computador está muito quente por trás.,hardware,A07,teste
+CH0822,"A impressora diz que está sem tinta, mas trocaram ontem.",hardware,A07,teste
+CH0823,O controle do projetor não funciona.,hardware,A07,teste
+CH0824,A tela do notebook está quebrada num cantinho e a mancha está se espalhando.,hardware,A07,teste
+CH0825,Os botões da impressora não respondem.,hardware,A07,teste
+CH0826,Preciso de alguém para colocar no meu computador aquele programa de fazer gráficos estatísticos que os alunos usam.,software,A07,teste
+CH0827,O programa de escrever textos diz que precisa ser ativado e não me deixa salvar.,software,A07,teste
+CH0828,Apareceu uma janela dizendo que o computador está com vírus e pedindo para ligar para um número.,software,A07,teste
+CH0829,O programa de apresentações fecha sozinho quando coloco um vídeo.,software,A07,teste
+CH0830,Não consigo abrir os arquivos que terminam com PDF.,software,A07,teste
+CH0831,"O computador começou a atualizar e está assim há horas, com uma bolinha girando.",software,A07,teste
+CH0832,O programa das planilhas abre tudo com letras estranhas.,software,A07,teste
+CH0833,"Preciso daquele programa de videoconferência que a universidade usa, não está no meu computador.",software,A07,teste
+CH0834,Meu navegador mudou sozinho de página inicial e aparece propaganda em tudo.,software,A07,teste
+CH0835,O programa de e-mail do computador não mostra mais as mensagens novas.,software,A07,teste
+CH0836,Gostaria de instalar o programa para ler os documentos com assinatura digital.,software,A07,teste
+CH0837,O antivírus fica pedindo para renovar e não sei se devo pagar.,software,A07,teste
+CH0838,"Depois da atualização, o computador ficou com os ícones todos diferentes e não acho meus programas.",software,A07,teste
+CH0839,O programa de imagens do microscópio não abre mais.,software,A07,teste
+CH0840,"Ao tentar instalar um programa, pede uma senha de administrador que não tenho.",software,A07,teste
+CH0841,"O computador está muito lento, acho que tem muita coisa instalada.",software,A07,teste
+CH0842,Os documentos antigos não abrem no programa de texto novo.,software,A07,teste
+CH0843,O programa de referências bibliográficas sumiu do meu computador.,software,A07,teste
+CH0844,"A tela do programa de aula aparece em inglês, gostaria em português.",software,A07,teste
+CH0845,A calculadora científica que eu usava no computador desapareceu.,software,A07,teste
+CH0846,"O programa da videoconferência não usa o microfone, mesmo ele funcionando no gravador.",software,A07,teste
+CH0847,Quando imprimo do programa de texto sai tudo desconfigurado; de outros programas sai normal.,software,A07,teste
+CH0848,"Preciso atualizar o programa que lê os arquivos do projeto, ele diz que é antigo.",software,A07,teste
+CH0849,O computador avisa que o Windows não é original.,software,A07,teste
+CH0850,O programa de estatística que eu usava não abre depois que trocaram o computador.,software,A07,teste
+CH0851,Não estou encontrando onde colocar as notas dos alunos naquele sistema da universidade.,sistemas,A07,teste
+CH0852,"O sistema diz que minha turma não tem alunos, mas tenho 40 em sala.",sistemas,A07,teste
+CH0853,As faltas que coloquei ontem no sistema não estão mais lá.,sistemas,A07,teste
+CH0854,"Não consigo fechar o semestre no sistema, aparece uma mensagem em vermelho.",sistemas,A07,teste
+CH0855,O sistema de processos eletrônicos não mostra o processo que me mandaram.,sistemas,A07,teste
+CH0856,Fui imprimir a lista de presença no sistema e sai em branco.,sistemas,A07,teste
+CH0857,Aquela plataforma das aulas virtuais não mostra os trabalhos que os alunos mandaram.,sistemas,A07,teste
+CH0858,O sistema da universidade está fora do ar? Não abre de jeito nenhum.,sistemas,A07,teste
+CH0859,A disciplina que eu leciono aparece com o nome de outro professor no sistema.,sistemas,A07,teste
+CH0860,Quero mudar a data de uma prova no sistema e não encontro a opção.,sistemas,A07,teste
+CH0861,Os alunos dizem que não veem as notas que eu já coloquei.,sistemas,A07,teste
+CH0862,O sistema não deixa eu assinar o documento do processo.,sistemas,A07,teste
+CH0863,Lancei a nota errada de um aluno e o sistema não deixa corrigir.,sistemas,A07,teste
+CH0864,"Quero emitir um documento dizendo que sou professor da universidade, mas o sistema dá erro.",sistemas,A07,teste
+CH0865,O sistema mostra minha disciplina num horário que não é o meu.,sistemas,A07,teste
+CH0866,A plataforma das aulas online não aceita o arquivo da prova que eu quero colocar.,sistemas,A07,teste
+CH0867,Os orientandos não aparecem no meu cadastro do sistema.,sistemas,A07,teste
+CH0868,O sistema pede para preencher um formulário de avaliação que não carrega.,sistemas,A07,teste
+CH0869,Não consigo cadastrar o projeto de extensão no sistema.,sistemas,A07,teste
+CH0870,Os alunos dizem que não conseguem se matricular na minha disciplina.,sistemas,A07,teste
+CH0871,A lista de alunos no sistema está com nomes repetidos.,sistemas,A07,teste
+CH0872,O sistema perdeu o plano de aula que eu tinha cadastrado.,sistemas,A07,teste
+CH0873,O relatório de frequência do sistema mostra todos os alunos reprovados por falta.,sistemas,A07,teste
+CH0874,A página das notas fica rodando e nunca abre.,sistemas,A07,teste
+CH0875,O processo que mandei pelo sistema voltou sem explicação.,sistemas,A07,teste
+CH0876,"Bom dia, a senha do e-mail da coordenação expirou e precisamos responder os alunos hoje.",acesso,A08,validacao
+CH0877,O novo coordenador ainda não tem o perfil de coordenação no sistema. Poderiam liberar?,acesso,A08,validacao
+CH0878,Minha conta foi bloqueada depois que tentei entrar no computador do coordenador.,acesso,A08,validacao
+CH0879,Solicito acesso à pasta compartilhada da coordenação para a nova bolsista administrativa.,acesso,A08,validacao
+CH0880,"Não chega o código de segurança para entrar no e-mail da coordenação, ele vai para o celular do antigo coordenador.",acesso,A08,validacao
+CH0881,Precisamos retirar o acesso da ex-secretária ao e-mail do curso.,acesso,A08,validacao
+CH0882,Esqueci a senha da minha conta institucional e estamos no período de matrículas.,acesso,A08,validacao
+CH0883,A senha nova não é aceita no computador da secretaria do curso.,acesso,A08,validacao
+CH0884,Um aluno informou que recebeu e-mail da coordenação pedindo senha. Nossa conta pode ter sido invadida.,acesso,A08,validacao
+CH0885,"Ao entrar no e-mail da coordenação aparece ""conta bloqueada por segurança"".",acesso,A08,validacao
+CH0886,Preciso de permissão para editar a planilha de horários no drive da coordenação.,acesso,A08,validacao
+CH0887,O usuário da bolsista ainda não foi criado e ela começou ontem.,acesso,A08,validacao
+CH0888,O link de redefinição de senha do e-mail do curso não abre.,acesso,A08,validacao
+CH0889,"Não consigo logar no computador da coordenação, diz que o perfil não pode ser carregado.",acesso,A08,validacao
+CH0890,"Solicito troca de senha do e-mail compartilhado da coordenação, que foi passada para muitas pessoas.",acesso,A08,validacao
+CH0891,A verificação em duas etapas do e-mail do curso está configurada num número que não existe mais.,acesso,A08,validacao
+CH0892,Fui removida do grupo que acessa os documentos do colegiado.,acesso,A08,validacao
+CH0893,Meu login funciona no e-mail mas não no computador da secretaria.,acesso,A08,validacao
+CH0894,O vice-coordenador precisa de acesso temporário ao perfil de coordenação durante as férias do titular.,acesso,A08,validacao
+CH0895,A senha de rede expira bem no período de matrícula. Dá para prorrogar?,acesso,A08,validacao
+CH0896,O e-mail da coordenação foi desativado sem aviso.,acesso,A08,validacao
+CH0897,"Aparece ""usuário ou senha incorretos"" para o e-mail do curso, mas ninguém trocou a senha.",acesso,A08,validacao
+CH0898,Preciso recuperar o acesso à conta do curso que estava em nome de uma servidora aposentada.,acesso,A08,validacao
+CH0899,A professora visitante precisa de login para usar o computador da sala de reuniões.,acesso,A08,validacao
+CH0900,Não temos mais acesso ao formulário de inscrições criado com a conta antiga da coordenação.,acesso,A08,validacao
+CH0901,A internet da secretaria da coordenação caiu no meio do atendimento aos alunos.,rede,A08,validacao
+CH0902,O Wi-Fi da sala de reuniões do colegiado não funciona.,rede,A08,validacao
+CH0903,A internet está muito lenta e não conseguimos enviar os documentos dos formandos.,rede,A08,validacao
+CH0904,O ponto de rede do balcão de atendimento está sem conexão.,rede,A08,validacao
+CH0905,A impressora da coordenação aparece como offline na rede para todos os computadores.,rede,A08,validacao
+CH0906,"Não conseguimos fazer a reunião online do colegiado, a conexão cai.",rede,A08,validacao
+CH0907,O notebook da coordenação não encontra a rede sem fio.,rede,A08,validacao
+CH0908,A rede da sala da secretaria está com quedas desde a reforma.,rede,A08,validacao
+CH0909,"Nenhum site abre nos computadores da coordenação, acho que é a rede do prédio.",rede,A08,validacao
+CH0910,Precisamos de internet no auditório para a aula inaugural de amanhã.,rede,A08,validacao
+CH0911,O roteador da coordenação está com uma luz vermelha.,rede,A08,validacao
+CH0912,"O computador do coordenador não pega internet, mas o da secretaria sim.",rede,A08,validacao
+CH0913,Não conseguimos acessar o site da agência de fomento pela rede da universidade.,rede,A08,validacao
+CH0914,A rede sem fio do corredor da coordenação está muito fraca.,rede,A08,validacao
+CH0915,"A conexão fica ""sem internet"" mesmo conectada ao Wi-Fi.",rede,A08,validacao
+CH0916,A VPN que usamos no trabalho remoto não está conectando.,rede,A08,validacao
+CH0917,A rede caiu em todo o bloco da coordenação.,rede,A08,validacao
+CH0918,O envio de e-mails com anexos fica parado por causa da internet lenta.,rede,A08,validacao
+CH0919,O telefone pela internet da coordenação está mudo e sem rede.,rede,A08,validacao
+CH0920,Os alunos não conseguem usar o Wi-Fi na sala de estudos ao lado da coordenação.,rede,A08,validacao
+CH0921,A internet funciona só de manhã; à tarde fica impossível.,rede,A08,validacao
+CH0922,Precisamos de um ponto de rede na sala onde será a nova secretaria.,rede,A08,validacao
+CH0923,"O computador da coordenação aparece com ""acesso limitado"" à rede.",rede,A08,validacao
+CH0924,A transmissão da colação de grau travou por falta de internet.,rede,A08,validacao
+CH0925,O drive compartilhado não sincroniza; a internet parece instável.,rede,A08,validacao
+CH0926,A impressora da coordenação está atolando papel e temos muitos documentos para imprimir.,hardware,A08,validacao
+CH0927,O monitor do computador da secretaria está piscando.,hardware,A08,validacao
+CH0928,O computador do balcão de atendimento não liga.,hardware,A08,validacao
+CH0929,"O scanner da coordenação não digitaliza, faz barulho e para.",hardware,A08,validacao
+CH0930,O projetor da sala do colegiado está sem imagem.,hardware,A08,validacao
+CH0931,O teclado da secretaria está com a tecla Enter quebrada.,hardware,A08,validacao
+CH0932,O computador desliga sozinho durante o atendimento.,hardware,A08,validacao
+CH0933,A impressora está imprimindo com falhas e listras.,hardware,A08,validacao
+CH0934,O mouse da coordenação parou de funcionar.,hardware,A08,validacao
+CH0935,O nobreak da secretaria está apitando sem parar.,hardware,A08,validacao
+CH0936,O notebook da coordenação não liga mais.,hardware,A08,validacao
+CH0937,A caixa de som da sala de reuniões está com chiado.,hardware,A08,validacao
+CH0938,A tela do computador do coordenador está com manchas.,hardware,A08,validacao
+CH0939,A webcam da sala de reuniões está quebrada.,hardware,A08,validacao
+CH0940,A impressora de crachás não puxa os cartões.,hardware,A08,validacao
+CH0941,O computador está fazendo um barulho alto de ventilador.,hardware,A08,validacao
+CH0942,O carregador do notebook da coordenação parou de funcionar.,hardware,A08,validacao
+CH0943,As portas USB do computador da secretaria não reconhecem nada.,hardware,A08,validacao
+CH0944,O computador de atendimento está muito quente e travando.,hardware,A08,validacao
+CH0945,A impressora não liga depois da queda de energia.,hardware,A08,validacao
+CH0946,O fone com microfone usado para atendimento remoto quebrou.,hardware,A08,validacao
+CH0947,O monitor do balcão caiu e a tela rachou.,hardware,A08,validacao
+CH0948,Precisamos de um segundo monitor para a secretaria.,hardware,A08,validacao
+CH0949,O controle do projetor da sala de reuniões está quebrado.,hardware,A08,validacao
+CH0950,O computador apita ao ligar e não mostra nada na tela.,hardware,A08,validacao
+CH0951,Precisamos instalar o programa de assinatura digital no computador da coordenação.,software,A08,validacao
+CH0952,O Word da secretaria está pedindo ativação.,software,A08,validacao
+CH0953,O Excel trava ao abrir a planilha de horários.,software,A08,validacao
+CH0954,"O computador da coordenação está com vírus, os arquivos estão sumindo.",software,A08,validacao
+CH0955,O leitor de PDF não permite preencher os formulários dos alunos.,software,A08,validacao
+CH0956,Solicito instalação do programa de videoconferência no computador da sala de reuniões.,software,A08,validacao
+CH0957,O Windows está atualizando e não deixa usar o computador.,software,A08,validacao
+CH0958,O navegador da secretaria abre propagandas sozinho.,software,A08,validacao
+CH0959,O Outlook da coordenação não recebe e-mails novos.,software,A08,validacao
+CH0960,O antivírus está bloqueando os anexos enviados pelos alunos.,software,A08,validacao
+CH0961,O programa de digitalização não abre depois da atualização.,software,A08,validacao
+CH0962,O PowerPoint da sala de reuniões não abre os arquivos do colegiado.,software,A08,validacao
+CH0963,Precisamos de um programa para juntar os PDFs dos processos dos alunos.,software,A08,validacao
+CH0964,O computador está lento por causa de programas que abrem sozinhos.,software,A08,validacao
+CH0965,O LibreOffice deixou os documentos desformatados.,software,A08,validacao
+CH0966,A extensão do navegador para assinatura não funciona mais.,software,A08,validacao
+CH0967,O Teams da coordenação não compartilha a tela.,software,A08,validacao
+CH0968,Solicito instalação do pacote Office no notebook novo.,software,A08,validacao
+CH0969,O programa de compactação não abre os arquivos enviados pelos alunos.,software,A08,validacao
+CH0970,O driver da impressora sumiu depois da atualização do computador.,software,A08,validacao
+CH0971,O programa de e-mail mostra erro ao enviar mensagens com anexo grande.,software,A08,validacao
+CH0972,O computador mostra aviso de que a licença do Windows vai expirar.,software,A08,validacao
+CH0973,O Word fecha sem salvar quando abrimos as atas.,software,A08,validacao
+CH0974,Precisamos de um programa de OCR para os documentos digitalizados.,software,A08,validacao
+CH0975,O navegador não abre os arquivos baixados.,software,A08,validacao
+CH0976,O SIGAA não está mostrando os pedidos de matrícula dos alunos para a coordenação analisar.,sistemas,A08,validacao
+CH0977,Não conseguimos gerar o relatório de integralização curricular dos formandos.,sistemas,A08,validacao
+CH0978,O sistema não permite cadastrar as turmas do próximo semestre.,sistemas,A08,validacao
+CH0979,O processo de colação de grau não aparece no SEI.,sistemas,A08,validacao
+CH0980,O sistema não está calculando a carga horária de atividades complementares.,sistemas,A08,validacao
+CH0981,As solicitações de trancamento não aparecem para a coordenação.,sistemas,A08,validacao
+CH0982,O relatório de alunos ativos do curso vem com dados de outro curso.,sistemas,A08,validacao
+CH0983,Não conseguimos registrar o aproveitamento de disciplinas no sistema.,sistemas,A08,validacao
+CH0984,O SIGAA está fora do ar no período de ajuste de matrícula.,sistemas,A08,validacao
+CH0985,O sistema não emite o histórico dos formandos.,sistemas,A08,validacao
+CH0986,Os alunos reclamam que o sistema não mostra o resultado da matrícula.,sistemas,A08,validacao
+CH0987,Não conseguimos alterar o horário de uma turma no sistema.,sistemas,A08,validacao
+CH0988,O sistema duplicou as vagas de uma disciplina.,sistemas,A08,validacao
+CH0989,A orientação acadêmica não aparece no perfil dos professores.,sistemas,A08,validacao
+CH0990,O relatório de evasão do curso apresenta erro ao gerar.,sistemas,A08,validacao
+CH0991,O SEI não envia o processo para a pró-reitoria.,sistemas,A08,validacao
+CH0992,A lista de espera da disciplina sumiu do sistema.,sistemas,A08,validacao
+CH0993,O sistema não permite lançar a nota do TCC.,sistemas,A08,validacao
+CH0994,As declarações geradas pelo sistema estão sem o carimbo digital.,sistemas,A08,validacao
+CH0995,O cadastro de estágio dos alunos não salva no sistema.,sistemas,A08,validacao
+CH0996,O sistema de agendamento de defesas de TCC não abre.,sistemas,A08,validacao
+CH0997,O Moodle não está mostrando as disciplinas do curso para os alunos.,sistemas,A08,validacao
+CH0998,O sistema mostra alunos já formados como ativos.,sistemas,A08,validacao
+CH0999,A matriz curricular nova não aparece no sistema.,sistemas,A08,validacao
+CH1000,O SIGAA está muito lento e não conseguimos atender os alunos.,sistemas,A08,validacao
+CH1001,"oi, minha senha do sigaa nao ta funcinando desde onte, ja tentei recuperar e nao chega o email",acesso,A09,teste
+CH1002,"to sem acesso ao email institucinal, diz que a conta foi bloqueda",acesso,A09,teste
+CH1003,comecei a bolsa agora e ainda nao tenho login pra usar o computador do setor,acesso,A09,teste
+CH1004,a senha que me passaram pro computador do laboratorio nao funciona,acesso,A09,teste
+CH1005,esqueci minha senha e o email de recuperação é um que eu nao uso mais,acesso,A09,teste
+CH1006,o codigo de duas etapas nao ta chegando no meu cel,acesso,A09,teste
+CH1007,"minha conta foi desativada quando acabou a bolsa antiga, mas eu renovei",acesso,A09,teste
+CH1008,"nao consigo abrir a pasta do projeto no servidor, da acesso negado",acesso,A09,teste
+CH1009,troquei a senha e agora nao entra nem com a nova nem com a antiga,acesso,A09,teste
+CH1010,"recebi um email estranho pedindo minha senha e acho que respondi, e agora??",acesso,A09,teste
+CH1011,preciso de permissao de edição na planilha do setor mas so consigo ver,acesso,A09,teste
+CH1012,o login do sistema de bolsas diz que meu usuario nao existe,acesso,A09,teste
+CH1013,minha conta tá bloqueada por excesso de tentativas,acesso,A09,teste
+CH1014,o link pra trocar senha diz invalido,acesso,A09,teste
+CH1015,"nao lembro meu usuario, é a matricula ou o cpf?",acesso,A09,teste
+CH1016,"perdi meu celular com o autenticador, como faço pra entrar?",acesso,A09,teste
+CH1017,a senha expirou e quando vou trocar da erro,acesso,A09,teste
+CH1018,"o supervisor pediu pra eu ter acesso ao email do setor, como solicita?",acesso,A09,teste
+CH1019,cada vez q entro no email ele pede a senha de novo,acesso,A09,teste
+CH1020,"nao consigo logar no pc do setor, aparece perfil temporario",acesso,A09,teste
+CH1021,pediram pra eu criar senha forte mas o sistema nao aceita nenhuma,acesso,A09,teste
+CH1022,meu acesso ao drive do projeto sumiu do nada,acesso,A09,teste
+CH1023,minha conta de estagiario venceu antes do fim do contrato,acesso,A09,teste
+CH1024,o sistema diz q minhas credenciais sao invalidas mas tão certas,acesso,A09,teste
+CH1025,"a internet do setor ta caindo toda hora, nao consigo terminar o relatorio",rede,A09,teste
+CH1026,"o wi-fi nao conecta no meu notebook, so no celular",rede,A09,teste
+CH1027,"o pc do laboratorio ta sem internet, aparece um x no icone",rede,A09,teste
+CH1028,"a net ta muito lenta, nem o email carrega direito",rede,A09,teste
+CH1029,o cabo de rede da minha mesa parece nao funcionar,rede,A09,teste
+CH1030,nao consigo conectar na vpn de casa pra trabalhar remoto,rede,A09,teste
+CH1031,o eduroam conecta mas fica sem internet,rede,A09,teste
+CH1032,o site que uso pro projeto nao abre na rede da universidade,rede,A09,teste
+CH1033,no predio novo nao tem sinal de wifi,rede,A09,teste
+CH1034,a reunião online travou tudo por causa da internet,rede,A09,teste
+CH1035,o roteador do laboratorio ta desligando sozinho,rede,A09,teste
+CH1036,"nao consigo baixar os arquivos do projeto, a conexão cai",rede,A09,teste
+CH1037,o computador nao pega ip quando conecto o cabo,rede,A09,teste
+CH1038,wifi da sala dos bolsistas ta pessimo,rede,A09,teste
+CH1039,o upload pro drive fica parado em 0%,rede,A09,teste
+CH1040,a internet sumiu no bloco inteiro,rede,A09,teste
+CH1041,"nao consigo entrar no servidor do lab por ssh, dá timeout",rede,A09,teste
+CH1042,meu notebook nao enxerga nenhuma rede wifi aqui,rede,A09,teste
+CH1043,a rede cai sempre no horario de almoço quando todo mundo usa,rede,A09,teste
+CH1044,o ping pro servidor ta muito alto,rede,A09,teste
+CH1045,o firewall ta bloqueando o site da biblioteca virtual,rede,A09,teste
+CH1046,conexão lenta demais pra fazer videochamada com o orientador,rede,A09,teste
+CH1047,a internet do lab funciona so em alguns pcs,rede,A09,teste
+CH1048,o wifi pede pra logar numa pagina q nao abre,rede,A09,teste
+CH1049,a rede do setor ficou fora o dia todo,rede,A09,teste
+CH1050,o computador do setor nao liga de jeito nenhum,hardware,A09,teste
+CH1051,a impressora ta atolando o papel toda vez,hardware,A09,teste
+CH1052,o monitor fica com a tela piscando,hardware,A09,teste
+CH1053,o teclado ta com umas teclas que nao funcionam,hardware,A09,teste
+CH1054,o mouse ta com o scroll quebrado,hardware,A09,teste
+CH1055,o pc desliga do nada depois de um tempo,hardware,A09,teste
+CH1056,a impressora ta saindo com borrão,hardware,A09,teste
+CH1057,o projetor da sala do projeto nao liga,hardware,A09,teste
+CH1058,o pc ta fazendo um barulho estranho dentro,hardware,A09,teste
+CH1059,a tela do notebook do projeto quebrou,hardware,A09,teste
+CH1060,o computador apita quando liga e nao abre nada,hardware,A09,teste
+CH1061,"a webcam do pc nao funciona, ta com a lente rachada",hardware,A09,teste
+CH1062,o carregador do notebook ta esquentando demais,hardware,A09,teste
+CH1063,as entradas usb nao funcionam,hardware,A09,teste
+CH1064,o nobreak ta apitando direto,hardware,A09,teste
+CH1065,"a fonte do pc parece q queimou, cheiro de queimado",hardware,A09,teste
+CH1066,o fone do setor so funciona de um lado,hardware,A09,teste
+CH1067,o scanner nao ta puxando as folhas,hardware,A09,teste
+CH1068,a impressora nao liga mais,hardware,A09,teste
+CH1069,o monitor tem uma listra no meio,hardware,A09,teste
+CH1070,o pc ta superaquecendo,hardware,A09,teste
+CH1071,o hd externo do projeto caiu e nao liga mais,hardware,A09,teste
+CH1072,o botão de ligar do pc ta afundado,hardware,A09,teste
+CH1073,"o microfone do pc nao capta nada, parece quebrado",hardware,A09,teste
+CH1074,o cabo hdmi ta com mau contato,hardware,A09,teste
+CH1075,preciso instalar o python e o vscode no pc do setor mas pede senha de admin,software,A09,teste
+CH1076,o excel trava quando abro a planilha do projeto,software,A09,teste
+CH1077,o word ta dizendo q nao ta ativado,software,A09,teste
+CH1078,o antivirus apagou meu programa,software,A09,teste
+CH1079,"o pc ta com virus, abre um monte de janela sozinha",software,A09,teste
+CH1080,o r nao instala os pacotes,software,A09,teste
+CH1081,o windows ta atualizando faz horas,software,A09,teste
+CH1082,preciso do programa de edição de video pro projeto de extenção,software,A09,teste
+CH1083,o teams nao entra na reuniao,software,A09,teste
+CH1084,o navegador ta cheio de anuncio,software,A09,teste
+CH1085,o matlab da erro de licença,software,A09,teste
+CH1086,o java ta desatualizado e o programa nao roda,software,A09,teste
+CH1087,o power bi nao abre no computador do setor,software,A09,teste
+CH1088,o git nao funciona no terminal,software,A09,teste
+CH1089,o programa de desenho trava quando salvo,software,A09,teste
+CH1090,o zoom fecha sozinho,software,A09,teste
+CH1091,o libreoffice nao abre o arquivo do excel,software,A09,teste
+CH1092,o computador ta muito lento por causa de programas no inicio,software,A09,teste
+CH1093,preciso instalar o docker pro projeto,software,A09,teste
+CH1094,a impressora sumiu da lista pra imprimir dps que atualizaram o windows,software,A09,teste
+CH1095,o office pede pra logar e nao ativa,software,A09,teste
+CH1096,o programa de estatistica fecha sozinho,software,A09,teste
+CH1097,o pacote do python da erro de versao,software,A09,teste
+CH1098,"o relatorio da bolsa nao envia pelo sistema, da erro",sistemas,A09,teste
+CH1099,o sigaa nao mostra minha bolsa no meu perfil,sistemas,A09,teste
+CH1100,nao consigo emitir a declaração de bolsista,sistemas,A09,teste
+CH1101,minha frequencia de bolsista nao foi registrada no sistema,sistemas,A09,teste
+CH1102,o sistema de projetos nao deixa eu cadastrar o plano de trabalho,sistemas,A09,teste
+CH1103,o sigaa ta fora do ar,sistemas,A09,teste
+CH1104,o moodle nao mostra a disciplina que eu sou monitor,sistemas,A09,teste
+CH1105,a nota que eu lancei como monitor sumiu,sistemas,A09,teste
+CH1106,o sistema de estagio nao aceita o termo de compromisso,sistemas,A09,teste
+CH1107,o sigaa nao carrega o historico,sistemas,A09,teste
+CH1108,o certificado de participação no evento nao gera no sistema,sistemas,A09,teste
+CH1109,o sistema diz que minha bolsa foi cancelada mas nao foi,sistemas,A09,teste
+CH1110,o moodle nao deixa eu corrigir as atividades,sistemas,A09,teste
+CH1111,o sei nao mostra o processo da minha bolsa,sistemas,A09,teste
+CH1112,a matricula na disciplina nao aparece no sigaa,sistemas,A09,teste
+CH1113,o sistema de extensão nao salva o relatorio final,sistemas,A09,teste
+CH1114,o atestado de matricula sai com erro,sistemas,A09,teste
+CH1115,o resultado da seleção de bolsas nao aparece no sistema,sistemas,A09,teste
+CH1116,o sistema de frequencia dos bolsistas fica carregando,sistemas,A09,teste
+CH1117,o pagamento da bolsa nao aparece no sistema,sistemas,A09,teste
+CH1118,o sigaa ta muito lento hj,sistemas,A09,teste
+CH1119,o moodle nao abre o questionario,sistemas,A09,teste
+CH1120,o sistema nao deixa anexar o relatorio em pdf,sistemas,A09,teste
+CH1121,a carga horaria do estagio ta errada no sistema,sistemas,A09,teste
+CH1122,o cadastro no programa de monitoria nao finaliza,sistemas,A09,teste
+CH1123,"Solicito, com urgência, a redefinição da minha senha institucional.",acesso,A10,validacao
+CH1124,Minha conta de e-mail está bloqueada. Peço providências imediatas.,acesso,A10,validacao
+CH1125,Novo servidor do departamento precisa de credenciais ainda hoje.,acesso,A10,validacao
+CH1126,Solicito a revogação dos acessos de docente que se desligou da instituição.,acesso,A10,validacao
+CH1127,Não recebo o segundo fator de autenticação. Preciso entrar no e-mail para uma reunião em uma hora.,acesso,A10,validacao
+CH1128,Minha senha foi trocada sem meu conhecimento. Solicito apuração.,acesso,A10,validacao
+CH1129,A chefia de gabinete precisa de acesso à minha caixa de e-mail. Como formalizar?,acesso,A10,validacao
+CH1130,Solicito perfil de chefe de departamento no sistema; o anterior ainda consta como responsável.,acesso,A10,validacao
+CH1131,"Desde a mudança de cargo, não tenho permissão para abrir a pasta da direção.",acesso,A10,validacao
+CH1132,Recebi tentativa de phishing com meu nome. Solicito reforço na segurança da minha conta.,acesso,A10,validacao
+CH1133,O webmail não aceita minha senha. Já é a segunda vez nesta semana.,acesso,A10,validacao
+CH1134,Solicito criação de conta institucional para professor substituto contratado.,acesso,A10,validacao
+CH1135,A conta da secretaria do departamento está suspensa. Isso paralisa nosso atendimento.,acesso,A10,validacao
+CH1136,"Solicito desbloqueio da minha conta, bloqueada após tentativa em outro dispositivo.",acesso,A10,validacao
+CH1137,Preciso que meu assessor tenha acesso de leitura aos documentos da direção.,acesso,A10,validacao
+CH1138,O link de recuperação enviado expirou antes que eu pudesse usá-lo.,acesso,A10,validacao
+CH1139,Solicito a remoção do segundo fator vinculado ao meu antigo número de telefone.,acesso,A10,validacao
+CH1140,Minha conta aparece como inativa. Estou em pleno exercício.,acesso,A10,validacao
+CH1141,Peço revisão das permissões na pasta financeira do departamento.,acesso,A10,validacao
+CH1142,A senha expirou durante viagem oficial e não consigo trocá-la remotamente.,acesso,A10,validacao
+CH1143,Solicito contas de acesso para os membros externos da comissão de avaliação.,acesso,A10,validacao
+CH1144,Não consigo entrar no computador da direção com minhas credenciais.,acesso,A10,validacao
+CH1145,O sistema recusa todas as senhas novas que tento cadastrar.,acesso,A10,validacao
+CH1146,Solicito a desativação imediata das contas de terceirizados cujo contrato encerrou.,acesso,A10,validacao
+CH1147,"Minha sessão no webmail é encerrada a cada poucos minutos, exigindo novo login.",acesso,A10,validacao
+CH1148,O departamento está sem internet desde as 9h. Solicito atendimento prioritário.,rede,A10,validacao
+CH1149,A rede sem fio da sala do conselho não suporta as reuniões híbridas.,rede,A10,validacao
+CH1150,Solicito ampliação da cobertura Wi-Fi para as salas de aula do novo bloco.,rede,A10,validacao
+CH1151,A videoconferência com o Ministério caiu três vezes por instabilidade da rede.,rede,A10,validacao
+CH1152,Os pontos de rede da sala da direção estão inoperantes.,rede,A10,validacao
+CH1153,A VPN não funciona durante minhas viagens. Preciso de solução.,rede,A10,validacao
+CH1154,A internet do departamento está lenta há uma semana. Aguardo posição.,rede,A10,validacao
+CH1155,"Solicito liberação, no firewall, da plataforma utilizada pela agência de fomento.",rede,A10,validacao
+CH1156,A rede cai sempre no horário das reuniões do conselho.,rede,A10,validacao
+CH1157,Solicito instalação de pontos de rede no laboratório inaugurado este mês.,rede,A10,validacao
+CH1158,O link do prédio do departamento está saturado nos horários de aula.,rede,A10,validacao
+CH1159,A sala de videoconferência não tem conexão cabeada funcional.,rede,A10,validacao
+CH1160,O Wi-Fi do auditório precisa estar disponível para o congresso da próxima semana.,rede,A10,validacao
+CH1161,"O computador da direção conecta à rede, mas não navega.",rede,A10,validacao
+CH1162,A rede ficou indisponível após a manutenção elétrica.,rede,A10,validacao
+CH1163,Solicito relatório sobre as quedas recorrentes de internet no departamento.,rede,A10,validacao
+CH1164,Os periódicos estão bloqueados pela rede do campus.,rede,A10,validacao
+CH1165,Os ramais e a internet do departamento caíram simultaneamente.,rede,A10,validacao
+CH1166,O sinal da rede sem fio é insuficiente na sala da chefia.,rede,A10,validacao
+CH1167,Solicito rede de visitantes para o evento de amanhã.,rede,A10,validacao
+CH1168,A transmissão da defesa de tese foi interrompida por falha de conexão.,rede,A10,validacao
+CH1169,O servidor do departamento ficou inacessível pela rede.,rede,A10,validacao
+CH1170,O equipamento de rede no corredor do departamento está desligado.,rede,A10,validacao
+CH1171,A conexão cabeada da secretaria apresenta quedas a cada hora.,rede,A10,validacao
+CH1172,Solicito aumento da velocidade de internet do departamento.,rede,A10,validacao
+CH1173,O projetor do auditório do departamento está inoperante. Temos evento amanhã.,hardware,A10,validacao
+CH1174,"Solicito substituição do computador da direção, que não liga.",hardware,A10,validacao
+CH1175,A impressora do departamento está quebrada há uma semana.,hardware,A10,validacao
+CH1176,O monitor da sala do conselho apresenta falhas de imagem.,hardware,A10,validacao
+CH1177,Solicito conserto do sistema de som do auditório.,hardware,A10,validacao
+CH1178,O notebook institucional da chefia não carrega.,hardware,A10,validacao
+CH1179,O computador da secretaria desliga sozinho.,hardware,A10,validacao
+CH1180,O scanner do departamento está travado.,hardware,A10,validacao
+CH1181,Solicito aquisição de webcams para a sala de reuniões.,hardware,A10,validacao
+CH1182,A tela interativa da sala do conselho não responde.,hardware,A10,validacao
+CH1183,O teclado e o mouse da direção precisam ser trocados.,hardware,A10,validacao
+CH1184,O nobreak do servidor do departamento está com alarme.,hardware,A10,validacao
+CH1185,"A impressora imprime com manchas, comprometendo documentos oficiais.",hardware,A10,validacao
+CH1186,O microfone da sala do conselho não funciona.,hardware,A10,validacao
+CH1187,O computador da direção está superaquecendo.,hardware,A10,validacao
+CH1188,O projetor da sala 201 está com a lâmpada queimada.,hardware,A10,validacao
+CH1189,"Solicito verificação do HD do computador da secretaria, que apresenta ruídos.",hardware,A10,validacao
+CH1190,A câmera da sala de videoconferência foi danificada.,hardware,A10,validacao
+CH1191,O computador da chefia não dá imagem ao ligar.,hardware,A10,validacao
+CH1192,Solicito impressora nova para a secretaria do departamento.,hardware,A10,validacao
+CH1193,As caixas de som da sala de reuniões estão sem áudio.,hardware,A10,validacao
+CH1194,O carregador do notebook da direção queimou.,hardware,A10,validacao
+CH1195,O monitor da secretaria quebrou.,hardware,A10,validacao
+CH1196,O computador da recepção apita e não inicializa.,hardware,A10,validacao
+CH1197,A impressora multifuncional da direção não liga.,hardware,A10,validacao
+CH1198,Solicito instalação do pacote Office no computador da direção.,software,A10,validacao
+CH1199,O programa de assinatura digital não funciona no meu computador.,software,A10,validacao
+CH1200,O computador da secretaria está infectado por vírus.,software,A10,validacao
+CH1201,A licença do antivírus expirou nos computadores do departamento.,software,A10,validacao
+CH1202,Solicito instalação do software de videoconferência na sala do conselho.,software,A10,validacao
+CH1203,O Excel trava com as planilhas de orçamento do departamento.,software,A10,validacao
+CH1204,O Windows não conclui a atualização no computador da direção.,software,A10,validacao
+CH1205,Solicito atualização do sistema operacional dos computadores da secretaria.,software,A10,validacao
+CH1206,O leitor de PDF não abre os processos digitalizados.,software,A10,validacao
+CH1207,O Outlook da direção não sincroniza a agenda.,software,A10,validacao
+CH1208,Solicito instalação de software estatístico nos laboratórios do departamento.,software,A10,validacao
+CH1209,O navegador do computador da chefia está com comportamento estranho.,software,A10,validacao
+CH1210,O Word apresenta erro ao abrir documentos oficiais.,software,A10,validacao
+CH1211,O PowerPoint da sala do conselho não exibe as apresentações.,software,A10,validacao
+CH1212,Solicito remoção de programas não autorizados dos computadores do departamento.,software,A10,validacao
+CH1213,O programa de digitalização não reconhece o scanner.,software,A10,validacao
+CH1214,O Teams não funciona na sala de reuniões.,software,A10,validacao
+CH1215,O computador está lento por excesso de programas em execução.,software,A10,validacao
+CH1216,Solicito licenças de software para os novos professores.,software,A10,validacao
+CH1217,O programa de gestão de projetos não abre.,software,A10,validacao
+CH1218,O driver da impressora precisa ser reinstalado no computador da direção.,software,A10,validacao
+CH1219,O Office exibe mensagem de licença inválida.,software,A10,validacao
+CH1220,Solicito verificação de possível software espião no computador da direção.,software,A10,validacao
+CH1221,O programa de compactação não abre os anexos recebidos.,software,A10,validacao
+CH1222,O software de projeção da sala do conselho precisa ser atualizado.,software,A10,validacao
+CH1223,O SIGAA não permite homologar a lista de oferta de disciplinas do departamento.,sistemas,A10,validacao
+CH1224,O SEI não está tramitando os processos para a direção.,sistemas,A10,validacao
+CH1225,Solicito correção da lotação dos docentes no sistema.,sistemas,A10,validacao
+CH1226,O relatório de carga horária docente está inconsistente no sistema.,sistemas,A10,validacao
+CH1227,O SIPAC não permite aprovar as requisições do departamento.,sistemas,A10,validacao
+CH1228,O sistema de afastamentos não está registrando as solicitações.,sistemas,A10,validacao
+CH1229,O SIGAA está fora do ar no prazo de envio da oferta.,sistemas,A10,validacao
+CH1230,O sistema não gera o relatório de produtividade do departamento.,sistemas,A10,validacao
+CH1231,A assinatura de documentos no SEI está falhando.,sistemas,A10,validacao
+CH1232,Os planos de trabalho docente não aparecem no sistema.,sistemas,A10,validacao
+CH1233,O sistema de diárias não aprova as viagens já autorizadas.,sistemas,A10,validacao
+CH1234,"O SIGAA exibe turmas do departamento sem professor alocado, embora já designados.",sistemas,A10,validacao
+CH1235,O sistema de avaliação docente não abre para a chefia.,sistemas,A10,validacao
+CH1236,Solicito correção dos dados do departamento no sistema acadêmico.,sistemas,A10,validacao
+CH1237,O sistema de progressão docente não envia os processos.,sistemas,A10,validacao
+CH1238,O relatório de ocupação de salas está indisponível.,sistemas,A10,validacao
+CH1239,O SIPAC não registra a entrega dos bens adquiridos.,sistemas,A10,validacao
+CH1240,O sistema de pesquisa não lista os projetos do departamento.,sistemas,A10,validacao
+CH1241,O SEI está extremamente lento para assinar documentos.,sistemas,A10,validacao
+CH1242,O sistema perdeu as alterações na oferta de disciplinas.,sistemas,A10,validacao
+CH1243,As férias dos servidores não aparecem no sistema de pessoal.,sistemas,A10,validacao
+CH1244,O SIGAA não permite designar orientadores para os alunos.,sistemas,A10,validacao
+CH1245,O sistema de concursos não aceita o cadastro da banca.,sistemas,A10,validacao
+CH1246,Os relatórios de frequência dos servidores não são gerados.,sistemas,A10,validacao
+CH1247,O sistema de contratos não mostra os aditivos.,sistemas,A10,validacao

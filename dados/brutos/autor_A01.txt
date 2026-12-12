@@ -1,0 +1,126 @@
+# autor: A01 - calouro informal (girias, abreviacoes, sem acento, minusculas)
+acesso | nao consigo entrar no sigaa de jeito nenhum, diz q a senha ta errada mas eu tenho ctz q ta certa
+acesso | esqueci minha senha do email institucional e o link de recuperar manda pro proprio email institucional kkk como faz
+acesso | minha conta ta bloqueada dps q eu errei a senha umas 5 vezes, me ajuda pfv
+acesso | sou calouro e ainda nao recebi login nenhum, como eu crio minha conta?
+acesso | o sistema pede pra trocar a senha toda hora e agora nao aceita nenhuma senha nova
+acesso | gente meu usuario sumiu?? tento logar e fala q usuario nao existe
+acesso | nao chega o codigo de verificacao no meu celular pra entrar na conta
+acesso | troquei de celular e perdi o autenticador, agora nao consigo logar em nada
+acesso | tentei redefinir a senha mas o link que chegou ja tava expirado
+acesso | alguem pode resetar minha senha? to sem acesso a nada desde ontem
+acesso | meu email da universidade nao abre, fala q a conta foi desativada mas eu to matriculado
+acesso | criei a senha nova e ele diz que nao atende os requisitos mas nao fala quais sao
+acesso | preciso usar o computador do lab mas meu login nao funciona nas maquinas de la
+acesso | digitei meu cpf no esqueci a senha e diz que nao tem cadastro
+acesso | to tentando entrar no email pelo celular e fica pedindo senha infinitamente
+acesso | pq minha senha expira todo mes mds, expirou de novo e nao consigo trocar
+acesso | meu nome de usuario ta com erro de digitacao, da pra corrigir? nao consigo logar com o certo
+acesso | recebi um email falando q minha conta ia ser suspensa se eu nao clicasse no link, cliquei e agora a senha nao funciona
+acesso | nao lembro qual email eu coloquei como recuperacao e preciso recuperar a conta
+acesso | a verificacao em duas etapas ta pedindo um codigo q nunca chega
+acesso | consigo entrar no pc mas nao no email, sao senhas diferentes? to confuso
+acesso | minha conta foi bloqueada por atividade suspeita mas fui eu mesmo q loguei de casa
+acesso | preciso de acesso a pasta compartilhada do grupo de estudo mas aparece acesso negado
+acesso | aparece sua sessao expirou toda vez q tento logar, ja limpei tudo
+acesso | fiz o cadastro e ate agora nao recebi o email de ativacao da conta
+rede | o wifi do bloco ta caindo toda hora, nao consigo nem baixar um pdf
+rede | conecto no eduroam e fica conectado sem internet
+rede | a internet da biblioteca ta mt lenta hj, tipo carregando video em 144p
+rede | meu notebook nao acha a rede wifi da universidade, so a dos outros predios
+rede | o cabo de rede da bancada 3 do lab nao funciona, o pc fica sem internet
+rede | a pagina de login do wifi nao abre, fica so carregando
+rede | nao consigo acessar o site do github pela rede da faculdade, ta bloqueado?
+rede | a net cai toda vez q chove kkk serio, no bloco 2
+rede | internet do ru ta pessima, nao da nem pra mandar mensagem
+rede | meu celular conecta no wifi mas o notebook nao, ja reiniciei
+rede | o ping ta altissimo na rede do lab, as aulas online travam tudo
+rede | a vpn da universidade nao conecta de casa, fica tentando e da timeout
+rede | o sinal do wifi na sala 15 eh quase zero, so pega no corredor
+rede | o roteador do centro academico ta piscando laranja e ninguem tem internet
+rede | nao consigo baixar nada pesado, parece q tem limite de velocidade
+rede | wifi da residencia universitaria caiu desde ontem a noite
+rede | o site do professor nao abre na rede da ufc mas abre no 4g
+rede | fica dando falha ao obter endereco ip quando conecto no wifi
+rede | a rede eduroam sumiu da lista de redes, so aparece a de visitante
+rede | no auditorio nao tem wifi nenhum e a gente precisa pra apresentacao
+rede | o discord nao conecta na rede da faculdade, sera q bloquearam
+rede | o pc do lab ta com aquele globo com x embaixo, sem rede
+rede | a conexao fica caindo e voltando de 5 em 5 minutos
+rede | alguem desligou o switch do lab? nenhum pc tem internet
+rede | download do vscode parando no meio, a rede ta instavel demais
+hardware | o pc da bancada 7 nao liga, aperto o botao e nada acontece
+hardware | a impressora da coordenacao ta atolando papel toda hora
+hardware | o projetor da sala 12 ta com a imagem toda amarelada
+hardware | o mouse do lab 2 ta com o clique quebrado
+hardware | o teclado do pc 14 ta faltando a tecla espaco kkk
+hardware | o monitor fica piscando e dps apaga sozinho
+hardware | o pc do lab faz um barulho tipo ventoinha raspando, assustador
+hardware | o computador desliga sozinho dps de uns 10 min ligado
+hardware | o cabo de forca da bancada ta solto e o pc fica desligando
+hardware | o projetor nao liga, a luz fica piscando vermelha
+hardware | o fone do lab de idiomas so sai som de um lado
+hardware | a impressora ta imprimindo tudo com uma faixa preta no meio
+hardware | o monitor ta com uma mancha roxa no canto
+hardware | o cabo hdmi da sala ta com mau contato, a imagem some
+hardware | a camera do pc da sala de estudos ta com a lente rachada
+hardware | o pc ta esquentando mt e travando, o gabinete ta pelando
+hardware | caiu agua no teclado do pc 5 e agora umas teclas nao funcionam
+hardware | a impressora 3d do lab ta com o bico entupido
+hardware | o nobreak do lab ta apitando sem parar
+hardware | a tela do pc ficou toda listrada de repente
+hardware | a porta usb da frente do pc nao reconhece pendrive nenhum
+hardware | o controle do projetor sumiu e sem ele nao liga
+hardware | o pc demora tipo 10 min pra ligar e faz bipes estranhos
+hardware | a caixa de som da sala ta chiando mt alto
+hardware | o carregador do notebook do emprestimo da biblioteca nao funciona
+software | preciso instalar o python no pc do lab mas pede senha de administrador
+software | o word ta pedindo ativacao, diz que a licenca expirou
+software | o vscode do lab ta travando toda vez q abro um projeto
+software | da pra instalar o android studio nas maquinas do lab 3?
+software | o antivirus ta bloqueando o programa da aula de redes
+software | o excel fecha sozinho quando abro planilha grande
+software | o chrome do pc ta cheio de propaganda e abrindo site estranho, acho q tem virus
+software | o matlab nao abre, da erro de licenca
+software | preciso do r e rstudio instalados pra aula de estatistica
+software | o windows ta atualizando ha 2 horas e nao termina
+software | o leitor de pdf nao abre os arquivos do professor
+software | o java ta na versao errada e o projeto nao compila
+software | o teams fica dando erro e nao entra na reuniao
+software | o eclipse do lab nao acha o jdk
+software | o pc pede pra atualizar o windows e trava em 30%
+software | o photoshop do lab de design ta pedindo licenca de novo
+software | instalei uma extensao e agora o navegador nao abre
+software | o docker nao roda nos pcs do lab, precisa habilitar alguma coisa
+software | o libreoffice ta desconfigurando meus slides
+software | o zoom nao instala, da erro no meio da instalacao
+software | o git nao ta instalado no lab, tem como colocar?
+software | o pc ta lento demais por causa de um programa q abre sozinho no inicio
+software | o compilador de c nao funciona no terminal do lab
+software | o powerpoint trava ao inserir video
+software | o autocad do lab ta em ingles, da pra mudar pra portugues?
+sistemas | o sigaa nao mostra minha turma de calculo, mas eu me matriculei
+sistemas | minha nota da ap1 nao apareceu no sigaa ainda e o prof diz q lancou
+sistemas | o periodo de matricula abriu mas o botao de matricular nao aparece pra mim
+sistemas | nao consigo emitir o atestado de matricula, da erro na hora de gerar o pdf
+sistemas | o historico ta mostrando uma disciplina q eu nunca fiz
+sistemas | o sigaa ta fora do ar desde de manha, alguem sabe algo
+sistemas | tentei trancar uma disciplina e o sistema diz q o prazo acabou mas ainda ta no prazo
+sistemas | o moodle nao mostra a atividade q o professor postou
+sistemas | minha frequencia ta zerada no sistema mas eu fui em todas as aulas
+sistemas | o ira ta calculado errado no meu historico
+sistemas | nao aparece a opcao de solicitar aproveitamento de disciplina
+sistemas | o comprovante de matricula sai com meu curso errado
+sistemas | o sistema da bolsa nao deixa eu enviar o relatorio, da erro 500
+sistemas | no sigaa minha turma aparece como aguardando processamento faz uma semana
+sistemas | o moodle nao deixa enviar o trabalho, diz q o arquivo eh grande demais
+sistemas | o resultado da matricula nao saiu ainda e as aulas ja comecaram
+sistemas | meu nome social nao aparece no sistema academico, so o nome antigo
+sistemas | o calendario no sigaa ta com as datas do semestre passado
+sistemas | nao consigo me inscrever na monitoria pelo sistema, o botao nao faz nada
+sistemas | a declaracao de vinculo sai em branco
+sistemas | o sistema do ru nao mostra meus creditos de refeicao
+sistemas | o forum da turma no moodle sumiu
+sistemas | minha matricula em optativa foi indeferida sem motivo no sistema
+sistemas | o sigaa nao carrega a pagina de notas, fica tela branca
+sistemas | preciso imprimir o plano de estudos mas o relatorio nao gera

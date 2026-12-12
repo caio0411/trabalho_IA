@@ -1,0 +1,126 @@
+# autor: A03 - servidor administrativo (objetivo, frases curtas, cita setor)
+acesso | Senha do SIPAC expirou. Solicito redefinição. Setor de compras.
+acesso | Usuário bloqueado no computador da secretaria após tentativas erradas de senha.
+acesso | Servidor novo lotado na divisão de pessoal precisa de conta de rede e e-mail.
+acesso | Solicito permissão no módulo de patrimônio para o servidor recém-chegado ao setor.
+acesso | Não recebo o código de verificação para entrar no e-mail institucional.
+acesso | Esqueci a senha da conta institucional. O link de recuperação não chega.
+acesso | Favor remover o acesso do servidor aposentado às pastas da divisão.
+acesso | A conta de e-mail do setor de protocolo está bloqueada.
+acesso | Preciso da senha do e-mail compartilhado do setor; o antigo responsável saiu e não repassou.
+acesso | Login no computador da recepção não aceita a senha nova.
+acesso | Solicito permissão de escrita na pasta Contratos 2026 do servidor de arquivos.
+acesso | Conta de estagiário expirou. Solicito prorrogação do acesso até o fim do contrato.
+acesso | Ao entrar no SEI aparece "usuário sem permissão" para minha unidade.
+acesso | Recebi e-mail pedindo para validar a senha e cliquei sem querer. O que faço?
+acesso | Conta suspensa após viagem; aparentemente o login do exterior foi bloqueado.
+acesso | Não consigo trocar a senha, o sistema diz que a senha atual está incorreta.
+acesso | Solicito criação de usuário genérico para o balcão de atendimento.
+acesso | Perdi o celular com o autenticador. Necessário reset do segundo fator.
+acesso | Acesso negado ao abrir a pasta da folha de pagamento, antes eu conseguia.
+acesso | Nome de usuário duplicado; o sistema me loga na conta de outro servidor com mesmo nome.
+acesso | Preciso cadastrar e-mail alternativo para recuperação de senha.
+acesso | Perfil de acesso não foi atualizado após mudança de lotação. Favor ajustar.
+acesso | Sistema pede para alterar a senha no primeiro acesso, mas dá erro ao salvar.
+acesso | Solicito desativação da conta de ex-terceirizado do setor.
+acesso | Webmail informa "credenciais inválidas" mesmo com a senha correta.
+rede | Sem internet na sala 12 do bloco administrativo desde as 8h.
+rede | Ponto de rede da mesa 4 da divisão de compras sem sinal.
+rede | Wi-Fi do setor de protocolo muito lento no período da tarde.
+rede | Impressora de rede não é encontrada pelos computadores do setor. Ela está ligada e com papel.
+rede | Solicito novo ponto de rede para a mesa que foi remanejada.
+rede | Pasta de rede do setor inacessível; o servidor de arquivos não responde.
+rede | Conexão sem fio cai sempre que o micro-ondas da copa é ligado.
+rede | Switch do almoxarifado com luzes apagadas, setor todo sem rede.
+rede | Internet funcionando só em alguns computadores do setor.
+rede | VPN não conecta no notebook para teletrabalho.
+rede | Site do banco bloqueado na rede administrativa, necessário para pagamentos.
+rede | Cabo de rede da recepção rompido pela cadeira, computador sem conexão.
+rede | Rede sem fio não alcança a sala de arquivo no subsolo.
+rede | Videoconferência com a reitoria travando por falta de banda.
+rede | Computador recebe IP errado e não navega.
+rede | Após mudança de sala, o computador não conecta à rede.
+rede | Rede lenta para enviar arquivos ao servidor de backup.
+rede | Solicito liberação de acesso ao portal de compras governamentais, bloqueado pelo firewall.
+rede | Ponto de acesso Wi-Fi do hall caiu.
+rede | Telefone IP sem linha e computador sem internet ao mesmo tempo.
+rede | Rede instável desde a manutenção elétrica do prédio.
+rede | Teletrabalho: VPN conecta mas cai a cada 10 minutos.
+rede | Ping alto para o servidor do sistema de folha.
+rede | Notebook não identifica nenhuma rede sem fio no prédio anexo.
+rede | Necessário cabo de rede maior para a mesa nova do setor.
+hardware | Impressora do setor com mensagem de toner vazio mesmo com cartucho novo.
+hardware | Monitor da mesa 2 não liga.
+hardware | Computador do protocolo reiniciando sozinho.
+hardware | Scanner da divisão de pessoal travando o papel.
+hardware | Teclado com teclas grudando, solicito troca.
+hardware | Solicito mouse novo para a recepção.
+hardware | Nobreak do setor não segura o computador quando falta energia.
+hardware | Gabinete fazendo barulho alto.
+hardware | Impressora imprimindo folhas em branco.
+hardware | Leitor de código de barras do almoxarifado não funciona.
+hardware | Computador não liga após queda de energia.
+hardware | Tela do notebook do setor quebrada.
+hardware | Relógio de ponto com display apagado.
+hardware | Impressora de etiquetas parou de puxar o papel.
+hardware | Webcam do computador da chefia sem imagem, lente aparentemente danificada.
+hardware | Fonte do computador com cheiro de queimado.
+hardware | Solicito troca do monitor por um maior para trabalho com planilhas.
+hardware | Multifuncional da secretaria com display piscando e sem imprimir.
+hardware | Estabilizador apitando.
+hardware | Fone com microfone do atendimento quebrado.
+hardware | Computador muito antigo. Solicito substituição do equipamento.
+hardware | Impressora fazendo barulho de engrenagem.
+hardware | HD externo de backup do setor caiu no chão e não liga mais.
+hardware | Pendrive preso na porta USB do computador da recepção.
+hardware | Projetor da sala de reuniões da administração com imagem fraca.
+software | Solicito instalação do leitor de PDF no computador novo.
+software | Excel apresenta erro ao abrir planilhas de orçamento.
+software | Pacote Office não ativado no computador do setor.
+software | Antivírus desatualizado, exibindo alerta.
+software | Necessário instalar o programa do token de assinatura digital.
+software | Word fecha ao imprimir.
+software | Windows solicitando atualização que não conclui.
+software | Instalar navegador Firefox no computador da recepção.
+software | Programa de compactação de arquivos não abre os anexos .rar.
+software | Outlook não envia e-mails, ficam presos na caixa de saída.
+software | Solicito instalação do software de gestão de almoxarifado.
+software | Planilhas abrem somente como leitura no Excel.
+software | Computador com vírus, arquivos com extensão estranha.
+software | Leitor de PDF não imprime documentos grandes.
+software | Programa do relógio de ponto precisa ser reinstalado.
+software | Atualização do Java necessária para o módulo do banco.
+software | Programa de videoconferência não instala por falta de permissão.
+software | LibreOffice não abre arquivos do Excel corretamente.
+software | Navegador com página inicial alterada sozinha.
+software | Solicito instalação do driver do scanner.
+software | Teams não abre após atualização.
+software | Computador lento devido a muitos programas iniciando com o sistema.
+software | Precisamos do software de OCR para digitalização de processos.
+software | Fonte tipográfica institucional não instalada, documentos ficam desconfigurados.
+software | Calculadora do Windows sumiu do computador.
+sistemas | SIPAC não gera o relatório de patrimônio do setor.
+sistemas | SEI não permite incluir documento externo no processo.
+sistemas | Erro ao tramitar processo no SEI para a reitoria.
+sistemas | Requisição de material no SIPAC travada em "aguardando autorização" há dias.
+sistemas | Sistema de folha exibindo valores divergentes no relatório mensal.
+sistemas | Não aparece a opção de cadastrar empenho no SIPAC.
+sistemas | SIGRH não mostra as férias do servidor já aprovadas.
+sistemas | Relatório do SEI gerado sem os dados de março.
+sistemas | Sistema de patrimônio com bem tombado em setor errado.
+sistemas | Processo sumiu da caixa da unidade no SEI.
+sistemas | SIPAC fora do ar.
+sistemas | Erro ao gerar certidão no sistema de recursos humanos.
+sistemas | Ponto eletrônico não registrou as entradas desta semana no sistema.
+sistemas | Assinatura em bloco no SEI não é concluída.
+sistemas | Sistema de diárias não calcula o valor da viagem.
+sistemas | Sistema de protocolo duplicou o número do processo.
+sistemas | SIGRH com lotação desatualizada do servidor.
+sistemas | Não consigo anexar nota fiscal no SIPAC, erro no envio.
+sistemas | Relatório de frequência do sistema sai em branco.
+sistemas | Atualização cadastral no SIGRH não salva.
+sistemas | Pedido de compra no sistema exibindo valor zerado.
+sistemas | SEI lento para abrir documentos.
+sistemas | Sistema de contratos não lista os contratos vigentes.
+sistemas | Módulo de almoxarifado do SIPAC não baixa o estoque após a saída.
+sistemas | Solicitação de afastamento no sistema não chega à chefia.

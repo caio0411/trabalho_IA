@@ -1,0 +1,126 @@
+# autor: A10 - chefe de departamento (formal, curto, cobra prazo)
+acesso | Solicito, com urgência, a redefinição da minha senha institucional.
+acesso | Minha conta de e-mail está bloqueada. Peço providências imediatas.
+acesso | Novo servidor do departamento precisa de credenciais ainda hoje.
+acesso | Solicito a revogação dos acessos de docente que se desligou da instituição.
+acesso | Não recebo o segundo fator de autenticação. Preciso entrar no e-mail para uma reunião em uma hora.
+acesso | Minha senha foi trocada sem meu conhecimento. Solicito apuração.
+acesso | A chefia de gabinete precisa de acesso à minha caixa de e-mail. Como formalizar?
+acesso | Solicito perfil de chefe de departamento no sistema; o anterior ainda consta como responsável.
+acesso | Desde a mudança de cargo, não tenho permissão para abrir a pasta da direção.
+acesso | Recebi tentativa de phishing com meu nome. Solicito reforço na segurança da minha conta.
+acesso | O webmail não aceita minha senha. Já é a segunda vez nesta semana.
+acesso | Solicito criação de conta institucional para professor substituto contratado.
+acesso | A conta da secretaria do departamento está suspensa. Isso paralisa nosso atendimento.
+acesso | Solicito desbloqueio da minha conta, bloqueada após tentativa em outro dispositivo.
+acesso | Preciso que meu assessor tenha acesso de leitura aos documentos da direção.
+acesso | O link de recuperação enviado expirou antes que eu pudesse usá-lo.
+acesso | Solicito a remoção do segundo fator vinculado ao meu antigo número de telefone.
+acesso | Minha conta aparece como inativa. Estou em pleno exercício.
+acesso | Peço revisão das permissões na pasta financeira do departamento.
+acesso | A senha expirou durante viagem oficial e não consigo trocá-la remotamente.
+acesso | Solicito contas de acesso para os membros externos da comissão de avaliação.
+acesso | Não consigo entrar no computador da direção com minhas credenciais.
+acesso | O sistema recusa todas as senhas novas que tento cadastrar.
+acesso | Solicito a desativação imediata das contas de terceirizados cujo contrato encerrou.
+acesso | Minha sessão no webmail é encerrada a cada poucos minutos, exigindo novo login.
+rede | O departamento está sem internet desde as 9h. Solicito atendimento prioritário.
+rede | A rede sem fio da sala do conselho não suporta as reuniões híbridas.
+rede | Solicito ampliação da cobertura Wi-Fi para as salas de aula do novo bloco.
+rede | A videoconferência com o Ministério caiu três vezes por instabilidade da rede.
+rede | Os pontos de rede da sala da direção estão inoperantes.
+rede | A VPN não funciona durante minhas viagens. Preciso de solução.
+rede | A internet do departamento está lenta há uma semana. Aguardo posição.
+rede | Solicito liberação, no firewall, da plataforma utilizada pela agência de fomento.
+rede | A rede cai sempre no horário das reuniões do conselho.
+rede | Solicito instalação de pontos de rede no laboratório inaugurado este mês.
+rede | O link do prédio do departamento está saturado nos horários de aula.
+rede | A sala de videoconferência não tem conexão cabeada funcional.
+rede | O Wi-Fi do auditório precisa estar disponível para o congresso da próxima semana.
+rede | O computador da direção conecta à rede, mas não navega.
+rede | A rede ficou indisponível após a manutenção elétrica.
+rede | Solicito relatório sobre as quedas recorrentes de internet no departamento.
+rede | Os periódicos estão bloqueados pela rede do campus.
+rede | Os ramais e a internet do departamento caíram simultaneamente.
+rede | O sinal da rede sem fio é insuficiente na sala da chefia.
+rede | Solicito rede de visitantes para o evento de amanhã.
+rede | A transmissão da defesa de tese foi interrompida por falha de conexão.
+rede | O servidor do departamento ficou inacessível pela rede.
+rede | O equipamento de rede no corredor do departamento está desligado.
+rede | A conexão cabeada da secretaria apresenta quedas a cada hora.
+rede | Solicito aumento da velocidade de internet do departamento.
+hardware | O projetor do auditório do departamento está inoperante. Temos evento amanhã.
+hardware | Solicito substituição do computador da direção, que não liga.
+hardware | A impressora do departamento está quebrada há uma semana.
+hardware | O monitor da sala do conselho apresenta falhas de imagem.
+hardware | Solicito conserto do sistema de som do auditório.
+hardware | O notebook institucional da chefia não carrega.
+hardware | O computador da secretaria desliga sozinho.
+hardware | O scanner do departamento está travado.
+hardware | Solicito aquisição de webcams para a sala de reuniões.
+hardware | A tela interativa da sala do conselho não responde.
+hardware | O teclado e o mouse da direção precisam ser trocados.
+hardware | O nobreak do servidor do departamento está com alarme.
+hardware | A impressora imprime com manchas, comprometendo documentos oficiais.
+hardware | O microfone da sala do conselho não funciona.
+hardware | O computador da direção está superaquecendo.
+hardware | O projetor da sala 201 está com a lâmpada queimada.
+hardware | Solicito verificação do HD do computador da secretaria, que apresenta ruídos.
+hardware | A câmera da sala de videoconferência foi danificada.
+hardware | O computador da chefia não dá imagem ao ligar.
+hardware | Solicito impressora nova para a secretaria do departamento.
+hardware | As caixas de som da sala de reuniões estão sem áudio.
+hardware | O carregador do notebook da direção queimou.
+hardware | O monitor da secretaria quebrou.
+hardware | O computador da recepção apita e não inicializa.
+hardware | A impressora multifuncional da direção não liga.
+software | Solicito instalação do pacote Office no computador da direção.
+software | O programa de assinatura digital não funciona no meu computador.
+software | O computador da secretaria está infectado por vírus.
+software | A licença do antivírus expirou nos computadores do departamento.
+software | Solicito instalação do software de videoconferência na sala do conselho.
+software | O Excel trava com as planilhas de orçamento do departamento.
+software | O Windows não conclui a atualização no computador da direção.
+software | Solicito atualização do sistema operacional dos computadores da secretaria.
+software | O leitor de PDF não abre os processos digitalizados.
+software | O Outlook da direção não sincroniza a agenda.
+software | Solicito instalação de software estatístico nos laboratórios do departamento.
+software | O navegador do computador da chefia está com comportamento estranho.
+software | O Word apresenta erro ao abrir documentos oficiais.
+software | O PowerPoint da sala do conselho não exibe as apresentações.
+software | Solicito remoção de programas não autorizados dos computadores do departamento.
+software | O programa de digitalização não reconhece o scanner.
+software | O Teams não funciona na sala de reuniões.
+software | O computador está lento por excesso de programas em execução.
+software | Solicito licenças de software para os novos professores.
+software | O programa de gestão de projetos não abre.
+software | O driver da impressora precisa ser reinstalado no computador da direção.
+software | O Office exibe mensagem de licença inválida.
+software | Solicito verificação de possível software espião no computador da direção.
+software | O programa de compactação não abre os anexos recebidos.
+software | O software de projeção da sala do conselho precisa ser atualizado.
+sistemas | O SIGAA não permite homologar a lista de oferta de disciplinas do departamento.
+sistemas | O SEI não está tramitando os processos para a direção.
+sistemas | Solicito correção da lotação dos docentes no sistema.
+sistemas | O relatório de carga horária docente está inconsistente no sistema.
+sistemas | O SIPAC não permite aprovar as requisições do departamento.
+sistemas | O sistema de afastamentos não está registrando as solicitações.
+sistemas | O SIGAA está fora do ar no prazo de envio da oferta.
+sistemas | O sistema não gera o relatório de produtividade do departamento.
+sistemas | A assinatura de documentos no SEI está falhando.
+sistemas | Os planos de trabalho docente não aparecem no sistema.
+sistemas | O sistema de diárias não aprova as viagens já autorizadas.
+sistemas | O SIGAA exibe turmas do departamento sem professor alocado, embora já designados.
+sistemas | O sistema de avaliação docente não abre para a chefia.
+sistemas | Solicito correção dos dados do departamento no sistema acadêmico.
+sistemas | O sistema de progressão docente não envia os processos.
+sistemas | O relatório de ocupação de salas está indisponível.
+sistemas | O SIPAC não registra a entrega dos bens adquiridos.
+sistemas | O sistema de pesquisa não lista os projetos do departamento.
+sistemas | O SEI está extremamente lento para assinar documentos.
+sistemas | O sistema perdeu as alterações na oferta de disciplinas.
+sistemas | As férias dos servidores não aparecem no sistema de pessoal.
+sistemas | O SIGAA não permite designar orientadores para os alunos.
+sistemas | O sistema de concursos não aceita o cadastro da banca.
+sistemas | Os relatórios de frequência dos servidores não são gerados.
+sistemas | O sistema de contratos não mostra os aditivos.

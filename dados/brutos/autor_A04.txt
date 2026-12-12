@@ -1,0 +1,126 @@
+# autor: A04 - tecnico de laboratorio (jargao tecnico)
+acesso | Usuário aluno01 do laboratório bloqueado no AD após falhas de autenticação, favor desbloquear.
+acesso | Preciso de credencial com privilégio de admin local nas máquinas do LAB-3 para instalar pacotes.
+acesso | Senha da conta de serviço do laboratório expirou e os scripts de backup pararam de autenticar.
+acesso | Solicito criação de 40 contas temporárias para a turma do curso de verão.
+acesso | MFA da minha conta foi resetado pelo sistema e não consigo reconfigurar o TOTP.
+acesso | Alunos não conseguem logar nas estações do LAB-2, erro de relação de confiança com o domínio.
+acesso | Revogar o acesso SSH do ex-bolsista ao servidor do laboratório.
+acesso | Conta de e-mail do laboratório bloqueada por envio massivo, provavelmente comprometida.
+acesso | Solicito inclusão do meu usuário no grupo que administra as impressoras do centro.
+acesso | Perdi a senha de administrador da máquina de aquisição de dados, preciso de reset.
+acesso | Usuários do LAB-1 entram com perfil temporário, os perfis móveis não carregam.
+acesso | Preciso de permissão de leitura no compartilhamento lab-dados para o professor visitante.
+acesso | Login via LDAP falhando no servidor Linux do laboratório.
+acesso | A senha de administrador das máquinas novas não foi informada pela equipe de implantação.
+acesso | Token de acesso ao repositório Git institucional expirou, solicito renovação.
+acesso | Conta do monitor da disciplina não tem permissão para logar nas estações do laboratório.
+acesso | Credenciais da conta de serviço da impressora 3D foram alteradas sem aviso.
+acesso | Aluno com conta duplicada no AD, uma delas está bloqueada.
+acesso | Bloquear a conta de usuário que está compartilhando a senha com terceiros.
+acesso | A política de senha exige troca a cada 30 dias para as contas do laboratório; é possível ajustar?
+acesso | Solicito acesso ao painel de gerenciamento dos switches do prédio.
+acesso | Usuário não consegue autenticar no Wi-Fi corporativo com 802.1X, mensagem de credencial inválida.
+acesso | Remover permissões de administrador de alunos que ganharam acesso indevidamente.
+acesso | Login no webmail retorna erro de SSO após o redirecionamento.
+acesso | Preciso redefinir a senha de um professor que está viajando e não consegue receber o código.
+rede | LAB-3 sem conectividade, switch do rack aparentemente travado. Já fiz power cycle sem sucesso.
+rede | Máquinas do LAB-1 recebendo IP 169.254.x.x, o DHCP não responde.
+rede | Perda de pacotes de cerca de 20% no link do bloco de engenharia.
+rede | AP do segundo andar reiniciando a cada poucos minutos.
+rede | Solicito liberação da porta 22 no firewall para acesso remoto ao servidor do laboratório.
+rede | Latência alta até o servidor de licenças, aplicações demorando a abrir.
+rede | Cabo de uplink do switch do LAB-2 danificado, precisa de substituição.
+rede | Solicito VLAN separada para os equipamentos de IoT do projeto.
+rede | DNS interno não resolve o nome do servidor de arquivos.
+rede | Ponto de rede 2B-14 sem link.
+rede | Throughput da rede cabeada limitado a 10 Mbps nas estações novas.
+rede | Interferência no Wi-Fi do laboratório de eletrônica, canal saturado.
+rede | Solicito IP fixo para o servidor de aquisição de dados.
+rede | Proxy bloqueando o repositório do PyPI, alunos não conseguem baixar pacotes.
+rede | Loop de rede detectado no LAB-4, broadcast derrubando o segmento.
+rede | VPN site-to-site com o campus do interior caiu.
+rede | Eduroam sem cobertura no laboratório do subsolo.
+rede | Necessário patch cord adicional no rack do LAB-3.
+rede | Navegação lenta, suspeito de saturação do link principal.
+rede | Porta do switch negociando em half-duplex e gerando erros na estação do professor.
+rede | Certificado do portal cativo expirado, dispositivos não conectam na rede de visitantes.
+rede | Servidor do laboratório inacessível de fora do campus mesmo com regra de NAT.
+rede | Equipamentos de rede do prédio sem energia após a queda de luz.
+rede | Wake-on-LAN não funciona nas máquinas do laboratório.
+rede | Solicito aumento de banda para a sala de videoconferência.
+hardware | Estação 12 do LAB-2 com memória RAM defeituosa, o teste de memória acusa erros.
+hardware | Fonte da estação 07 queimada, solicito substituição.
+hardware | HD da máquina do professor com setores defeituosos, SMART em alerta.
+hardware | Monitor do LAB-1 com pixels mortos e backlight falhando.
+hardware | Impressora laser do laboratório com fusor danificado.
+hardware | Cooler do processador da estação 3 travado, máquina superaquecendo.
+hardware | Placa de vídeo da estação de renderização apresentando artefatos na imagem.
+hardware | Bateria do nobreak do rack do laboratório no fim da vida útil.
+hardware | Projetor do LAB-4 com lâmpada no limite de horas.
+hardware | Teclado e mouse de 5 estações do LAB-3 com defeito.
+hardware | Placa-mãe da estação 15 não passa do POST.
+hardware | Osciloscópio USB não liga quando conectado.
+hardware | Leitor biométrico da porta do laboratório inoperante.
+hardware | SSD da máquina de aquisição falhou, o sistema não inicializa.
+hardware | Estabilizador da bancada 2 queimado.
+hardware | Solicito upgrade de memória para as máquinas de simulação.
+hardware | Monitor touch da bancada didática sem resposta ao toque.
+hardware | Cabo de alimentação do servidor com mau contato.
+hardware | Impressora 3D com mesa aquecida que não aquece.
+hardware | Porta HDMI do notebook do laboratório quebrada.
+hardware | Webcam do LAB-1 com conector USB danificado.
+hardware | Estação 9 emitindo 3 bipes longos ao ligar.
+hardware | Gabinete com ventoinha frontal solta e vibrando.
+hardware | Disco do RAID do servidor de arquivos marcado como degradado.
+hardware | Kit de microcontroladores com placas danificadas após curto-circuito.
+software | Instalar Anaconda nas 30 estações do LAB-3 antes do início do semestre.
+software | Licença do SolidWorks expirada no servidor de licenças.
+software | Imagem padrão do laboratório desatualizada, precisa incluir o Node.js.
+software | Atualização do driver da placa de vídeo quebrou o CUDA na estação de deep learning.
+software | Antivírus colocando o compilador MinGW em quarentena.
+software | Deploy do Ubuntu 24.04 em dual boot nas máquinas do LAB-2.
+software | VirtualBox não inicia VMs, virtualização bloqueada por política de segurança do sistema.
+software | Pacote do LaTeX faltando na imagem do laboratório.
+software | Atualizar o Wireshark para a versão mais recente para a disciplina de redes.
+software | Software de controle da impressora 3D trava ao fatiar modelos grandes.
+software | Instalar o Packet Tracer nas estações do LAB-4.
+software | O MATLAB não encontra o toolbox de processamento de sinais.
+software | Windows Update falhando com erro 0x80070005 nas estações.
+software | Software de congelamento do laboratório está apagando as configurações dos alunos.
+software | Docker Desktop precisa do WSL2 habilitado nas máquinas.
+software | LabVIEW não reconhece a placa de aquisição após atualização.
+software | Atualizar o Eclipse e o JDK para a versão 21.
+software | Máquina infectada com ransomware, arquivos criptografados.
+software | Solicito instalação do Arduino IDE no LAB-1.
+software | GIMP e Inkscape faltando na imagem do laboratório de design.
+software | Simulador de circuitos apresentando erro de biblioteca ausente.
+software | Visual Studio corrompido após atualização parcial.
+software | Agente de inventário consumindo 100% da CPU nas estações.
+software | Licença por volume do Office não ativa nas máquinas recém-formatadas.
+software | Driver da impressora do laboratório incompatível com o Windows 11.
+sistemas | Sistema de reserva de laboratórios não mostra as reservas da semana.
+sistemas | SIGAA não lista o laboratório como espaço disponível para alocação de turmas.
+sistemas | Sistema de chamados interno do centro não envia notificações.
+sistemas | Módulo de patrimônio do SIPAC não registra a transferência dos equipamentos do laboratório.
+sistemas | Erro ao lançar requisição de material de laboratório no SIPAC.
+sistemas | Sistema de controle de acesso ao laboratório perdeu os horários cadastrados.
+sistemas | Moodle não importa o arquivo de notas em CSV.
+sistemas | Relatório de uso dos laboratórios no sistema retorna erro 500.
+sistemas | Cadastro de bolsista no sistema de projetos não salva.
+sistemas | Sistema de agendamento de equipamentos multiusuário fora do ar.
+sistemas | SIGAA exibe horário de aula sobreposto para o mesmo laboratório.
+sistemas | Integração do Moodle com o SIGAA não está criando as turmas automaticamente.
+sistemas | SEI não gera o termo de responsabilidade dos equipamentos.
+sistemas | Sistema de inventário mostra equipamentos baixados como ativos.
+sistemas | Plataforma de projetos não permite anexar relatório técnico.
+sistemas | Sistema de reservas duplicando agendamentos.
+sistemas | Relatório de frequência do laboratório não exporta para PDF.
+sistemas | Moodle com tempo de resposta acima de 30 s na página de questionários.
+sistemas | Sistema de empréstimo de equipamentos não registra devoluções.
+sistemas | Erro de banco de dados ao abrir a ficha do equipamento no SIPAC.
+sistemas | SIGAA não carrega a lista de alunos da turma prática.
+sistemas | Sistema de ocorrências do laboratório perdeu os registros do mês.
+sistemas | Requisição de manutenção no SIPAC não chega à divisão de manutenção.
+sistemas | Moodle com plugin de laboratório virtual quebrado após atualização da plataforma.
+sistemas | Sistema de agendamento não envia e-mail de confirmação.
