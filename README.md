@@ -55,4 +55,4 @@ Em CPU o treino leva cerca de 15 min; em GPU, cerca de 1 min.
 
 - Repositório: https://github.com/caio0411/trabalho_IA
 - Dataset: https://github.com/caio0411/trabalho_IA/blob/main/dados/chamados.csv
-- Vídeo: _(colocar o link do YouTube não listado / Google Drive)_
+- Vídeo: https://www.youtube.com/watch?v=KDpEyV03Vow
